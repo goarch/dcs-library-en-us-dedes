@@ -92,8 +92,8 @@ meVE.LityGlory.text = "Grace was poured upon your lips, O devout father, and you
 meVE.LityBoth.poet = poets_en_US_dedes.po.Anatoliou
 meVE.LityBoth.mode = miscellanea_en_US_dedes.misc.Mode8
 meVE.LityBoth.melody = ""
-meVE.LityBoth.incipit = "…"
-meVE.LityBoth.text = ""
+meVE.LityBoth.incipit = me.m01.d01_en_US_dedes.meVE.Stichera01.incipit
+meVE.LityBoth.text = me.m01.d01_en_US_dedes.meVE.Stichera01.text
 
 meVE.Aposticha1.poet = poets_en_US_dedes.po.Vyzantos
 meVE.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode1
