@@ -590,8 +590,8 @@ meMA.Aposticha2.text = ""
 
 meMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode2
 meMA.Aposticha3.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name
-meMA.Aposticha3.incipit = me.m01.d08_en_US_dedes.meMA.AposGlory.incipit
-meMA.Aposticha3.text = me.m01.d08_en_US_dedes.meMA.AposGlory.text
+meMA.Aposticha3.incipit = "…"
+meMA.Aposticha3.text = ""
 
 meMA.AposGlory.poet = poets_en_US_dedes.po.Anatoliou
 meMA.AposGlory.mode = miscellanea_en_US_dedes.misc.Mode1
