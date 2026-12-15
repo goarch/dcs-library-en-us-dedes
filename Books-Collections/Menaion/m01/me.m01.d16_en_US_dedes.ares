@@ -666,8 +666,8 @@ meMA.Lauds3.text = "O Peter, you are praised by all. * since you have access, wi
 
 meMA.LaudsGlory.mode = miscellanea_en_US_dedes.misc.Mode4
 meMA.LaudsGlory.melody = ""
-meMA.LaudsGlory.incipit = "…"
-meMA.LaudsGlory.text = ""
+meMA.LaudsGlory.incipit = me.m06.d29_en_US_dedes.meVE.SticGlory.incipit
+meMA.LaudsGlory.text = me.m06.d29_en_US_dedes.meVE.SticGlory.text
 
 meMA.LaudsTheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
 meMA.LaudsTheotokion.greekmelody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.greekname
@@ -698,8 +698,8 @@ meMA.AposTheotokion.text = oc.m4.d4_en_US_dedes.ocVE.Stichera6.text
 meMA.AposStavrotheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
 meMA.AposStavrotheotokion.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 meMA.AposStavrotheotokion.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
-meMA.AposStavrotheotokion.incipit = oc.m4.d4_en_US_dedes.ocVE.SticTheotokion.incipit
-meMA.AposStavrotheotokion.text = oc.m4.d4_en_US_dedes.ocVE.SticTheotokion.text
+meMA.AposStavrotheotokion.incipit = "…"
+meMA.AposStavrotheotokion.text = ""
 
 meLI.Kontakion1.mode = me.m01.d16_en_US_dedes.meMA.Kontakion1.mode
 meLI.Kontakion1.greekmelody = me.m01.d16_en_US_dedes.meMA.Kontakion1.greekmelody
