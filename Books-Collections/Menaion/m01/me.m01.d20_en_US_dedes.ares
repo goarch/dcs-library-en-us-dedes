@@ -45,8 +45,8 @@ meSV.SticGlory.text = ""
 
 meSV.SticBoth.mode = miscellanea_en_US_dedes.misc.Mode2
 meSV.SticBoth.melody = ""
-meSV.SticBoth.incipit = "…"
-meSV.SticBoth.text = ""
+meSV.SticBoth.incipit = oc.m2.d2_en_US_dedes.ocMA.Kathisma23.incipit
+meSV.SticBoth.text = oc.m2.d2_en_US_dedes.ocMA.Kathisma23.text
 
 meSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode2
 meSV.Aposticha1.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name

@@ -370,8 +370,8 @@ meMA.Exaposteilarion2.text = ""
 
 meMA.ExapTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
 meMA.ExapTheotokion.melody = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.name
-meMA.ExapTheotokion.incipit = "All-blameless Mother of our God…"
-meMA.ExapTheotokion.text = "All-blameless Mother of our God, * you are the great resounding boast * of the Apostles and Martyrs, * of the Devout and the Prophets. * Propitiate your Son and Lord * that He be gracious unto us * your servants, O Theotokos, * when He will sit to pass judgment * on each of us as we merit."
+meMA.ExapTheotokion.incipit = me.m01.d22_en_US_dedes.meMA.ExapTheotokion.incipit 
+meMA.ExapTheotokion.text = me.m01.d22_en_US_dedes.meMA.ExapTheotokion.text 
 
 meMA.Lauds1.poet = poets_en_US_dedes.po.Anatoliou
 meMA.Lauds1.mode = miscellanea_en_US_dedes.misc.Mode2
