@@ -38,8 +38,8 @@ meVE.Stichera02.text = me.m02.d02_en_US_dedes.meMA.Lauds2.text
 
 meVE.Stichera03.mode = miscellanea_en_US_dedes.misc.Mode4
 meVE.Stichera03.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
-meVE.Stichera03.incipit = me.m02.d02_en_US_dedes.meMA.Lauds2.incipit
-meVE.Stichera03.text = me.m02.d02_en_US_dedes.meMA.Lauds2.text
+meVE.Stichera03.incipit = me.m02.d02_en_US_dedes.meMA.Lauds3.incipit
+meVE.Stichera03.text = me.m02.d02_en_US_dedes.meMA.Lauds3.text
 
 meVE.Stichera04.mode = miscellanea_en_US_dedes.misc.Mode4
 meVE.Stichera04.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname

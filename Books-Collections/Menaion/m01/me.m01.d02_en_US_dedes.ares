@@ -555,7 +555,7 @@ meMA.Kontakion1.text = "To the flowing streams today * of River Jordan * comes t
 
 meMA.Oikos1.text = "I am not requiring you to cross the boundaries, O Baptist. I am not telling you, “Say to me the things you tell the lawless and exhort the sinners.” Simply baptize me in silence and anticipation of the blessings that from Baptism result, and whereby you will have the office that did not exist among the Angels. Indeed, I will make you greater than all the Prophets. None of them saw me clearly, but only in types and shadows and dreams; but you have me standing before you as I wish. For I have come to save Adam, the first-formed man."
 
-meMA.Kontakion2.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Kontakion2.mode = miscellanea_en_US_dedes.misc.Mode2
 meMA.Kontakion2.greekmelody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.greekname
 meMA.Kontakion2.melody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.name
 meMA.Kontakion2.incipit = "…"
