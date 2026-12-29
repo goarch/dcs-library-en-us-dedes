@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode4
+ocSV.Aposticha1.mode = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.mode
 ocSV.Aposticha1.melody = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode4
+ocSV.Aposticha2.mode = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.mode
 ocSV.Aposticha2.melody = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode4
+ocSV.Aposticha3.mode = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.mode
 ocSV.Aposticha3.melody = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -173,13 +173,13 @@ ocMO.Ode3T.melody = he.h.m4_en_US_dedes.heHE.OukEnSofia.name
 ocMO.Ode3T.incipit = "…"
 ocMO.Ode3T.text = ""
 
-ocMO.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMO.Kathisma11.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma11.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMO.Kathisma11.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMO.Kathisma11.incipit = "…"
 ocMO.Kathisma11.text = ""
 
-ocMO.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMO.Kathisma12.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma12.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMO.Kathisma12.incipit = "…"
 ocMO.Kathisma12.text = ""
@@ -259,13 +259,13 @@ ocMO.Ode6T.melody = he.h.m4_en_US_dedes.heHE.EvoiseProtypon.name
 ocMO.Ode6T.incipit = "…"
 ocMO.Ode6T.text = ""
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMO.Kathisma21.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma21.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMO.Kathisma21.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMO.Kathisma21.incipit = "…"
 ocMO.Kathisma21.text = ""
 
-ocMO.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMO.Kathisma22.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma22.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMO.Kathisma22.incipit = "…"
 ocMO.Kathisma22.text = ""
@@ -334,31 +334,31 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = "Looking up at the entrance…"
 ocMA.Kathisma11.text = "Looking up at the entrance to the sepulcher, and unable to endure the Angel’s radiance, the myrrh-bearing women were trembling and said in astonishment: Has He been stolen, who to the Robber opened up Paradise? Has He arisen, who spoke of rising before even suffering? He is truly risen as Christ our God, granting those in Hades life and resurrection."
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma12.mode = he.a.m4_en_US_dedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma12.greekmelody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma12.melody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.name
 ocMA.Kathisma12.incipit = "By Your voluntary will, O…"
 ocMA.Kathisma12.text = "By Your voluntary will, O Savior, You endured the Cross, * and by mortal men were You into a new tomb interred, * who by a word had created the entire world. * Therefore being bound was the enemy Death * plundered of his spoils catastrophically. * And those in Hades all together cried aloud at Your life-bearing resurrection: * The Christ is risen, the Life-bestower, * and He abides forever."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma13.mode = he.a.m4_en_US_dedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma13.greekmelody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma13.melody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.melody
 ocMA.Kathisma13.incipit = he.a.m4_en_US_dedes.heAU.KateplagiIosif.incipit
 ocMA.Kathisma13.text = he.a.m4_en_US_dedes.heAU.KateplagiIosif.text
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma21.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma21.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma21.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma21.incipit = "O Savior, immortal as You…"
 ocMA.Kathisma21.text = "O Savior, immortal as You are, from Hades You rose, * by virtue of Your own resurrection raising Your world * together, O Christ our God. * Mightily You have broken death’s dominion, O Master. * You as the Lord of mercy showed to all the resurrection. * We therefore glorify You who alone love humanity."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma22.mode = he.a.m4_en_US_dedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma22.greekmelody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma22.melody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.name
 ocMA.Kathisma22.incipit = "From exalted heights above descended…"
 ocMA.Kathisma22.text = "From exalted heights above descended Gabriel and came, * and he sat upon the rock wherein the Rock of life had lain. * Arrayed in white, he cried out to the weeping women: * “Cease now from your mourning and cries of lament, * you women who are always moved to sympathy. * Take courage; for truly risen * is He for whom you weep and are seeking. * And therefore, cry out to the Apostles, * ‘The Lord has truly risen.’”"
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma23.mode = he.a.m4_en_US_dedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma23.greekmelody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma23.melody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.name
 ocMA.Kathisma23.incipit = "O pure Maiden, all the…"
@@ -755,7 +755,7 @@ ocMA.OdeS6C32.melody = he.h.m4_en_US_dedes.heHE.IlthonEisTaVathi.name
 ocMA.OdeS6C32.incipit = "…"
 ocMA.OdeS6C32.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kontakion.mode = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.mode
 ocMA.Kontakion.melody = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.name
 ocMA.Kontakion.incipit = "Savior and Deliverer is He…"
 ocMA.Kontakion.text = "Savior and Deliverer is He who raised up from the tomb and from the bonds those born on earth, for He is God; and He destroyed Hades’ bars and gates, and on the third day arose, as the Master of all."

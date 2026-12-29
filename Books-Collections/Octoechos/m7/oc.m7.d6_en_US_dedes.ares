@@ -2,45 +2,45 @@ A_Resource_Whose_Name = oc.m7.d6_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode7.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera1.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera1.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocVE.Stichera1.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera1.incipit = "In order to make man…"
 ocVE.Stichera1.text = "In order to make man God, O gracious Master, * You became a mortal and were crucified. * Glory to Your glory, O Lord."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera2.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera2.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera3.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera3.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera3.incipit = "When You were on the Cross…"
 ocVE.Stichera3.text = "When You were on the Cross, then the sun was darkened, * and creation trembled and shouted: Glory * unto You, O merciful Lord."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera4.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera4.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocVE.Stichera4.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera4.incipit = "Lend me your kindly ear…"
 ocVE.Stichera4.text = "Lend me your kindly ear as I pray now * unto you, O all-blameless one, * and do not reject me from before your presence, * neither send me far away from your assistance. * For, behold, the wily one with guile contrives to ruin me, * and with the unreasonable passions he stirs my heart. * Hence, I pray you, keep me safe * and wholly untouched by his malevolence."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera5.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera5.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera6.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera6.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.SticTheotokion.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.SticTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocVE.SticTheotokion.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.SticTheotokion.incipit = "…"
 ocVE.SticTheotokion.text = ""
 
-ocVE.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Aposticha1.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Aposticha1.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocVE.Aposticha1.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.melody
 ocVE.Aposticha1.incipit = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.incipit
@@ -56,7 +56,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = oc.m7.d2_en_US_dedes.ocVE.Aposticha3.incipit
 ocVE.Aposticha3.text = oc.m7.d2_en_US_dedes.ocVE.Aposticha3.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.AposTheotokion.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.AposTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocVE.AposTheotokion.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.AposTheotokion.incipit = "Pierced am I by the…"
@@ -618,7 +618,7 @@ ocMA.OdeW9C24.melody = he.h.m7_en_US_dedes.heHE.AsporouTokouSyllipsin.name
 ocMA.OdeW9C24.incipit = "…"
 ocMA.OdeW9C24.text = ""
 
-ocMA.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.Aposticha1.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha1.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha1.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha1.incipit = oc.m7.d4_en_US_dedes.ocMA.Aposticha1.incipit
@@ -629,13 +629,13 @@ ocMA.Aposticha2.melody = ""
 ocMA.Aposticha2.incipit = oc.m7.d4_en_US_dedes.ocMA.Aposticha2.incipit
 ocMA.Aposticha2.text = oc.m7.d4_en_US_dedes.ocMA.Aposticha2.text
 
-ocMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.Aposticha3.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha3.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha3.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha3.incipit = oc.m7.d2_en_US_dedes.ocMA.Aposticha3.incipit
 ocMA.Aposticha3.text = oc.m7.d2_en_US_dedes.ocMA.Aposticha3.text
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.AposTheotokion.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocMA.AposTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocMA.AposTheotokion.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocMA.AposTheotokion.incipit = "You endured crucifixion and slaughter…"

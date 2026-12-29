@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m8.d3_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode8.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera1.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera1.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera1.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera1.incipit = "Whom do you resemble…"
 ocVE.Stichera1.text = "Whom do you resemble, O my soul, * as you are passing the days * of your life in great indolence, * heavy with the deepest sleep * of intractable lethargy? * Wretch that you are, quickly run to meet the Lord, * and fall down prostrate to Him who knows all things. * Cry out, and supplicate * that He give you time in order to repent * before you become the fuel for the unquenchable fire."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera2.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera2.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera2.incipit = "You know the weakness…"
 ocVE.Stichera2.text = "You know the weakness of human flesh, * as our Creator and Lord; * as our Maker, You thoroughly * understand the sluggishness * of our nature, O Christ our God. * I pray You, quiet the surging in my heart, * and grant tranquility to my humble soul. * Grant me correction of * my unseemly deeds, and from eternal fire * rescue me, for only You are most compassionate."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera3.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera3.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera4.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera4.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera4.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera5.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera5.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera5.incipit = "Never abandon your votary…"
 ocVE.Stichera5.text = "Never abandon your votary; * never reject me, I pray, * so that I may extol and praise, * venerate and glorify, * and devotedly celebrate * your bright, divine name, synonymous with grace, * O holy Prophet, Forerunner, Baptist John. * Under the wings of your * venerable intercessions evermore * shelter me, and guard me from * evils of every kind."
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera6.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera6.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.SticTheotokion.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocVE.SticTheotokion.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.SticTheotokion.incipit = "Lady Theotokos, we cry out…"
@@ -70,13 +70,13 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = oc.m8.d2_en_US_dedes.ocMA.Kathisma11.incipit
 ocMA.Kathisma11.text = oc.m8.d2_en_US_dedes.ocMA.Kathisma11.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma12.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma12.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma12.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma12.incipit = oc.m8.d2_en_US_dedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m8.d2_en_US_dedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma13.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma13.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma13.incipit = "Duty-bound I present you this…"
@@ -92,18 +92,18 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = oc.m8.d2_en_US_dedes.ocMA.Kathisma22.incipit
 ocMA.Kathisma22.text = oc.m8.d2_en_US_dedes.ocMA.Kathisma22.text
 
-ocMA.Kathisma22b.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma22b.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma22b.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma22b.incipit = "…"
 ocMA.Kathisma22b.text = ""
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma23.mode = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma23.greekmelody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma23.melody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma23.incipit = "I fell into the ocean…"
 ocMA.Kathisma23.text = "I fell into the ocean of terrible depression * because of all my deeds that were wicked and unlawful. * Now I am at a loss, and desperation possesses me. * O Lady Theotokos, in your compassion save me and deliver me. * For we know you to be the one who helps * and cleanses sinners for salvation."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma31.mode = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma31.greekmelody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma31.melody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma31.incipit = "My soul, since you have…"
@@ -114,7 +114,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "Holy Martyrs, you were shown…"
 ocMA.Kathisma32.text = "Holy Martyrs, you were shown to be spiritual luminaries; for by faith you ended the fogginess of error, you brightened the lamps of our souls, and with glory you entered the celestial bridal hall with the Bridegroom. Now we pray you entreat Him to save our souls."
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma33.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma33.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma33.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma33.incipit = "O Believers, let us magnify…"
@@ -630,7 +630,7 @@ ocMA.Aposticha2.melody = ""
 ocMA.Aposticha2.incipit = oc.m8.d2_en_US_dedes.ocMA.Aposticha2.incipit
 ocMA.Aposticha2.text = oc.m8.d2_en_US_dedes.ocMA.Aposticha2.text
 
-ocMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha3.mode = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.mode
 ocMA.Aposticha3.greekmelody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.greekname
 ocMA.Aposticha3.melody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.name
 ocMA.Aposticha3.incipit = "…"

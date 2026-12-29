@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m8.d4_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode8.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera1.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera1.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera1.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera1.incipit = "O most benevolent Word…"
 ocVE.Stichera1.text = "O most benevolent Word of God * who were suspended for us * on the Cross as a criminal, * snatch us from the future fire, * and the frightening sentence we pray; * also exempt us from every penalty, * having the Mother of God imploring You. * For, O most gracious Lord, * every one of us, on any given day, * angers You with sinful thoughts, * O most benevolent Christ."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera2.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera2.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera2.incipit = "Seeing You, the sun was…"
 ocVE.Stichera2.text = "Seeing You, the sun was horrified, * as it beheld You, O Lord, * to be stretched out upon the Cross * voluntarily. And earth * shook and also the stones split apart. * The tombs in turn also opened out of fear. * And all the heavenly Powers stood in awe. * Then, as the Virgin watched * You, O Jesus, hanging there upon the Cross, * she cried out and said: Alas! * What is this sight I see?"
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera3.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera3.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera4.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera4.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera4.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera5.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera5.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera6.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera6.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera6.incipit = "Lady and the Mother of…"
 ocVE.Stichera6.text = "Lady and the Mother of our God, * rejoice, O singular hope * and support of the human race; * sanctuary, O rejoice; * sacred lampstand of light, rejoice; * glittering palace of God the King, rejoice; * rejoice, O lantern, bearing the holy light; * rejoice, O undefiled * glory of virginity; again rejoice, * fount that gushes healings for * all those who come to you."
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.SticTheotokion.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocVE.SticTheotokion.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.SticTheotokion.incipit = "What a paradoxal miracle; *…"
@@ -50,13 +50,13 @@ ocVE.Aposticha2.melody = ""
 ocVE.Aposticha2.incipit = "You were nailed upon the…"
 ocVE.Aposticha2.text = "You were nailed upon the Cross, O Christ our God, and You opened the gates of Paradise. You, our Redeemer, do we glorify."
 
-ocVE.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Aposticha3.mode = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.mode
 ocVE.Aposticha3.greekmelody = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.greekname
 ocVE.Aposticha3.melody = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.melody
 ocVE.Aposticha3.incipit = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.incipit
 ocVE.Aposticha3.text = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.AposTheotokion.mode = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.mode
 ocVE.AposTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.greekname
 ocVE.AposTheotokion.melody = he.a.m8_en_US_dedes.heAU.OiMartyresSouKyrie.name
 ocVE.AposTheotokion.incipit = "Lamenting as she watched You…"
@@ -77,43 +77,43 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "Between the two robbers, Your…"
 ocMA.Kathisma12.text = "Between the two robbers, Your Cross was a balance of justice. One was weighed down to hell by the weight of his blasphemy, the other floated up from his sins to the knowledge of theology. O Christ God, glory to You."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma13.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma13.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma13.incipit = "When the Ewe-lamb beheld hanging…"
 ocMA.Kathisma13.text = "When the Ewe-lamb beheld hanging on the Cross * the Redeemer and Shepherd and Lamb of God, * she wept and she wailed with grief, * and she bitterly cried aloud, * “Now the world is receiving its redemption, and it leaps for joy; * whereas I see You crucified, and my heart burns inside of me. * In your tender mercy You endure crucifixion, * O God most benevolent, and long-suffering Lord of all.” Now with faith we pray to her, * “O Virgin, show compassion to us, * and forgiveness of offenses grant to us * who with faith duly honor your Son’s holy suffering.”"
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma21.mode = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma21.greekmelody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma21.melody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma21.incipit = "A tree once blossomed death…"
 ocMA.Kathisma21.text = "A tree once blossomed death in the middle of Eden. * The tree in the middle of the earth has produced life. * Tasting from the former, * we the incorrupt became corruptible, * whereas with the latter * we have delighted in incorruptibility. * For Christ our God has saved the human race * by means of His divine Cross."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma22.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma22.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma22.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma22.incipit = "Of old the tree in…"
 ocMA.Kathisma22.text = "Of old the tree in the garden stripped us naked, * and by its taste did the enemy bring in death. * Now the tree of the Cross, which for all mankind is bearing * the garment of life, was planted upon the earth, * and therefore is all the world filled with every joy. * As we see it exalted now, let us, O peoples, cry aloud * together unto God in faith: * Full of glory is Your house, O Lord."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma23.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma23.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma23.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma23.incipit = "The Theotokos, standing by the…"
 ocMA.Kathisma23.text = "The Theotokos, standing by the Cross and weeping * and in a pitiable condition, uttered crying: * Son, Your Passion is truly beyond comprehension. * I cannot endure to be separated from * my own flesh and blood, nor see You upon a cross. * Overlook not Your handmaiden. Resurrect from the dead, * and glorify me crying out: * Glory be to You, most merciful One."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma31.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma31.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma31.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma31.incipit = "The tree in Eden of…"
 ocMA.Kathisma31.text = "The tree in Eden of old produced bitterness, * whereas the tree of the Cross has flowered sweet life. * For when Adam had eaten he slipped into corruption. * But we who enjoy the food of the flesh of Christ * are given new life and mystically deified, * and moreover do we receive the everlasting rule with God. * And therefore we cry out in faith: * Glory be to Your Passion, O Word."
 
-ocMA.Kathisma32.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma32.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma32.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma32.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma32.incipit = "When they had deadened…"
 ocMA.Kathisma32.text = "When they had deadened burning impulses and movements * of sinful passions by their self-control and virtue, * then the Martyrs of Christ were given the divine grace * of driving away the illnesses of the sick * and working wonders, alive and after their death. * Paradoxical miracle it is indeed, that naked bones * should pour out cures abundantly. * Glory be to our only God."
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma33.mode = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma33.greekmelody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma33.melody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma33.incipit = "The Ewe-lamb without spot saw…"
@@ -616,19 +616,19 @@ ocMA.Aposticha1.melody = ""
 ocMA.Aposticha1.incipit = "The rod of Moses prefigured…"
 ocMA.Aposticha1.text = "The rod of Moses prefigured Your precious Cross, O our Savior. For by means thereof You save Your people as from the depth of the sea, O benevolent Lord."
 
-ocMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha2.mode = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.mode
 ocMA.Aposticha2.greekmelody = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.greekname
 ocMA.Aposticha2.melody = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.melody
 ocMA.Aposticha2.incipit = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.incipit
 ocMA.Aposticha2.text = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.text
 
-ocMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha3.mode = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.mode
 ocMA.Aposticha3.greekmelody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.greekname
 ocMA.Aposticha3.melody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.name
 ocMA.Aposticha3.incipit = "Invincible Martyrs of Christ our…"
 ocMA.Aposticha3.text = "Invincible Martyrs of Christ our God, * having triumphed over error by the power of the Cross, * you have duly now received the grace of everlasting life. * Of tyrants’ * angry threats you were not terrified. * Tormented * by their tortures, you were full of joy. * And now your blood has become for us * the cure of body and soul alike. * Do intercede, * we entreat you, that our souls be saved."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.AposTheotokion.mode = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.mode
 ocMA.AposTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.greekname
 ocMA.AposTheotokion.melody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.name
 ocMA.AposTheotokion.incipit = "She who as the Ewe-lamb…"
@@ -695,7 +695,7 @@ octrMA.Kathisma12.melody = ""
 octrMA.Kathisma12.incipit = oc.m8.d4_en_US_dedes.ocMA.Kathisma12.incipit
 octrMA.Kathisma12.text = oc.m8.d4_en_US_dedes.ocMA.Kathisma12.text
 
-octrMA.Kathisma1T.mode = miscellanea_en_US_dedes.misc.Mode8
+octrMA.Kathisma1T.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 octrMA.Kathisma1T.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 octrMA.Kathisma1T.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 octrMA.Kathisma1T.incipit = oc.m8.d4_en_US_dedes.ocMA.Kathisma13.incipit

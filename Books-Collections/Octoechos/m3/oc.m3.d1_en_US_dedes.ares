@@ -173,13 +173,13 @@ ocMO.Ode3T.melody = he.h.m3_en_US_dedes.heHE.OEkMiOnton.name
 ocMO.Ode3T.incipit = "…"
 ocMO.Ode3T.text = ""
 
-ocMO.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMO.Kathisma11.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMO.Kathisma11.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMO.Kathisma11.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMO.Kathisma11.incipit = "…"
 ocMO.Kathisma11.text = ""
 
-ocMO.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMO.Kathisma12.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMO.Kathisma12.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMO.Kathisma12.incipit = "…"
 ocMO.Kathisma12.text = ""
@@ -241,13 +241,13 @@ ocMO.Ode6T.melody = he.h.m3_en_US_dedes.heHE.AvyssosEschati.name
 ocMO.Ode6T.incipit = "…"
 ocMO.Ode6T.text = ""
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMO.Kathisma21.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMO.Kathisma21.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 ocMO.Kathisma21.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMO.Kathisma21.incipit = "…"
 ocMO.Kathisma21.text = ""
 
-ocMO.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMO.Kathisma22.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMO.Kathisma22.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMO.Kathisma22.incipit = "…"
 ocMO.Kathisma22.text = ""
@@ -327,25 +327,25 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "When You had physically tasted death…"
 ocMA.Kathisma12.text = "When You had physically tasted death, O Lord, You curtailed its bitterness by Your resurrection, and You strengthened humanity against it, by reversing the failure related to the primal curse, O Defender of our life. Glory to You, O Lord."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma13.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma13.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma13.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.melody
 ocMA.Kathisma13.incipit = he.a.m3_en_US_dedes.heAU.TinOraiotita.incipit
 ocMA.Kathisma13.text = he.a.m3_en_US_dedes.heAU.TinOraiotita.text
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma21.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma21.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma21.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma21.incipit = "At Your Divinity’s immutability…"
 ocMA.Kathisma21.text = "At Your Divinity’s immutability, * and at Your suffering’s intentionality, * amazed was Hades, Lord, and thus lamented to itself and said: * I tremble at this human frame’s uncorrupted hypostasis. * I see the invisible One waging war on me secretly. * Hence those whom I am holding are crying out: * Glory to Your resurrection, O Christ."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma22.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma22.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma22.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma22.incipit = "We the believers now theologize…"
 ocMA.Kathisma22.text = "We the believers now theologize about * the inexplicable, incomprehensible * unspoken mystery of Your crucifixion and resurrection. * For today the realm of death and of Hades has been despoiled, * and vested is the human race with incorruptibility. * And therefore in thanksgiving we cry aloud: * Glory to Your resurrection, O Christ."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma23.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma23.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma23.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma23.incipit = "You carried mystically…"
@@ -676,7 +676,7 @@ ocMA.OdeS6C32.melody = he.h.m3_en_US_dedes.heHE.SkinoseosIonas.name
 ocMA.OdeS6C32.incipit = "…"
 ocMA.OdeS6C32.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kontakion.mode = he.a.m3_en_US_dedes.heAU.IParthenosSimeron.mode
 ocMA.Kontakion.melody = he.a.m3_en_US_dedes.heAU.IParthenosSimeron.name
 ocMA.Kontakion.incipit = "From the tomb You rose…"
 ocMA.Kontakion.text = "From the tomb You rose today, O Lord of tender compassion, also from the gates of death You led us out, O our Savior. On this day is Adam dancing and Eve rejoices, and with them together Patriarchs and the Prophets are unceasingly extolling the divine power of Your authority."

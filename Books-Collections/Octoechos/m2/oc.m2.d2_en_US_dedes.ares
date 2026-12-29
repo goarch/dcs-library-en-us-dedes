@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m2.d2_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode2.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera1.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera1.incipit = "Grant thoughts of repentance unto…"
 ocVE.Stichera1.text = "Grant thoughts of repentance unto me; * also grant the love for contrition unto my humble soul. * Rouse me from the sleep of grave insensibility, * and the darkness of laziness * drive out from within me, * and dispel the gloom created by despondency, * so that looking up, I the wretched * might cling fast to You and according * to Your holy will proceed, O Word of God."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera3.incipit = "Now do I confess to…"
 ocVE.Stichera3.text = "Now do I confess to You my God * everything of which I am guilty, my sins against You in word, * deed and recollection, all do I declare to You. * I have passed the entire day * and all of my life’s time; * now I have arrived at night still full of wickedness. * Therefore, I fall down to You crying: * Master, O my Master and Savior, * I have sinned; forgive and save me, Lord my God."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera4.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera4.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera4.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera4.incipit = "Come, and singing spiritual songs…"
 ocVE.Stichera4.text = "Come, and singing spiritual songs * let us now extol the commanders of the angelic hosts. * For being preeminent among the bodiless choirs, * they were both designated as * Archangels and Generals. * Foremost in the period of grace is Gabriel, * while in the Old Testament era * of the Law and prior to Moses, * prominent is Michael, the Archangels’ chief."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera5.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera5.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera6.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera6.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.SticTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.SticTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -75,7 +75,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "…"
 ocMA.Kathisma12.text = ""
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma13.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMA.Kathisma13.greekmelody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.greekname
 ocMA.Kathisma13.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.melody
 ocMA.Kathisma13.incipit = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.incipit
@@ -96,7 +96,7 @@ ocMA.Kathisma23.melody = ""
 ocMA.Kathisma23.incipit = "We magnify you, O Theotokos…"
 ocMA.Kathisma23.text = "We magnify you, O Theotokos, and we cry out: Rejoice! You are the gate that was shut; and through you Paradise of long ago was opened to humanity."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma31.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMA.Kathisma31.greekmelody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.greekname
 ocMA.Kathisma31.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.name
 ocMA.Kathisma31.incipit = "…"

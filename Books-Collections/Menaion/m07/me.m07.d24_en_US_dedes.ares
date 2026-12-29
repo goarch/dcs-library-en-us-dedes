@@ -23,18 +23,18 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera01.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Stichera01.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 meVE.Stichera01.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Stichera01.incipit = "When the Lord enlightened you…"
 meVE.Stichera01.text = "When the Lord enlightened you and filled your intellect with divine * understanding, He rescued you * from ignorance and profound darkness, O Christina, * for He is the Savior and Sun of Righteousness indeed, * O holy Martyr beatified by God. * And then you smashed the pagan idols with your own hands, discarding them, * and you mirrored the sufferings * of our Christ with great fortitude."
 
-meVE.Stichera02.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera02.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Stichera02.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Stichera02.incipit = "When you had with fortitude…"
 meVE.Stichera02.text = "When you had with fortitude endured the physical pain, O Saint, * with great joy you were taken to * enjoyment that has no pain, O holy Christina. * Now that you are there and adorned as a distinguished bride * of Christ the King, O all-lauded martyr Saint, * to Him remember us who faithfully observe your memorial, * that to us He be merciful * and He save us from all distress."
 
-meVE.Stichera03.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera03.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Stichera03.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Stichera03.incipit = "Blessed one, you wear the…"
 meVE.Stichera03.text = "Blessed one, you wear the pieces of your flesh that were torn away * like a bride wears her jewelry, * your wedding dress brightly dyed * purple in your own blood; * and you are adorned in divine resplendence as you stand * now in the company of the Bridegroom Christ, * Christina, and you joyously enjoy the blessings of theosis, * now and ever, together with * holy Virgins and Martyr Saints."
@@ -52,7 +52,7 @@ meVE.SticTheotokion.melody = ""
 meVE.SticTheotokion.incipit = ho.ho23_en_US_dedes.hoCA.Troparion31.incipit
 meVE.SticTheotokion.text = ho.ho23_en_US_dedes.hoCA.Troparion31.text
 
-meVE.SticStavrotheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+meVE.SticStavrotheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 meVE.SticStavrotheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 meVE.SticStavrotheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 meVE.SticStavrotheotokion.incipit = me.m06.d01_en_US_dedes.meVE.SticStavrotheotokion.incipit
@@ -64,20 +64,20 @@ meVE.AposGlory.melody = ""
 meVE.AposGlory.incipit = "…"
 meVE.AposGlory.text = ""
 
-meVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+meVE.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 meVE.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 meVE.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 meVE.AposTheotokion.incipit = "…"
 meVE.AposTheotokion.text = ""
 
-meVE.AposStavrotheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+meVE.AposStavrotheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 meVE.AposStavrotheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 meVE.AposStavrotheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 meVE.AposStavrotheotokion.incipit = oc.m2.d4_en_US_dedes.ocVE.SticTheotokion.incipit
 meVE.AposStavrotheotokion.text = oc.m2.d4_en_US_dedes.ocVE.SticTheotokion.text
 
 meVE.Apolytikion1ger.poet = poets_en_US_dedes.po.Gerasimou
-meVE.Apolytikion1ger.mode = miscellanea_en_US_dedes.misc.Mode5
+meVE.Apolytikion1ger.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 meVE.Apolytikion1ger.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 meVE.Apolytikion1ger.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 meVE.Apolytikion1ger.incipit = "…"
@@ -89,8 +89,8 @@ meMA.C1.acrostic.text = ""
 meMA.C1.title = titles_en_US_dedes.ti.CanonSaintW
 meMA.C1.verse = prayers_en_US_dedes.pr.verse_SaintW.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_dedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.notmetered
 meMA.Ode1C11.incipit = "O most glorious prizewinner Christina…"
@@ -114,8 +114,8 @@ meMA.Ode1C1T.melody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.notmetered
 meMA.Ode1C1T.incipit = "O pure Mother, you conceived…"
 meMA.Ode1C1T.text = "O pure Mother, you conceived the Father’s Word, Who beyond words was united to the flesh. Christina obtained the glory of martyrdom while desiring him."
 
-meMA.Ode3C11.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.notmetered
 meMA.Ode3C11.incipit = "O glorious Christina, through created…"
@@ -139,14 +139,14 @@ meMA.Ode3C1T.melody = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.notmetered
 meMA.Ode3C1T.incipit = "O pure Lady, stay the…"
 meMA.Ode3C1T.text = "O pure Lady, stay the turmoil of my thoughts. O you who conceived Christ, end all the despondency of my soul."
 
-meMA.Ode3H.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.ode
+meMA.Ode3H.mode = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.incipit
 meMA.Ode3H.text = he.h.m8_en_US_dedes.heHE.SyEiToStereoma.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Ode3Kathisma1.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 meMA.Ode3Kathisma1.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.notmetered
 meMA.Ode3Kathisma1.incipit = "O praiseworthy Martyr Saint Christina…"
@@ -162,8 +162,8 @@ meMA.Ode3KathismaSt.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.notmetere
 meMA.Ode3KathismaSt.incipit = me.m07.d08_en_US_dedes.meMA.Ode3KathismaSt.incipit
 meMA.Ode3KathismaSt.text = me.m07.d08_en_US_dedes.meMA.Ode3KathismaSt.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_dedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_dedes.heHE.EisakikoaKyrie.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_dedes.heHE.EisakikoaKyrie.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_dedes.heHE.EisakikoaKyrie.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_dedes.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C11.incipit = "O Martyr, namesake of Christ…"
@@ -187,8 +187,8 @@ meMA.Ode4C1T.melody = he.h.m8_en_US_dedes.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C1T.incipit = "O Theotokos ever-virgin Mother, Esaias…"
 meMA.Ode4C1T.text = "O Theotokos ever-virgin Mother, Esaias, glorious among the Prophets, in ancient times called you a rod that bare the Lord as a flower."
 
-meMA.Ode5C11.ode = miscellanea_en_US_dedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_dedes.heHE.OrthrizontesVoomenSoi.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_dedes.heHE.OrthrizontesVoomenSoi.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_dedes.heHE.OrthrizontesVoomenSoi.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_dedes.heHE.OrthrizontesVoomenSoi.notmetered
 meMA.Ode5C11.incipit = "O Martyr, because you had…"
@@ -212,8 +212,8 @@ meMA.Ode5C1T.melody = he.h.m8_en_US_dedes.heHE.OrthrizontesVoomenSoi.notmetered
 meMA.Ode5C1T.incipit = "O pure Virgin, quicken me…"
 meMA.Ode5C1T.text = "O pure Virgin, quicken me who am dead in sin, for you gave birth to the sinless Life."
 
-meMA.Ode6C11.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.notmetered
 meMA.Ode6C11.incipit = "O prizewinner, your heart was…"
@@ -237,21 +237,21 @@ meMA.Ode6C1T.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.notmetered
 meMA.Ode6C1T.incipit = "O Virgin, the God-proclaiming Prophets…"
 meMA.Ode6C1T.text = "O Virgin, the God-proclaiming Prophets, perceiving the depth of the mystery concerning you and illuminated from afar with the Divine Spirit, prophetically declared beforehand that you would become the very Mother of the Master of all."
 
-meMA.Ode6H.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.ode
+meMA.Ode6H.mode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.incipit
 meMA.Ode6H.text = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.text
 
-meMA.Kontakion1.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Kontakion1.mode = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.mode
 meMA.Kontakion1.greekmelody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.greekname
 meMA.Kontakion1.melody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.name
 meMA.Kontakion1.incipit = "…"
 meMA.Kontakion1.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_dedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_dedes.heHE.PaidesEvraion.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_dedes.heHE.PaidesEvraion.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_dedes.heHE.PaidesEvraion.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_dedes.heHE.PaidesEvraion.notmetered
 meMA.Ode7C11.incipit = "You cried out a hymn…"
@@ -275,8 +275,8 @@ meMA.Ode7C1T.melody = he.h.m8_en_US_dedes.heHE.PaidesEvraion.notmetered
 meMA.Ode7C1T.incipit = "O Virgin, you conceived God…"
 meMA.Ode7C1T.text = "O Virgin, you conceived God beyond nature by rising above the laws of nature in your divine conception, and you cried: Blessed are You, O Lord God, unto the ages."
 
-meMA.Ode8C11.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C11.incipit = "O Martyr, you sailed through…"
@@ -300,15 +300,15 @@ meMA.Ode8C1T.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C1T.incipit = "O ever-Virgin, mighty help of…"
 meMA.Ode8C1T.text = "O ever-Virgin, mighty help of the faithful, rescue me from the error of the deceitful dragon that wars against me vehemently and seeks to lay me low. You are the unerring guide of them that hope on you and cry without ceasing: Supremely exalt Christ, O you people, unto the ages."
 
-meMA.Ode8H.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.notmetered
 meMA.Ode9C11.incipit = "O Christina, much-contending Martyr, you…"
@@ -338,20 +338,20 @@ meMA.Ode9C1T.melody = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.notmetered
 meMA.Ode9C1T.incipit = "O Virgin, who loves what…"
 meMA.Ode9C1T.text = "O Virgin, who loves what is good, make my soul good, though it is become evil through sins. By your intercessions, rescue me from the eternal flame."
 
-meMA.Ode9H.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.ode
+meMA.Ode9H.mode = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.incipit
 meMA.Ode9H.text = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.text
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode3
+meMA.Exaposteilarion1.mode = he.a.m3_en_US_dedes.heAU.EnPnevmatiToIero.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_dedes.heAU.EnPnevmatiToIero.greekname
 meMA.Exaposteilarion1.melody = he.a.m3_en_US_dedes.heAU.EnPnevmatiToIero.name
 meMA.Exaposteilarion1.incipit = "We dutifully honor you, *…"
 meMA.Exaposteilarion1.text = "We dutifully honor you, * holy Martyr Christina, * for you became the Master’s * useful and precious vessel. * And also for the martyrs all * truly you were pride and joy, * the glory of virgin maidens; * you were also shown to be * a great healer sent from God * for innocent babes and infants."
 
-meMA.ExapTheotokion.mode = miscellanea_en_US_dedes.misc.Mode3
+meMA.ExapTheotokion.mode = he.a.m3_en_US_dedes.heAU.EnPnevmatiToIero.mode
 meMA.ExapTheotokion.melody = he.a.m3_en_US_dedes.heAU.EnPnevmatiToIero.name
 meMA.ExapTheotokion.incipit = me.m06.d08_en_US_dedes.meMA.ExapTheotokion.incipit
 meMA.ExapTheotokion.text = me.m06.d08_en_US_dedes.meMA.ExapTheotokion.text
@@ -389,7 +389,7 @@ meMA.LaudsTheotokion.melody = ""
 meMA.LaudsTheotokion.incipit = oc.m5.d3_en_US_dedes.ocVE.AposTheotokion.incipit
 meMA.LaudsTheotokion.text = oc.m5.d3_en_US_dedes.ocVE.AposTheotokion.text
 
-meMA.LaudsStavrotheotokion.mode = miscellanea_en_US_dedes.misc.Mode5
+meMA.LaudsStavrotheotokion.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 meMA.LaudsStavrotheotokion.greekmelody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.greekname
 meMA.LaudsStavrotheotokion.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 meMA.LaudsStavrotheotokion.incipit = "…"
@@ -406,7 +406,7 @@ meMA.AposTheotokion.melody = ""
 meMA.AposTheotokion.incipit = oc.m1.d3_en_US_dedes.ocVE.AposTheotokion.incipit
 meMA.AposTheotokion.text = oc.m1.d3_en_US_dedes.ocVE.AposTheotokion.text
 
-meMA.AposStavrotheotokion.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.AposStavrotheotokion.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 meMA.AposStavrotheotokion.greekmelody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.greekname
 meMA.AposStavrotheotokion.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 meMA.AposStavrotheotokion.incipit = oc.m1.d4_en_US_dedes.ocVE.AposTheotokion.incipit

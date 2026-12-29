@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode8
+ocSV.Aposticha1.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocSV.Aposticha1.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocSV.Aposticha2.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocSV.Aposticha2.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocSV.Aposticha3.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocSV.Aposticha3.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -173,13 +173,13 @@ ocMO.Ode3T.melody = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.notmetered
 ocMO.Ode3T.incipit = "O Virgin Mother Mary, you…"
 ocMO.Ode3T.text = "O Virgin Mother Mary, you became the pure temple of Christ. He brought all things into being and ordered them and sustains them, omnificently and omnisciently. I pray you, as His Mother, to ask Him to be gracious to me."
 
-ocMO.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMO.Kathisma11.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMO.Kathisma11.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMO.Kathisma11.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMO.Kathisma11.incipit = "…"
 ocMO.Kathisma11.text = ""
 
-ocMO.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMO.Kathisma12.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMO.Kathisma12.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMO.Kathisma12.incipit = "…"
 ocMO.Kathisma12.text = ""
@@ -259,13 +259,13 @@ ocMO.Ode6T.melody = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.notmetered
 ocMO.Ode6T.incipit = "O all-immaculate, all-holy Lady, you…"
 ocMO.Ode6T.text = "O all-immaculate, all-holy Lady, you became the temple of the uncontainable God. Please pray that I, too, become a temple of His divine grace. Also, keep me safe and sound."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMO.Kathisma21.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMO.Kathisma21.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMO.Kathisma21.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMO.Kathisma21.incipit = "…"
 ocMO.Kathisma21.text = ""
 
-ocMO.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMO.Kathisma22.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMO.Kathisma22.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMO.Kathisma22.incipit = "We ever thank you…"
 ocMO.Kathisma22.text = "We ever thank you, O all-holy Theotokos, * and magnify you the all-pure one; and we worship * and extol your divine Son, Maiden highly favored. * All-merciful Virgin, therefore we cry aloud * unceasingly praying, “Save us, since you are good. * Snatch us out from the frightening * examination of accounts * by demons in the hour of trial. * May we your servants not be ashamed.”"
@@ -335,19 +335,19 @@ ocMO.Ode9T.text = "O Christ my Savior, You dwelt in the Virgin’s womb, and You
 
 ocMA.MM.GodIsTheLord.text = properties_en_US_dedes.media.key
 
-ocMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma11.mode = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma11.greekmelody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma11.melody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.melody
 ocMA.Kathisma11.incipit = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.incipit
 ocMA.Kathisma11.text = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma12.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma12.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma12.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma12.incipit = "After having in truth risen…"
 ocMA.Kathisma12.text = "After having in truth risen from the tomb, You commanded the venerable women * to proclaim Your arising to the Apostles, as it is written. * And Peter ran quickly and came to the sepulcher. * And beholding the light in the tomb, he was quite amazed. * Also he observed that the grave clothes were lying * alone in the sepulcher without the divine body. * And believing he cried aloud, * “Glory be to You, Christ God our Savior, for You save all people, * for You are the Father’s radiance.”"
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma13.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma13.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma13.incipit = "Let us sing hymns in…"
@@ -358,7 +358,7 @@ ocMA.Kathisma21.melody = ""
 ocMA.Kathisma21.incipit = "Human beings sealed Your tomb…"
 ocMA.Kathisma21.text = "Human beings sealed Your tomb, O Savior; an Angel rolled the stone away from the door. The women saw You were resurrected from the dead, and they announced the good tidings to the Disciples in Zion: that You the life of all resurrected, and that the bonds of death have been loosed. Glory to You, O Lord."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma22.mode = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma22.greekmelody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma22.melody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma22.incipit = "The women who were bringing…"
@@ -756,7 +756,7 @@ ocMA.OdeS6C33.melody = he.h.m8_en_US_dedes.heHE.ChitonaMoiParaschou.name
 ocMA.OdeS6C33.incipit = "…"
 ocMA.OdeS6C33.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kontakion.mode = he.a.m8_en_US_dedes.heAU.OsAparchas.mode
 ocMA.Kontakion.melody = he.a.m8_en_US_dedes.heAU.OsAparchas.name
 ocMA.Kontakion.incipit = "When You had risen from…"
 ocMA.Kontakion.text = "When You had risen from the grave, You also raised those who had died and resurrected Adam; and now Eve is celebrating in Your Resurrection, and the ends of the world keep festival, for Your rising from the dead, O Most-Merciful."
@@ -967,17 +967,17 @@ ocMA.Lauds1.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.melody
 ocMA.Lauds1.incipit = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.incipit
 ocMA.Lauds1.text = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.text
 
-ocMA.Lauds2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Lauds2.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocMA.Lauds2.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocMA.Lauds2.incipit = "Lord, even if the Judeans…"
 ocMA.Lauds2.text = "Lord, even if the Judeans had You buried as a lifeless body in a grave, yet a guard of soldiers was watching over You as though a sleeping king; and with a seal they secured the tomb as a treasure-house of life. But You arose and unto our souls granted incorruptibility."
 
-ocMA.Lauds3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Lauds3.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocMA.Lauds3.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocMA.Lauds3.incipit = "Lord, as a weapon…"
 ocMA.Lauds3.text = "Lord, as a weapon against the Adversary You have given us Your holy Cross. Gripped with fear he trembles unable to endure to look upon its might, because it raises the dead, and death itself it neutralized. For this reason we adore Your three-day burial and rising again."
 
-ocMA.Lauds4.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Lauds4.mode = he.a.m8_en_US_dedes.heAU.OAngelosSouKyrie.mode
 ocMA.Lauds4.greekmelody = he.a.m8_en_US_dedes.heAU.OAngelosSouKyrie.greekname
 ocMA.Lauds4.melody = he.a.m8_en_US_dedes.heAU.OAngelosSouKyrie.melody
 ocMA.Lauds4.incipit = he.a.m8_en_US_dedes.heAU.OAngelosSouKyrie.incipit

@@ -30,13 +30,13 @@ daMA.Photagogic1Beginning.text = "By the intercessions of the Forerunner, O Lord
 daMA.Photagogic2Beginning.text = prayers_en_US_dedes.pr.photagogic_begin_Saints.text
 daMA.Photagogic3Beginning.text = prayers_en_US_dedes.pr.photagogic_begin_Theotokos.text
 
-daMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode3
+daMA.Exaposteilarion1.mode = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.mode
 daMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.greekname
 daMA.Exaposteilarion1.melody = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.name
 daMA.Exaposteilarion1.incipit = "St. John the famous Forerunner…"
 daMA.Exaposteilarion1.text = "St. John the famous Forerunner * and baptizer of the Savior, * the Prophet born of a Prophet * and the son of Elizabeth, * was nurtured in the wilderness. * Come all and let us extol him."
 
-daMA.ExapTheotokion1.mode = miscellanea_en_US_dedes.misc.Mode3
+daMA.ExapTheotokion1.mode = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.mode
 daMA.ExapTheotokion1.greekmelody = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.greekname
 daMA.ExapTheotokion1.melody = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.name
 daMA.ExapTheotokion1.incipit = "I have you as mediatrix…"

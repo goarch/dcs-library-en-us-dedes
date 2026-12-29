@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m6.d6_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode6.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera1.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.Stichera1.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 ocVE.Stichera1.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera2.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.Stichera2.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera3.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.Stichera3.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.Stichera3.incipit = "O Shepherd, You ascended the…"
 ocVE.Stichera3.text = "O Shepherd, You ascended the Cross * and, stretching out Your hands, cried out: * Come to me and * be enlightened, mortal men * bedarkened by delusion; * for I am Light. O glory * to You the only Bestower of light."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera4.mode = he.a.m6_en_US_dedes.heAU.IApegnosmeni.mode
 ocVE.Stichera4.greekmelody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.greekname
 ocVE.Stichera4.melody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera5.mode = he.a.m6_en_US_dedes.heAU.IApegnosmeni.mode
 ocVE.Stichera5.melody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.name
 ocVE.Stichera5.incipit = "Lo, I am condemned by…"
 ocVE.Stichera5.text = "Lo, I am condemned by my sins, O Lady, * and by my iniquities am defiled; * and I have displayed contempt for God’s divine commandments. * Cast me not away from your presence, * O pure one, I beseech you. * You are my hope and my protectress, * all-holy Theotokos. * Hence I beg of you to be attentive * to my entreaties and to cleanse me from all stain of sin, * in your great mercy, O Mother of God."
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera6.mode = he.a.m6_en_US_dedes.heAU.IApegnosmeni.mode
 ocVE.Stichera6.melody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.SticTheotokion.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.SticTheotokion.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 ocVE.SticTheotokion.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.SticTheotokion.incipit = "…"
@@ -56,7 +56,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = oc.m6.d2_en_US_dedes.ocVE.Aposticha3.incipit
 ocVE.Aposticha3.text = oc.m6.d2_en_US_dedes.ocVE.Aposticha3.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.AposTheotokion.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.AposTheotokion.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 ocVE.AposTheotokion.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.AposTheotokion.incipit = "O Christ, when You were…"
@@ -77,7 +77,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = oc.m6.d4_en_US_dedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m6.d4_en_US_dedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.Kathisma13.mode = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.Kathisma13.greekmelody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.Kathisma13.melody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.Kathisma13.incipit = "O only Virgin Mother of…"
@@ -93,13 +93,13 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = oc.m6.d4_en_US_dedes.ocMA.Kathisma22.incipit
 ocMA.Kathisma22.text = oc.m6.d4_en_US_dedes.ocMA.Kathisma22.text
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.Kathisma23.mode = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.Kathisma23.greekmelody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.Kathisma23.melody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.Kathisma23.incipit = "The Virgin Mother stood by…"
 ocMA.Kathisma23.text = "The Virgin Mother stood by the cross * of the Lord who became incarnate * without passion from her * in an ineffable manner; * she wept and maternally cried out: “I cannot bear to see You crucified and dead, * who granted breath to everything * that lives upon the earth, * O my Son and my God.”"
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.Kathisma31.mode = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.Kathisma31.greekmelody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.Kathisma31.melody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.Kathisma31.incipit = "…"
@@ -585,44 +585,44 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = oc.m6.d2_en_US_dedes.ocMA.Aposticha3.incipit
 ocMA.Aposticha3.text = oc.m6.d2_en_US_dedes.ocMA.Aposticha3.text
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.AposTheotokion.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocMA.AposTheotokion.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 ocMA.AposTheotokion.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocMA.AposTheotokion.incipit = "As man, I have been…"
 ocMA.AposTheotokion.text = "As man, I have been nailed to a cross, * and truly I am put to death. * As a mortal, I am laid within a tomb, * but as God, I will in glory * rise again on the third day, * O holy Mother, ever-virgin and pure."
 
-ocMA.ApolTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.ApolTheotokion.mode = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.ApolTheotokion.greekmelody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.ApolTheotokion.melody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.ApolTheotokion.incipit = oc.m6.d3_en_US_dedes.ocMA.Kathisma13.incipit
 ocMA.ApolTheotokion.text = oc.m6.d3_en_US_dedes.ocMA.Kathisma13.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes1.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes1.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes1.incipit = oc.m6.d1_en_US_dedes.ocLI.Beatitudes1.incipit
 ocLI.Beatitudes1.text = oc.m6.d1_en_US_dedes.ocLI.Beatitudes1.text
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes2.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes2.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes2.incipit = "Being crucified, O Lord, You…"
 ocLI.Beatitudes2.text = "Being crucified, O Lord, You spread Your arms out * and embraced all the nations, that now extol * Your tender mercy, O Christ our Savior and God."
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes3.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes3.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes3.incipit = "You were nailed upon the…"
 ocLI.Beatitudes3.text = "You were nailed upon the Cross of Your own will, Lord. * Being crucified, You, by Your might, O Christ, * obliterated the stingers of the evil one."
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes4.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes4.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes4.incipit = "Holy Martyrs, having reveled in…"
 ocLI.Beatitudes4.text = "Holy Martyrs, having reveled in the tortures, * you were granted the pleasures of Paradise; * and you unceasingly pray on behalf of the world."
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.BeatitudesTr.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesTr.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesTr.incipit = "Father, Son, and Spirit, reigning…"
 ocLI.BeatitudesTr.text = "Father, Son, and Spirit, reigning as the one God, * we Your servants entreat You, our single Lord, * to extricate us from torments and punishment."
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.BeatitudesT.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesT.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesT.incipit = "Then the Virgin saw You…"
 ocLI.BeatitudesT.text = "Then the Virgin saw You crucified, O Savior, * and she wept, heaving sighs of maternal grief. * She intercedes now for us, that You save us, O Lord."

@@ -27,19 +27,19 @@ peVE.Stichera03.melody = ""
 peVE.Stichera03.incipit = oc.m6.d4_en_US_dedes.ocVE.Aposticha3.incipit
 peVE.Stichera03.text = oc.m6.d4_en_US_dedes.ocVE.Aposticha3.text
 
-peVE.Stichera04.mode = miscellanea_en_US_dedes.misc.Mode8
+peVE.Stichera04.mode = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.mode
 peVE.Stichera04.greekmelody = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.greekname
 peVE.Stichera04.melody = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.name
 peVE.Stichera04.incipit = tr.d014_en_US_dedes.trVE.Stichera01.incipit
 peVE.Stichera04.text = tr.d014_en_US_dedes.trVE.Stichera01.text
 
-peVE.Stichera05.mode = miscellanea_en_US_dedes.misc.Mode8
+peVE.Stichera05.mode = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.mode
 peVE.Stichera05.greekmelody = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.greekname
 peVE.Stichera05.melody = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.name
 peVE.Stichera05.incipit = tr.d014_en_US_dedes.trVE.Stichera02.incipit
 peVE.Stichera05.text = tr.d014_en_US_dedes.trVE.Stichera02.text
 
-peVE.Stichera06.mode = miscellanea_en_US_dedes.misc.Mode8
+peVE.Stichera06.mode = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.mode
 peVE.Stichera06.melody = he.a.m8_en_US_dedes.heAU.OEnEdemParadeisos.name
 peVE.Stichera06.incipit = tr.d014_en_US_dedes.trVE.Stichera03.incipit
 peVE.Stichera06.text = tr.d014_en_US_dedes.trVE.Stichera03.text
@@ -74,7 +74,7 @@ peVE.AposGlory.melody = ""
 peVE.AposGlory.incipit = oc.m6.d7_en_US_dedes.ocVE.Aposticha2.incipit
 peVE.AposGlory.text = oc.m6.d7_en_US_dedes.ocVE.Aposticha2.text
 
-peVE.AposBoth.mode = miscellanea_en_US_dedes.misc.Mode6
+peVE.AposBoth.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 peVE.AposBoth.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 peVE.AposBoth.incipit = oc.m6.d7_en_US_dedes.ocVE.AposTheotokion.incipit
 peVE.AposBoth.text = oc.m6.d7_en_US_dedes.ocVE.AposTheotokion.text
@@ -92,7 +92,7 @@ peVE.ApolTheotokion.melody = ""
 peVE.ApolTheotokion.incipit = tr.d014_en_US_dedes.trVE.ApolTheotokion.incipit
 peVE.ApolTheotokion.text = tr.d014_en_US_dedes.trVE.ApolTheotokion.text
 
-peMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Kathisma11.mode = he.a.m6_en_US_dedes.heAU.AngelikaiDynameis.mode
 peMA.Kathisma11.greekmelody = he.a.m6_en_US_dedes.heAU.AngelikaiDynameis.greekname
 peMA.Kathisma11.melody = he.a.m6_en_US_dedes.heAU.AngelikaiDynameis.name
 peMA.Kathisma11.incipit = oc.m6.d3_en_US_dedes.ocMA.Kathisma32.incipit
@@ -141,47 +141,47 @@ peMA.C1.poet = ""
 peMA.C1.title = titles_en_US_dedes.ti.CanonDead
 peMA.C1.verse = prayers_en_US_dedes.pr.verse_God.text
 
-peMA.Ode1C1H.ode = miscellanea_en_US_dedes.misc.Ode1
-peMA.Ode1C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode1C1H.ode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.ode
+peMA.Ode1C1H.mode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.mode
 peMA.Ode1C1H.greekmelody = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.greekname
 peMA.Ode1C1H.melody = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.melody
 peMA.Ode1C1H.incipit = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.incipit
 peMA.Ode1C1H.text = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.text
 
-peMA.Ode1C11.ode = miscellanea_en_US_dedes.misc.Ode1
-peMA.Ode1C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode1C11.ode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.ode
+peMA.Ode1C11.mode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.mode
 peMA.Ode1C11.greekmelody = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.greekname
 peMA.Ode1C11.melody = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.name
 peMA.Ode1C11.incipit = "You are the Master and…"
 peMA.Ode1C11.text = "You are the Master and Maker, the Judge and Lord * of the souls of everyone and of everything on earth, * and the whole wide world is in Your hand. * Grant repose to those You transfered who believe in You."
 
-peMA.Ode1C12.ode = miscellanea_en_US_dedes.misc.Ode1
-peMA.Ode1C12.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode1C12.ode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.ode
+peMA.Ode1C12.mode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.mode
 peMA.Ode1C12.melody = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.name
 peMA.Ode1C12.incipit = "O Lord, for all the…"
 peMA.Ode1C12.text = "O Lord, for all the deceased of the human race, * of whichever age or rank or their stature in this life, * we implore You. And we fervently entreat * on behalf of those You transferred, that You save them all."
 
-peMA.Ode1C13.ode = miscellanea_en_US_dedes.misc.Ode1
-peMA.Ode1C13.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode1C13.ode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.ode
+peMA.Ode1C13.mode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.mode
 peMA.Ode1C13.melody = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.name
 peMA.Ode1C13.incipit = "With Your immaculate hand You…"
 peMA.Ode1C13.text = "With Your immaculate hand You made me from earth, * O Word; by Your breath of life, You as God gave me a soul. * I implore You now, compassionate Lord, * on behalf of those You took from here, to save them all."
 
-peMA.Ode1C1T.ode = miscellanea_en_US_dedes.misc.Ode1
-peMA.Ode1C1T.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode1C1T.ode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.ode
+peMA.Ode1C1T.mode = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.mode
 peMA.Ode1C1T.melody = he.h.m6_en_US_dedes.heHE.OsEnIpeiroPezefsas.name
 peMA.Ode1C1T.incipit = "You are the refuge and…"
 peMA.Ode1C1T.text = "You are the refuge and champion of the world, * O all-holy Virgin pure, by your fervent prayers for all. * Intercede for us who run to you, * the impenetrable fortress in our time of need."
 
-peMA.Ode3C1H.ode = miscellanea_en_US_dedes.misc.Ode3
-peMA.Ode3C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode3C1H.ode = he.h.m6_en_US_dedes.heHE.OukEstinAgios.ode
+peMA.Ode3C1H.mode = he.h.m6_en_US_dedes.heHE.OukEstinAgios.mode
 peMA.Ode3C1H.greekmelody = he.h.m6_en_US_dedes.heHE.OukEstinAgios.greekname
 peMA.Ode3C1H.melody = he.h.m6_en_US_dedes.heHE.OukEstinAgios.melody
 peMA.Ode3C1H.incipit = he.h.m6_en_US_dedes.heHE.OukEstinAgios.incipit
 peMA.Ode3C1H.text = he.h.m6_en_US_dedes.heHE.OukEstinAgios.text
 
-peMA.Ode3C11.ode = miscellanea_en_US_dedes.misc.Ode3
-peMA.Ode3C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode3C11.ode = he.h.m6_en_US_dedes.heHE.OukEstinAgios.ode
+peMA.Ode3C11.mode = he.h.m6_en_US_dedes.heHE.OukEstinAgios.mode
 peMA.Ode3C11.greekmelody = he.h.m6_en_US_dedes.heHE.OukEstinAgios.greekname
 peMA.Ode3C11.melody = he.h.m6_en_US_dedes.heHE.OukEstinAgios.notmetered
 peMA.Ode3C11.incipit = "O Christ, the one who…"
@@ -205,27 +205,27 @@ peMA.Ode3C1T.melody = he.h.m6_en_US_dedes.heHE.OukEstinAgios.notmetered
 peMA.Ode3C1T.incipit = "O Lady Theotokos, the mighty…"
 peMA.Ode3C1T.text = "O Lady Theotokos, the mighty hope of the world, do not reject us who always run to you with longing; but rather by your entreaties, rescue from all troubles those who honor you."
 
-peMA.Ode3Kathisma1.mode = miscellanea_en_US_dedes.misc.Mode8
+peMA.Ode3Kathisma1.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 peMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 peMA.Ode3Kathisma1.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 peMA.Ode3Kathisma1.incipit = "O Creator of all things…"
 peMA.Ode3Kathisma1.text = "O Creator of all things by Your command, * we implore You, our God who is placable, * and pray You to grant repose to all Christians who died in faith, * to our relatives, forebears, our parents and grandparents, * siblings, friends, and all people, married, single, both rich and poor, * likewise kings and rulers, men and women monastics. * We pray You for their repose, that You grant them a place of rest, * where the Saints and the Righteous dwell. * Christ, You are our Master and King. On behalf of all Your servants we entreat, * that You grant them forgiveness of all their transgressions and sins."
 
-peMA.Ode3Kathisma2.mode = miscellanea_en_US_dedes.misc.Mode8
+peMA.Ode3Kathisma2.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 peMA.Ode3Kathisma2.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 peMA.Ode3Kathisma2.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 peMA.Ode3Kathisma2.incipit = me.m06.d29_en_US_dedes.meMA.Kathisma2T.incipit
 peMA.Ode3Kathisma2.text = me.m06.d29_en_US_dedes.meMA.Kathisma2T.text
 
-peMA.Ode4C1H.ode = miscellanea_en_US_dedes.misc.Ode4
-peMA.Ode4C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode4C1H.ode = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.ode
+peMA.Ode4C1H.mode = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.mode
 peMA.Ode4C1H.greekmelody = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.greekname
 peMA.Ode4C1H.melody = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.melody
 peMA.Ode4C1H.incipit = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.incipit
 peMA.Ode4C1H.text = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.text
 
-peMA.Ode4C11.ode = miscellanea_en_US_dedes.misc.Ode4
-peMA.Ode4C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode4C11.ode = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.ode
+peMA.Ode4C11.mode = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.mode
 peMA.Ode4C11.greekmelody = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.greekname
 peMA.Ode4C11.melody = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.notmetered
 peMA.Ode4C11.incipit = "O Lord and Shepherd, You…"
@@ -249,15 +249,15 @@ peMA.Ode4C1T.melody = he.h.m6_en_US_dedes.heHE.ChristosMouDynamis.notmetered
 peMA.Ode4C1T.incipit = "O all-holy Virgin, you gave…"
 peMA.Ode4C1T.text = "O all-holy Virgin, you gave birth to the holy God of the Saints. Implore Him now, with your divine supplications, that those whom He has transferred be placed in the delightful dwellings of the Saints."
 
-peMA.Ode5C1H.ode = miscellanea_en_US_dedes.misc.Ode5
-peMA.Ode5C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode5C1H.ode = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.ode
+peMA.Ode5C1H.mode = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.mode
 peMA.Ode5C1H.greekmelody = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.greekname
 peMA.Ode5C1H.melody = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.melody
 peMA.Ode5C1H.incipit = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.incipit
 peMA.Ode5C1H.text = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.text
 
-peMA.Ode5C11.ode = miscellanea_en_US_dedes.misc.Ode5
-peMA.Ode5C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode5C11.ode = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.ode
+peMA.Ode5C11.mode = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.mode
 peMA.Ode5C11.greekmelody = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.greekname
 peMA.Ode5C11.melody = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.notmetered
 peMA.Ode5C11.incipit = "Behold, the divine choirs of…"
@@ -281,15 +281,15 @@ peMA.Ode5C1T.melody = he.h.m6_en_US_dedes.heHE.ToTheioFengeiSou.notmetered
 peMA.Ode5C1T.incipit = "All of us, of every…"
 peMA.Ode5C1T.text = "All of us, of every race and language, whether still alive or having died believing correctly, have you, immaculate Lady, as our helper. Now we pray that you intercede with the Lord, that in the next life we may attain repose."
 
-peMA.Ode6C1H.ode = miscellanea_en_US_dedes.misc.Ode6
-peMA.Ode6C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode6C1H.ode = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.ode
+peMA.Ode6C1H.mode = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.mode
 peMA.Ode6C1H.greekmelody = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.greekname
 peMA.Ode6C1H.melody = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.melody
 peMA.Ode6C1H.incipit = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.incipit
 peMA.Ode6C1H.text = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.text
 
-peMA.Ode6C11.ode = miscellanea_en_US_dedes.misc.Ode6
-peMA.Ode6C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode6C11.ode = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.ode
+peMA.Ode6C11.mode = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.mode
 peMA.Ode6C11.greekmelody = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.greekname
 peMA.Ode6C11.melody = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.notmetered
 peMA.Ode6C11.incipit = "Be merciful, O Master. Be…"
@@ -330,15 +330,15 @@ peSY.commemoration.narration.p06 = "[paragraph 06]"
 peSY.commemoration.narration.p07 = "[paragraph 07]"
 peSY.lastline = "O Master Christ, assign the souls of those who have already reposed to the dwellings of the Righteous, and have mercy on us, as the only Immortal One. Amen."
 
-peMA.Ode7C1H.ode = miscellanea_en_US_dedes.misc.Ode7
-peMA.Ode7C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode7C1H.ode = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.ode
+peMA.Ode7C1H.mode = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.mode
 peMA.Ode7C1H.greekmelody = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.greekname
 peMA.Ode7C1H.melody = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.melody
 peMA.Ode7C1H.incipit = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.incipit
 peMA.Ode7C1H.text = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.text
 
-peMA.Ode7C11.ode = miscellanea_en_US_dedes.misc.Ode7
-peMA.Ode7C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode7C11.ode = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.ode
+peMA.Ode7C11.mode = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.mode
 peMA.Ode7C11.greekmelody = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.greekname
 peMA.Ode7C11.melody = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.notmetered
 peMA.Ode7C11.incipit = "Savior, when You come with…"
@@ -362,15 +362,15 @@ peMA.Ode7C1T.melody = he.h.m6_en_US_dedes.heHE.DrosovolonMenTinKaminon.notmetere
 peMA.Ode7C1T.incipit = "O pure Mother of God…"
 peMA.Ode7C1T.text = "O pure Mother of God, only you are a bridge for the world, transporting human beings to God. By your intercessions, save from all necessity and corruption, those who ended their life with hope and love for you."
 
-peMA.Ode8C1H.ode = miscellanea_en_US_dedes.misc.Ode8
-peMA.Ode8C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode8C1H.ode = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.ode
+peMA.Ode8C1H.mode = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.mode
 peMA.Ode8C1H.greekmelody = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.greekname
 peMA.Ode8C1H.melody = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.melody
 peMA.Ode8C1H.incipit = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.incipit
 peMA.Ode8C1H.text = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.text
 
-peMA.Ode8C11.ode = miscellanea_en_US_dedes.misc.Ode8
-peMA.Ode8C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode8C11.ode = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.ode
+peMA.Ode8C11.mode = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.mode
 peMA.Ode8C11.greekmelody = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.greekname
 peMA.Ode8C11.melody = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.notmetered
 peMA.Ode8C11.incipit = "O Lord and Savior, our…"
@@ -394,15 +394,15 @@ peMA.Ode8C1T.melody = he.h.m6_en_US_dedes.heHE.EkstithiFrittonOurane.notmetered
 peMA.Ode8C1T.incipit = "O immaculate Virgin, only you…"
 peMA.Ode8C1T.text = "O immaculate Virgin, only you truly reversed the curse on Eve, and you became the source of life to those on earth. Therefore, by your intercessions, make worthy of eternal life all who have departed from temporal life, so that we may extol You, unto all the ages."
 
-peMA.Ode9C1H.ode = miscellanea_en_US_dedes.misc.Ode9
-peMA.Ode9C1H.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode9C1H.ode = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.ode
+peMA.Ode9C1H.mode = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.mode
 peMA.Ode9C1H.greekmelody = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.greekname
 peMA.Ode9C1H.melody = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.melody
 peMA.Ode9C1H.incipit = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.incipit
 peMA.Ode9C1H.text = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.text
 
-peMA.Ode9C11.ode = miscellanea_en_US_dedes.misc.Ode9
-peMA.Ode9C11.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Ode9C11.ode = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.ode
+peMA.Ode9C11.mode = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.mode
 peMA.Ode9C11.greekmelody = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.greekname
 peMA.Ode9C11.melody = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.notmetered
 peMA.Ode9C11.incipit = "O merciful Lord, now the…"
@@ -426,36 +426,36 @@ peMA.Ode9C1T.melody = he.h.m6_en_US_dedes.heHE.AporeiPasaGlossa.notmetered
 peMA.Ode9C1T.incipit = "Most holy Virgin and Lady…"
 peMA.Ode9C1T.text = "Most holy Virgin and Lady of the world, you are the shelter of all, both the living and the dead; and you are the calmness, the glory, the delight and the relief of those who have obtained you as their defender, helper, and deliverer, O good one. Therefore, save them all, by your prayers."
 
-peMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode3
+peMA.Exaposteilarion1.mode = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.mode
 peMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.greekname
 peMA.Exaposteilarion1.melody = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.name
 peMA.Exaposteilarion1.incipit = "As we observe this memorial…"
 peMA.Exaposteilarion1.text = "As we observe this memorial * of all who have reposed in Christ, * let us the faithful also * remember our own final day, * and let us always entreat Christ * for ourselves and for them as well."
 
-peMA.ExapTheotokion.mode = miscellanea_en_US_dedes.misc.Mode3
+peMA.ExapTheotokion.mode = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.mode
 peMA.ExapTheotokion.melody = he.a.m3_en_US_dedes.heAU.OOuranonToisAstrois.name
 peMA.ExapTheotokion.incipit = da.d7_en_US_dedes.daMA.ExapTheotokion1.incipit
 peMA.ExapTheotokion.text = da.d7_en_US_dedes.daMA.ExapTheotokion1.text
 
-peMA.Lauds1.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Lauds1.mode = he.a.m6_en_US_dedes.heAU.IApegnosmeni.mode
 peMA.Lauds1.greekmelody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.greekname
 peMA.Lauds1.melody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.name
 peMA.Lauds1.incipit = "The finality of a person’s…"
 peMA.Lauds1.text = "The finality of a person’s death is awful; * and the Master’s judgment to come is also dreadful. * For in Hell is prepared the unquenchable fire, * there is the sleepless worm that tortures, * and the gnashing of teeth, and don’t forget the outer darkness, the everlasting sentence. * Therefore let us cry out to the Savior: * “To those You chose from what is temporal grant repose, * because of Your great mercy.”"
 
-peMA.Lauds2.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Lauds2.mode = he.a.m6_en_US_dedes.heAU.IApegnosmeni.mode
 peMA.Lauds2.greekmelody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.greekname
 peMA.Lauds2.melody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.name
 peMA.Lauds2.incipit = "All who are engrossed in…"
 peMA.Lauds2.text = "All who are engrossed in mundane existence, * come and be amazed as we look within the caskets. * Behold, the illusion of the world and its deception. * Where is the beauty of the body, * and the glory of wealth, where is the pride in one’s position? Truly all this is useless. * Therefore let us cry out to the Savior: * “To those You chose from what is temporal grant repose, * because of Your great mercy.”"
 
-peMA.Lauds3.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Lauds3.mode = he.a.m6_en_US_dedes.heAU.IApegnosmeni.mode
 peMA.Lauds3.greekmelody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.greekname
 peMA.Lauds3.melody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.name
 peMA.Lauds3.incipit = "Once upon a throne, he…"
 peMA.Lauds3.text = "Once upon a throne, he is in the grave now. * Once in royal purple, he is decaying. * No longer upon a throne, but in a tomb now he is lying. * See how imperial authority has left him. * See how every person’s life passes like a dream and is finished. * Therefore let us cry out to the Savior: * “To those You chose from what is temporal grant repose, * because of Your great mercy.”"
 
-peMA.Lauds4.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Lauds4.mode = he.a.m6_en_US_dedes.heAU.IApegnosmeni.mode
 peMA.Lauds4.melody = he.a.m6_en_US_dedes.heAU.IApegnosmeni.name
 peMA.Lauds4.incipit = "Savior, we entreat You for…"
 peMA.Lauds4.text = "Savior, we entreat You for every person * who has died in whichever way and passed on * from this life in hopes of everlasting life, O Master, * people of every race and station, * of every age and stature, both men and women, youths and children, * and even newborn infants. * In Your gracious benevolence, place them in the bosom of Abraham, in a place of rest, * because of Your great mercy."
@@ -470,7 +470,7 @@ peMA.LaudsBoth.melody = ""
 peMA.LaudsBoth.incipit = oc.m6.d7_en_US_dedes.ocMA.LaudsTheotokion.incipit
 peMA.LaudsBoth.text = oc.m6.d7_en_US_dedes.ocMA.LaudsTheotokion.text
 
-peMA.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.Aposticha1.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 peMA.Aposticha1.greekmelody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.greekname
 peMA.Aposticha1.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 peMA.Aposticha1.incipit = oc.m6.d7_en_US_dedes.ocMA.Aposticha1.incipit
@@ -491,7 +491,7 @@ peMA.AposGlory.melody = ""
 peMA.AposGlory.incipit = tr.d014_en_US_dedes.trMA.AposGlory.incipit
 peMA.AposGlory.text = tr.d014_en_US_dedes.trMA.AposGlory.text 
 
-peMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+peMA.AposTheotokion.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 peMA.AposTheotokion.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 peMA.AposTheotokion.incipit = oc.m6.d7_en_US_dedes.ocMA.AposTheotokion.incipit
 peMA.AposTheotokion.text = oc.m6.d7_en_US_dedes.ocMA.AposTheotokion.text

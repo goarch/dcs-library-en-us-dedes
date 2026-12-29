@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m2.d6_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode2.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera1.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera1.incipit = oc.m2.d4_en_US_dedes.ocVE.Stichera1.incipit
 ocVE.Stichera1.text = oc.m2.d4_en_US_dedes.ocVE.Stichera1.text
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera2.incipit = oc.m2.d4_en_US_dedes.ocVE.Stichera2.incipit
 ocVE.Stichera2.text = oc.m2.d4_en_US_dedes.ocVE.Stichera2.text
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera3.incipit = "Savior, and the Life…"
 ocVE.Stichera3.text = "Savior, and the Life of all the world, * when the lawless people suspended You on a wooden cross, * all creation, horrified, then quaked in fear and awe. * By Your might and divinity * the kingdom of Hades * disappeared, accompanied by the dominion of death. * Then, too, did the forefather Adam * joyfully cry out to You: Glory * to Your condescension and benevolence."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera4.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera4.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera4.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera4.incipit = "Pure one, we entreat you…"
 ocVE.Stichera4.text = "Pure one, we entreat you to incline * unto our petition and grant us your servants founts of tears * so that we may weep and thereby wash away the stains * of our sins, O all-blameless one, * and also extinguish * the flame of the never-ending and most bitter fire. * For indeed you answer the prayers * of those who wholeheartedly call on * you the holy Mother of our Lord and God."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera5.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera5.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera6.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera6.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.SticTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.SticTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = oc.m2.d2_en_US_dedes.ocVE.Aposticha3.incipit
 ocVE.Aposticha3.text = oc.m2.d2_en_US_dedes.ocVE.Aposticha3.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.AposTheotokion.incipit = oc.m2.d4_en_US_dedes.ocVE.SticTheotokion.incipit
@@ -76,7 +76,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = oc.m2.d4_en_US_dedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m2.d4_en_US_dedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma13.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMA.Kathisma13.greekmelody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.greekname
 ocMA.Kathisma13.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.name
 ocMA.Kathisma13.incipit = "When the Ewe-lamb and Virgin…"
@@ -638,7 +638,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = oc.m2.d2_en_US_dedes.ocMA.Aposticha3.incipit
 ocMA.Aposticha3.text = oc.m2.d2_en_US_dedes.ocMA.Aposticha3.text
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.AposTheotokion.incipit = "When the Ewe-lamb saw You…"

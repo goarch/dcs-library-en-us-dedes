@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocSV.Aposticha1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocSV.Aposticha1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocSV.Aposticha1.incipit = "For all who are troubled…"
 ocSV.Aposticha1.text = "For all who are troubled you are joy, * and of the abused a protectress, the paupers’ nourishment, * strangers’ consolation and a walking staff of the blind, * visitation of the infirm, * assistance and shelter * for the weary and oppressed, help of the orphans as well. * Hasten to deliver your servants, * fervently we beg you, O pure one, * since you are the Mother of the Most High God."
 
-ocSV.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocSV.Aposticha2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocSV.Aposticha2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocSV.Aposticha3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocSV.Aposticha3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -252,13 +252,13 @@ ocMO.Ode6T.melody = he.h.m2_en_US_dedes.heHE.EnAvyssoPtaismaton.notmetered
 ocMO.Ode6T.incipit = "O Virgin, the Most High…"
 ocMO.Ode6T.text = "O Virgin, the Most High secretly became man from you, putting on human nature entirely; and He illumined me with the thrice-radiant light."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMO.Kathisma21.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMO.Kathisma21.greekmelody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.greekname
 ocMO.Kathisma21.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.name
 ocMO.Kathisma21.incipit = "…"
 ocMO.Kathisma21.text = ""
 
-ocMO.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMO.Kathisma22.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMO.Kathisma22.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.name
 ocMO.Kathisma22.incipit = "…"
 ocMO.Kathisma22.text = ""
@@ -686,7 +686,7 @@ ocMA.OdeS6C32.melody = he.h.m2_en_US_dedes.heHE.IchouRimatonDeiseos.name
 ocMA.OdeS6C32.incipit = "…"
 ocMA.OdeS6C32.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kontakion.mode = he.a.m2_en_US_dedes.heAU.TaAnoZiton.mode
 ocMA.Kontakion.melody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.name
 ocMA.Kontakion.incipit = "You rose from the tomb…"
 ocMA.Kontakion.text = "You rose from the tomb, O Savior all-powerful, and Hades beheld the marvel and was struck with fear, and the dead were rising up, and creation beholds and rejoices with You, and Adam is also exultant; O my Savior, and the world ever sings Your praise."
@@ -914,42 +914,42 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = ho.ho03_en_US_dedes.hoMA.SunTroparion1.incipit
 ocMA.ApolTheotokion.text = ho.ho03_en_US_dedes.hoMA.SunTroparion1.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.Beatitudes1.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes1.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes1.incipit = "We present You the robber’s words…"
 ocLI.Beatitudes1.text = "We present You the robber’s words and we prayerfully echo them; and like him we cry out, O Savior: In Your kingdom remember us."
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.Beatitudes2.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes2.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes2.incipit = "We present You the Cross…"
 ocLI.Beatitudes2.text = "We present You the Cross, O Lord, that You suffered on our behalf, to forgive our sins and offenses, O benevolent Savior Christ."
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.Beatitudes3.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes3.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes3.incipit = "Lord, we honor Your burial…"
 ocLI.Beatitudes3.text = "Lord, we honor Your burial and Your rising, by which You freed * the world from corruption, O God, in Your benevolence."
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.Beatitudes4.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes4.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes4.incipit = "By Your own death was…"
 ocLI.Beatitudes4.text = "By Your own death was death itself swallowed up, O our Savior Christ; by Your resurrection You rescued the world and You saved mankind."
 
-ocLI.Beatitudes5.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.Beatitudes5.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes5.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes5.incipit = "When the souls who were…"
 ocLI.Beatitudes5.text = "When the souls who were lying in the darkness of the netherworld saw You, Christ, the true light, in Hades, they rose and were granted life."
 
-ocLI.Beatitudes6.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.Beatitudes6.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes6.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes6.incipit = "When You rose from the…"
 ocLI.Beatitudes6.text = "When You rose from the sepulcher, You commanded the Myrrh-bearing women to inform Your Disciples that You had risen from the dead."
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.BeatitudesTr.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.BeatitudesTr.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.BeatitudesTr.incipit = "Come, believers, and glorify and…"
 ocLI.BeatitudesTr.text = "Come, believers, and glorify and adore and with faith extol the Father and the Son and the Spirit, our one God in Trinity."
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_dedes.misc.Mode2
+ocLI.BeatitudesT.mode = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.mode
 ocLI.BeatitudesT.melody = he.h.m2_en_US_dedes.heHE.SyToLogoSouKyrie.name
 ocLI.BeatitudesT.incipit = "We salute you and say…"
 ocLI.BeatitudesT.text = "We salute you and say, Rejoice, fiery throne and unwedded Bride. Rejoice, holy Virgin, for you gave birth to God for humanity."

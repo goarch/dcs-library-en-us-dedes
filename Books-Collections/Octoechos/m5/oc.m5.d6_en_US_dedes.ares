@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m5.d6_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode5.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.Stichera1.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera1.greekmelody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera1.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera1.incipit = "Wishing, O most benevolent Lord…"
 ocVE.Stichera1.text = "Wishing, O most benevolent Lord, * to end the troubles and reproaches on mortal men, * You suffered a most disgraceful death * by crucifixion for all, * O forbearing Savior, and You tasted gall, * in this way removing all our most venomous bitterness. * And You were wounded with a lance in Your spotless side, * thereby granting healing, O Master, unto our wounds. * Glorious was Your death upon * the Cross that we now extol. * With veneration we honor * the lance, the sponge, and the reed as well, * through which did You freely * grant Your peace and Your great mercy unto the universe."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.Stichera2.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera2.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera2.incipit = "Moses Your mighty servant…"
 ocVE.Stichera2.text = "Moses Your mighty servant, O Christ, * set up a brazen serpent, thus saving mortals from * the harm of the poison bite of the deadly serpents, and thus * prefigured Your Passion, O compassionate, * longsuffering Lord. And now, on a cross You were crucified, * and hence the world has been redeemed from the serpent’s harm * and has been uplifted from earth unto heaven’s heights. * Therefore exultantly we sing * extolling Your sovereignty, * O most benevolent Master, we venerate Your all-holy Cross. * For all of creation * has through it obtained great mercy and easy-gotten worth."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.Stichera3.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera3.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.Stichera4.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera4.greekmelody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera4.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera4.incipit = "Lady, since the shoulders of…"
 ocVE.Stichera4.text = "Lady, since the shoulders of my soul * indeed are always heavy laden with multitudes * of sins and with grievous hardships, * and I am bowed to the ground, * I dare not to lift up my eyes toward the heights. * And therefore I cry to you from the depths of my heart and say: * On me have mercy, you who ushered into the world * from your spotless womb the compassionate God of all. * Show your illimitable store * of marvelous miracles, * and also stretch out your holy * and undefiled hands unto your Son, * O Virgin, and grant me, * by your fervent supplications, salvation of my soul."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.Stichera5.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera5.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.Stichera6.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera6.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.SticTheotokion.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.SticTheotokion.greekmelody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.greekname
 ocVE.SticTheotokion.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = oc.m5.d2_en_US_dedes.ocVE.Aposticha3.incipit
 ocVE.Aposticha3.text = oc.m5.d2_en_US_dedes.ocVE.Aposticha3.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.AposTheotokion.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocVE.AposTheotokion.greekmelody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.greekname
 ocVE.AposTheotokion.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocVE.AposTheotokion.incipit = "As I behold the lance…"
@@ -76,31 +76,31 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = oc.m5.d4_en_US_dedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m5.d4_en_US_dedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma13.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma13.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma13.incipit = "…"
 ocMA.Kathisma13.text = ""
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma21.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma21.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma21.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.notmetered
 ocMA.Kathisma21.incipit = oc.m5.d4_en_US_dedes.ocMA.Kathisma21.incipit
 ocMA.Kathisma21.text = oc.m5.d4_en_US_dedes.ocMA.Kathisma21.text
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma22.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma22.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma22.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma22.incipit = oc.m5.d4_en_US_dedes.ocMA.Kathisma22.incipit
 ocMA.Kathisma22.text = oc.m5.d4_en_US_dedes.ocMA.Kathisma22.text
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma23.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma23.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma23.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma31.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma31.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma31.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma31.incipit = "…"
@@ -111,7 +111,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "…"
 ocMA.Kathisma32.text = ""
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma33.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma33.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma33.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma33.incipit = "…"

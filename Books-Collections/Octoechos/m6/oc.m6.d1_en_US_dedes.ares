@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode6
+ocSV.Aposticha1.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 ocSV.Aposticha1.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode6
+ocSV.Aposticha2.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 ocSV.Aposticha2.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 ocSV.Aposticha2.incipit = "Virgin, noble and all-pure…"
 ocSV.Aposticha2.text = "Virgin, noble and all-pure, * Isaiah saw it beforehand, * for his mind was purified; * and he prophesied that you * would conceive and bear * the Creator of the world. * Only you are blameless * of all women from eternity. * Therefore I pray to you: * Purify my heart, which has been defiled. * And grant that I may once again * enjoy the divine and celestial light * of your Son, O Maiden, * and grant to me a place at His right hand * when, as is written, He sits to judge * all the world on Judgment Day."
 
-ocSV.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode6
+ocSV.Aposticha3.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 ocSV.Aposticha3.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -108,7 +108,7 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "…"
 ocVE.AposTheotokion.text = ""
 
-ocVE.Apolytikion.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Apolytikion.mode = he.a.m6_en_US_dedes.heAU.AngelikaiDynameis.mode
 ocVE.Apolytikion.greekmelody = he.a.m6_en_US_dedes.heAU.AngelikaiDynameis.greekname
 ocVE.Apolytikion.melody = he.a.m6_en_US_dedes.heAU.AngelikaiDynameis.melody
 ocVE.Apolytikion.incipit = he.a.m6_en_US_dedes.heAU.AngelikaiDynameis.incipit
@@ -174,13 +174,13 @@ ocMO.Ode3T.melody = he.h.m8_en_US_dedes.heHE.OukEstinAgios.name
 ocMO.Ode3T.incipit = "…"
 ocMO.Ode3T.text = ""
 
-ocMO.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMO.Kathisma11.mode = he.a.m6_en_US_dedes.heAU.TinYperImon.mode
 ocMO.Kathisma11.greekmelody = he.a.m6_en_US_dedes.heAU.TinYperImon.greekname
 ocMO.Kathisma11.melody = he.a.m6_en_US_dedes.heAU.TinYperImon.name
 ocMO.Kathisma11.incipit = "…"
 ocMO.Kathisma11.text = ""
 
-ocMO.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMO.Kathisma12.mode = he.a.m6_en_US_dedes.heAU.TinYperImon.mode
 ocMO.Kathisma12.melody = he.a.m6_en_US_dedes.heAU.TinYperImon.name
 ocMO.Kathisma12.incipit = "…"
 ocMO.Kathisma12.text = ""
@@ -254,13 +254,13 @@ ocMO.Ode6T.melody = he.h.m6_en_US_dedes.heHE.TouViouTinThalassan.name
 ocMO.Ode6T.incipit = "…"
 ocMO.Ode6T.text = ""
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMO.Kathisma21.mode = he.a.m6_en_US_dedes.heAU.TinYperImon.mode
 ocMO.Kathisma21.greekmelody = he.a.m6_en_US_dedes.heAU.TinYperImon.greekname
 ocMO.Kathisma21.melody = he.a.m6_en_US_dedes.heAU.TinYperImon.name
 ocMO.Kathisma21.incipit = "…"
 ocMO.Kathisma21.text = ""
 
-ocMO.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMO.Kathisma22.mode = he.a.m6_en_US_dedes.heAU.TinYperImon.mode
 ocMO.Kathisma22.melody = he.a.m6_en_US_dedes.heAU.TinYperImon.name
 ocMO.Kathisma22.incipit = "…"
 ocMO.Kathisma22.text = ""
@@ -1033,42 +1033,42 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = ho.ho03_en_US_dedes.hoMA.SunTroparion2.incipit
 ocMA.ApolTheotokion.text = ho.ho03_en_US_dedes.hoMA.SunTroparion2.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes1.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes1.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes1.incipit = "Like the robber I entreat…"
 ocLI.Beatitudes1.text = "Like the robber I entreat You, O my Savior, * when You come in Your kingdom, remember me, * O Lord, and save me, O only benevolent God."
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes2.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes2.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes2.incipit = "Through a tree was Adam…"
 ocLI.Beatitudes2.text = "Through a tree was Adam tricked, but You saved him * through a tree, and You saved the robber as well * who cried to You, Lord: In Your kingdom remember me."
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes3.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes3.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes3.incipit = "After smashing Hades’ bars and…"
 ocLI.Beatitudes3.text = "After smashing Hades’ bars and gates, O Savior, * as the Giver of life You raised all the dead, * who shouted: Glory to Your resurrection, O Lord."
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes4.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes4.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes4.incipit = "By Your burial You plundered…"
 ocLI.Beatitudes4.text = "By Your burial You plundered death, O Savior, * and by Your resurrection You filled all things * with joy and gladness. Remember me, O merciful Lord."
 
-ocLI.Beatitudes5.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes5.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes5.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes5.incipit = "When the Myrrh-bearing women came…"
 ocLI.Beatitudes5.text = "When the Myrrh-bearing women came in earnest * to the sepulcher, they heard the Angel say: * The Lord has risen, illumining the universe."
 
-ocLI.Beatitudes6.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes6.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes6.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes6.incipit = "O believers, all together now…"
 ocLI.Beatitudes6.text = "O believers, all together now extol Christ * who was nailed to the tree of the Cross for us * and who delivered the world from deception and death."
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.BeatitudesTr.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesTr.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesTr.incipit = "To the Father and the…"
 ocLI.BeatitudesTr.text = "To the Father and the Son and Holy Spirit * we send up sacred hymns of doxology * and say: O Holy Trinity, save our souls."
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.BeatitudesT.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesT.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesT.incipit = "In the latter days, ineffably…"
 ocLI.BeatitudesT.text = "In the latter days, ineffably conceiving, * you gave birth to the Lord who created you. * O Virgin, save us who magnify you in song."

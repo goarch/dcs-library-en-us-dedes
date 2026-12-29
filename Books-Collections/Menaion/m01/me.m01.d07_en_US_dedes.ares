@@ -41,18 +41,18 @@ meVE.Stichera03.melody = ""
 meVE.Stichera03.incipit = me.m01.d06_en_US_dedes.meVE.Stichera03.incipit
 meVE.Stichera03.text = me.m01.d06_en_US_dedes.meVE.Stichera03.text
 
-meVE.Stichera04.mode = miscellanea_en_US_dedes.misc.Mode1
+meVE.Stichera04.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 meVE.Stichera04.greekmelody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.greekname
 meVE.Stichera04.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 meVE.Stichera04.incipit = "O Baptist and Forerunner of…"
 meVE.Stichera04.text = "O Baptist and Forerunner of Christ, * God-inspired and praised by all, we call you blest, and so doing we are glorifying Christ, * who in River Jordan * bowed His holy head to you, * and sanctified the nature of humankind. Now pray to Him for us, * and entreat Him that surpassing peace * and great mercy * be upon our souls bestowed."
 
-meVE.Stichera05.mode = miscellanea_en_US_dedes.misc.Mode1
+meVE.Stichera05.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 meVE.Stichera05.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 meVE.Stichera05.incipit = "O wise John the Forerunner…"
 meVE.Stichera05.text = "O wise John the Forerunner of Christ, * you beheld the Father’s ineffable glory from heaven, and you saw His only Son * standing in the water, * and the Spirit as a dove * which came upon Him, and which does purify and sanctify the world. * Thus, O mystic of the Trinity, we extol you, * and honor your sacred feast."
 
-meVE.Stichera06.mode = miscellanea_en_US_dedes.misc.Mode1
+meVE.Stichera06.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 meVE.Stichera06.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 meVE.Stichera06.incipit = "By Christ’s grace divine you…"
 meVE.Stichera06.text = "By Christ’s grace divine you were made strong, * Forerunner and Baptist John, and thus you showed us the Lamb of God who takes away the sins * of the world. And back then * on this day you joyfully did send those two disciples to follow Him. Now pray to Him for us, * and entreat Him that surpassing peace * and great mercy * be upon our souls bestowed."
@@ -69,18 +69,18 @@ meVE.SticBoth.melody = ""
 meVE.SticBoth.incipit = me.m01.d06_en_US_dedes.meMA.PostGospelIdiomelon.incipit
 meVE.SticBoth.text = me.m01.d06_en_US_dedes.meMA.PostGospelIdiomelon.text
 
-meVE.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Aposticha1.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Aposticha1.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 meVE.Aposticha1.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Aposticha1.incipit = "…"
 meVE.Aposticha1.text = ""
 
-meVE.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Aposticha2.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Aposticha2.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Aposticha2.incipit = "…"
 meVE.Aposticha2.text = ""
 
-meVE.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Aposticha3.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Aposticha3.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Aposticha3.incipit = "…"
 meVE.Aposticha3.text = ""
@@ -102,13 +102,13 @@ meVE.Apolytikion1.melody = ""
 meVE.Apolytikion1.incipit = me.m08.d29_en_US_dedes.meVE.Apolytikion1.incipit
 meVE.Apolytikion1.text = me.m08.d29_en_US_dedes.meVE.Apolytikion1.text
 
-meMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Kathisma11.mode = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.mode
 meMA.Kathisma11.greekmelody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.greekname
 meMA.Kathisma11.melody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.name
 meMA.Kathisma11.incipit = "When Jesus, who was born…"
 meMA.Kathisma11.text = "When Jesus, who was born of the holy Virgin Mary, * was being baptized by John in the River Jordan, * the Spirit descended on Him, * appearing in the form of a dove. * And therefore the Prophet cried out and said * together with the Angels: * Glory to Your advent, O Christ; * Glory to Your eternal rule! * Glory to Your plan for saving us, only benevolent God!”"
 
-meMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Kathisma21.mode = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.mode
 meMA.Kathisma21.greekmelody = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.greekname
 meMA.Kathisma21.melody = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.name
 meMA.Kathisma21.incipit = "When he saw You in…"
@@ -121,8 +121,8 @@ meMA.C1.poet = poets_en_US_dedes.po.Theofanous
 meMA.C1.title = titles_en_US_dedes.ti.CanonForerunner
 meMA.C1.verse = prayers_en_US_dedes.pr.verse_Baptist.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_dedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode1C11.ode = he.h.m2_en_US_dedes.heHE.ToTinAvaton.ode
+meMA.Ode1C11.mode = he.h.m2_en_US_dedes.heHE.ToTinAvaton.mode
 meMA.Ode1C11.greekmelody = he.h.m2_en_US_dedes.heHE.ToTinAvaton.greekname
 meMA.Ode1C11.melody = he.h.m2_en_US_dedes.heHE.ToTinAvaton.notmetered
 meMA.Ode1C11.incipit = "I am immersed in the…"
@@ -152,8 +152,8 @@ meMA.Ode1C1T.melody = he.h.m2_en_US_dedes.heHE.ToTinAvaton.notmetered
 meMA.Ode1C1T.incipit = "O pure and all-blameless Virgin…"
 meMA.Ode1C1T.text = "O pure and all-blameless Virgin, the sacred temple of virginity, who conceived God the Logos in your womb, by your intercessions, save us who run to you and pray to you, and deliver us from attacks and danger."
 
-meMA.Ode3C11.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode3C11.ode = he.h.m2_en_US_dedes.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C11.mode = he.h.m2_en_US_dedes.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C11.greekmelody = he.h.m2_en_US_dedes.heHE.EnPetraMeTisPisteos.greekname
 meMA.Ode3C11.melody = he.h.m2_en_US_dedes.heHE.EnPetraMeTisPisteos.notmetered
 meMA.Ode3C11.incipit = "Forerunner of the Lord, and…"
@@ -177,20 +177,20 @@ meMA.Ode3C1T.melody = he.h.m2_en_US_dedes.heHE.EnPetraMeTisPisteos.notmetered
 meMA.Ode3C1T.incipit = "O Mother of God, you…"
 meMA.Ode3C1T.text = "O Mother of God, you received inexpressible joy, and without seed you conceived your Master, Who was calling back to Himself the entire earth. We shout to Him: No one is holy except for you You, O Lord."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Ode3Kathisma1.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 meMA.Ode3Kathisma1.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.notmetered
 meMA.Ode3Kathisma1.incipit = "The Lord, like a great…"
 meMA.Ode3Kathisma1.text = "The Lord, like a great rain, comes in the flesh to the streams of the river, wishing to be baptized. The godly Forerunner was amazed, and he spoke to Him, “How can I baptize You, who have no defilement? How can I lay my hand on Your divine head, of which all things are in awe?”"
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode3Kathisma2.mode = he.a.m4_en_US_dedes.heAU.KateplagiIosif.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.greekname
 meMA.Ode3Kathisma2.melody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.notmetered
 meMA.Ode3Kathisma2.incipit = "Our incomprehensible God voluntarily came…"
 meMA.Ode3Kathisma2.text = "Our incomprehensible God voluntarily came down to earth and became incarnate for us, as He was well pleased to do; and He who is our illumination accepted to be baptized. At that time, the Forerunner said to Him, “O Savior, I dare not touch Your head, for I see that Your are incomprehensible, O Lord. Glory to You, O Logos, for You order all things for our benefit.”"
 
-meMA.Ode4C11.ode = miscellanea_en_US_dedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode4C11.ode = he.h.m2_en_US_dedes.heHE.YmnoSeAkoi.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_dedes.heHE.YmnoSeAkoi.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_dedes.heHE.YmnoSeAkoi.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_dedes.heHE.YmnoSeAkoi.notmetered
 meMA.Ode4C11.incipit = "O all-venerable John, you were…"
@@ -220,8 +220,8 @@ meMA.Ode4C1T.melody = he.h.m2_en_US_dedes.heHE.YmnoSeAkoi.notmetered
 meMA.Ode4C1T.incipit = "O all-pure Virgin, the Lord…"
 meMA.Ode4C1T.text = "O all-pure Virgin, the Lord and fashioner of all things is formed like we are; for He entered your all-holy womb, and He clothed Himself with the form of man and rescued His image."
 
-meMA.Ode5C11.ode = miscellanea_en_US_dedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode5C11.ode = he.h.m2_en_US_dedes.heHE.OFotismos.ode
+meMA.Ode5C11.mode = he.h.m2_en_US_dedes.heHE.OFotismos.mode
 meMA.Ode5C11.greekmelody = he.h.m2_en_US_dedes.heHE.OFotismos.greekname
 meMA.Ode5C11.melody = he.h.m2_en_US_dedes.heHE.OFotismos.notmetered
 meMA.Ode5C11.incipit = "O Forerunner, you were arrayed…"
@@ -245,8 +245,8 @@ meMA.Ode5C1T.melody = he.h.m2_en_US_dedes.heHE.OFotismos.notmetered
 meMA.Ode5C1T.incipit = "O Virgin, your Son proved…"
 meMA.Ode5C1T.text = "O Virgin, your Son proved to be the Son of God as well, and as God He accomplished mighty deeds by His will alone. We all therefore truly and properly call you the Theotokos, for we know no other Mother of God except for you."
 
-meMA.Ode6C11.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode6C11.ode = he.h.m2_en_US_dedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C11.mode = he.h.m2_en_US_dedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C11.greekmelody = he.h.m2_en_US_dedes.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C11.melody = he.h.m2_en_US_dedes.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C11.incipit = "O Forerunner, you the voice…"
@@ -277,8 +277,8 @@ meMA.Kontakion1.text = ""
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_dedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode7C11.ode = he.h.m2_en_US_dedes.heHE.VatosEnOrei.ode
+meMA.Ode7C11.mode = he.h.m2_en_US_dedes.heHE.VatosEnOrei.mode
 meMA.Ode7C11.greekmelody = he.h.m2_en_US_dedes.heHE.VatosEnOrei.greekname
 meMA.Ode7C11.melody = he.h.m2_en_US_dedes.heHE.VatosEnOrei.notmetered
 meMA.Ode7C11.incipit = "O Forerunner, after you performed…"
@@ -302,8 +302,8 @@ meMA.Ode7C1T.melody = he.h.m2_en_US_dedes.heHE.VatosEnOrei.notmetered
 meMA.Ode7C1T.incipit = "Let us all, with utmost…"
 meMA.Ode7C1T.text = "Let us all, with utmost reverence, worthily extol with sacred hymns the all-pure Lady who hosted God; for she carried in her womb the Only-begotten Son of God, when He was to appear to us men. To Him we believers in unison are singing: Blessed are You, the God of our Fathers."
 
-meMA.Ode8C11.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode8C11.ode = he.h.m2_en_US_dedes.heHE.KaminosPote.ode
+meMA.Ode8C11.mode = he.h.m2_en_US_dedes.heHE.KaminosPote.mode
 meMA.Ode8C11.greekmelody = he.h.m2_en_US_dedes.heHE.KaminosPote.greekname
 meMA.Ode8C11.melody = he.h.m2_en_US_dedes.heHE.KaminosPote.notmetered
 meMA.Ode8C11.incipit = "O all-blessed John, who appeared…"
@@ -333,38 +333,38 @@ meMA.Ode8C1T.melody = he.h.m2_en_US_dedes.heHE.KaminosPote.notmetered
 meMA.Ode8C1T.incipit = "O all-pure Virgin, you ineffably…"
 meMA.Ode8C1T.text = "O all-pure Virgin, you ineffably conceived the pre-eternal effulgence of the Father’s glory, the unoriginate Logos, who is understood to be in the beginning, and has now, born of you, become without change the First-born of creation."
 
-meMA.Ode9C11.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode9C11.ode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.ode
+meMA.Ode9C11.mode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.mode
 meMA.Ode9C11.greekmelody = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.greekname
 meMA.Ode9C11.melody = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.name
 meMA.Ode9C11.incipit = "Coming from the desert, the…"
 meMA.Ode9C11.text = "Coming from the desert, the Forerunner’s voice to all points out the Word who for our sake has visited us bodily; full of joy he prepares himself to baptize Him who has arrived, the One who purifies our souls from the ancestral sin through faith in Him."
 
-meMA.Ode9C12.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C12.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode9C12.ode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.ode
+meMA.Ode9C12.mode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.mode
 meMA.Ode9C12.melody = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.name
 meMA.Ode9C12.incipit = "Grace and Law do clearly…"
 meMA.Ode9C12.text = "Grace and Law do clearly promote you, holy John, as intermediate, in that you seal the Law and inaugurate Grace; and the Word honored you himself above the other Prophets all. You now surpass things visible, all-venerable Forerunner."
 
-meMA.Ode9C13.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C13.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode9C13.ode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.ode
+meMA.Ode9C13.mode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.mode
 meMA.Ode9C13.melody = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.name
 meMA.Ode9C13.incipit = "He who demonstrated a life…"
 meMA.Ode9C13.text = "He who demonstrated a life that emulates the incorporeal rejoices now together with angelic hosts; he is full of exultant joy as he stands beside the Master’s throne; forgiveness and salvation he requests for us and all who sing his praise."
 
-meMA.Ode9C1T.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C1T.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Ode9C1T.ode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.ode
+meMA.Ode9C1T.mode = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.mode
 meMA.Ode9C1T.melody = he.h.m2_en_US_dedes.heHE.ITonProIliouFostira.name
 meMA.Ode9C1T.incipit = "Exceeding compassion, the Savior and…"
 meMA.Ode9C1T.text = "Exceeding compassion, the Savior and Redeemer of the universe becomes a man and accepts to be born in the flesh. Benevolent is He by nature; He benefits humanity. He came forth from your virgin womb, all-blessed Maiden who gave birth to God."
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.name
 meMA.Exaposteilarion1.incipit = "The Master once referred to…"
 meMA.Exaposteilarion1.text = "The Master once referred to you * as Prophet and superior * to all the Prophets and greater * than all who were born to women; * for all the Prophets and the Law * announced the coming of the Christ, * but you have seen Him in the flesh, * and more than all you were honored * when you, O Saint John, baptized Him."
 
-meMA.Exaposteilarion2.mode = miscellanea_en_US_dedes.misc.Mode3
+meMA.Exaposteilarion2.mode = he.a.m3_en_US_dedes.heAU.EpefaniOSotir.mode
 meMA.Exaposteilarion2.greekmelody = he.a.m3_en_US_dedes.heAU.EpefaniOSotir.greekname
 meMA.Exaposteilarion2.melody = he.a.m3_en_US_dedes.heAU.EpefaniOSotir.melody
 meMA.Exaposteilarion2.incipit = he.a.m3_en_US_dedes.heAU.EpefaniOSotir.incipit

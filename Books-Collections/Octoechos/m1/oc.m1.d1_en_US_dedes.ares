@@ -16,17 +16,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode1
+ocSV.Aposticha1.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 ocSV.Aposticha1.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.name
 ocSV.Aposticha1.incipit = "You are in all generations…"
 ocSV.Aposticha1.text = "You are in all generations extolled and glorified, * O Mary, Theotokos, Virgin Mother and Maiden, * protector of the world. You gave birth to the Son * of the Father unoriginate, * by the co-eternal Spirit. Now we entreat * that you pray to Him to save our souls."
 
-ocSV.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode1
+ocSV.Aposticha2.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 ocSV.Aposticha2.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode1
+ocSV.Aposticha3.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 ocSV.Aposticha3.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -109,13 +109,13 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "…"
 ocVE.AposTheotokion.text = ""
 
-ocVE.Apolytikion.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.Apolytikion.mode = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.mode
 ocVE.Apolytikion.greekmelody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.greekname
 ocVE.Apolytikion.melody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.melody
 ocVE.Apolytikion.incipit = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.incipit
 ocVE.Apolytikion.text = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.text
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.ApolTheotokionVM.mode = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.name
 ocVE.ApolTheotokionVM.incipit = "When Gabriel had uttered rejoice…"
@@ -176,13 +176,13 @@ ocMO.Ode3T.melody = he.h.m1_en_US_dedes.heHE.OMonosEidos.notmetered
 ocMO.Ode3T.incipit = "O Mother of God…"
 ocMO.Ode3T.text = "O Mother of God, He who is beyond time came forth from you in history. He who is without visible form became like us. He taught us about the one nature and lordship of the Father, the Son and the Spirit. Therefore we glorify you."
 
-ocMO.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMO.Kathisma11.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMO.Kathisma11.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMO.Kathisma11.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMO.Kathisma11.incipit = "All people born on earth…"
 ocMO.Kathisma11.text = "All people born on earth, being fearful and faithful, * let us today adore the supremely divine might, * the Father and Son and right Holy Spirit, the Trinity, * uncreated and equal in honor and glory, * glorified on high by ranks of bodiless Angels, * And come let us praise the Lord."
 
-ocMO.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMO.Kathisma12.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMO.Kathisma12.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMO.Kathisma12.incipit = "Direct us in the way…"
 ocMO.Kathisma12.text = "Direct us in the way of repentance, O Lady. * We frequently depart from the path into evils, * provoking your Son and Lord, the transcendently good and kind. * Blessed Mother and all-holy pure Virgin Mary, * dwelling place of God, you are the hope and the refuge * for those who are desperate."
@@ -256,13 +256,13 @@ ocMO.Ode6T.melody = he.h.m1_en_US_dedes.heHE.EkyklosenImas.notmetered
 ocMO.Ode6T.incipit = "O immaculate Virgin…"
 ocMO.Ode6T.text = "O immaculate Virgin, Bride of God, you became the house of the never-setting Sun. As almighty, He created and ordered the great luminaries. Now I entreat you to free me from the darkness of the passions."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMO.Kathisma21.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMO.Kathisma21.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMO.Kathisma21.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMO.Kathisma21.incipit = "Our God is truly one…"
 ocMO.Kathisma21.text = "Our God is truly one and inseparate nature * in three hypostases indivisibly divided, * remaining inseparate in essence of Divinity. * Let us, born on earth, with fear now worship as Master * the Holy Trinity and glorify our Creator * supremely benevolent."
 
-ocMO.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMO.Kathisma22.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMO.Kathisma22.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMO.Kathisma22.incipit = "Take pity on my soul…"
 ocMO.Kathisma22.text = "Take pity on my soul, which is wretched, and steer it, * O Pure one, for I slipped beneath my many offenses * and into the deep abyss of perdition, O blameless one. * I implore you, save me from divine retribution * in that frightful hour of my death, as the demons * are hotly accusing me."
@@ -326,37 +326,37 @@ ocMO.Ode9T.text = "Only true God, whom we believe to be one in three divine hypo
 
 ocMA.MM.GodIsTheLord.text = properties_en_US_dedes.media.key
 
-ocMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma11.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma11.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma11.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.melody
 ocMA.Kathisma11.incipit = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.incipit
 ocMA.Kathisma11.text = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma12.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma12.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma12.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma12.incipit = "You willingly were nailed…"
 ocMA.Kathisma12.text = "You willingly were nailed to the Cross, loving Master; * as mortal You were laid in a tomb, O Life-giver. * By Your own death did You destroy death’s dominion, O Mighty One. * For the sentries of Hades in fear of You shuddered. * With Yourself You raised those who were dead from the ages, * for You alone love mankind."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma13.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma13.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma13.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma13.incipit = "All we who run to you…"
 ocMA.Kathisma13.text = "All we who run to you and with longing take refuge * in your benevolence know that you are the Mother * of God, and after giving birth are a virgin in very truth. * Now we sinners have you as our only protection. * In temptation we rely on you for salvation, * O only all-blameless one."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma21.mode = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.mode
 ocMA.Kathisma21.greekmelody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.greekname
 ocMA.Kathisma21.melody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.name
 ocMA.Kathisma21.incipit = "The women went early…"
 ocMA.Kathisma21.text = "The women went early in the morning to the gravesite, * and when they beheld the appearance of an angel they trembled. * The sepulcher radiated life; the wonder filled them with astonishment. * Hence they went away, proclaiming the resurrection unto the Disciples. * “Christ has despoiled Hades, as the One * mighty and only powerful, * and He raised up all who were corrupted, * and dispelled the fear of condemnation, by the power of the Cross.”"
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma22.mode = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.mode
 ocMA.Kathisma22.greekmelody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.greekname
 ocMA.Kathisma22.melody = he.a.m1_en_US_dedes.heAU.TouLithouSfragisthentos.name
 ocMA.Kathisma22.incipit = "When You the Life…"
 ocMA.Kathisma22.text = "When You the Life of the universe were nailed unto the Cross, * and You were reckoned among the dead, O Lord, the Immortal One, * O Savior, on the third day You arose, * and resurrected Adam from decay. * For this reason were the powers of heaven crying out to You, O Life-giver: * Glory to Your sufferings, O Christ; * glory to Your Resurrection; * glory to Your condescension, only One who loves mankind."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma23.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma23.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma23.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma23.incipit = "O Mary, who became…"
@@ -988,42 +988,42 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = ho.ho03_en_US_dedes.hoMA.SunTroparion1.incipit
 ocMA.ApolTheotokion.text = ho.ho03_en_US_dedes.hoMA.SunTroparion1.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.Beatitudes1.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes1.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes1.incipit = "Then the foe used eating from the tree…"
 ocLI.Beatitudes1.text = "Then the foe used eating from the tree * to get Adam banished from Paradise. * Now crucified upon a tree, * Christ allowed the Robber enter it, * when he said: Remember me * when You come in Your kingdom, O Lord."
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.Beatitudes2.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes2.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes2.incipit = "I revere and honor and…"
 ocLI.Beatitudes2.text = "I revere and honor and extol * Your holy Passion, and I glorify * Your resurrection, and I sing * joining Adam and the Robber and say * joyfully: Remember me * when You come in Your kingdom, O Lord."
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.Beatitudes3.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes3.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes3.incipit = "Sinless Savior, You were crucified…"
 ocLI.Beatitudes3.text = "Sinless Savior, You were crucified * and laid in a tomb voluntarily. * But then, as God, You arose, * resurrecting Adam with yourself. * He cried out: Remember me * when You come in Your kingdom, O Lord."
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.Beatitudes4.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes4.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes4.incipit = "After Your three-day burial, O…"
 ocLI.Beatitudes4.text = "After Your three-day burial, O Lord, * You raised the temple of Your body, O Christ, * and You raised Adam with yourself, * and with him his descendants all, * crying out: Remember me * when You come in Your kingdom, O Lord."
 
-ocLI.Beatitudes5.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.Beatitudes5.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes5.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes5.incipit = "Myrrh-bearing women weeping came at…"
 ocLI.Beatitudes5.text = "Myrrh-bearing women weeping came at dawn * to anoint Your body, O Christ our God. * They found an Angel dressed in white * who was sitting there, who said to them: * Why are you looking for Christ? * He has risen. Lament no more."
 
-ocLI.Beatitudes6.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.Beatitudes6.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes6.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes6.incipit = "Lord and Savior, when they…"
 ocLI.Beatitudes6.text = "Lord and Savior, when they had arrived * on the mountain, where You had summoned them, * Your Apostles, seeing You, * were ecstatic and they worshiped You. * Then You sent them out to teach * and to baptize the nations all."
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.BeatitudesTr.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.BeatitudesTr.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.BeatitudesTr.incipit = "Let us bow in worship…"
 ocLI.BeatitudesTr.text = "Let us bow in worship and adore * the Father; likewise let us glorify * the Son; and also let us praise * the all-holy Spirit faithfully, * crying out in unison, * “Save us all, we implore, all-holy Trinity.”"
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_dedes.misc.Mode1
+ocLI.BeatitudesT.mode = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.mode
 ocLI.BeatitudesT.melody = he.h.m1_en_US_dedes.heHE.StereothitoIKardiaMou.name
 ocLI.BeatitudesT.incipit = "We Your people now invoke…"
 ocLI.BeatitudesT.text = "We Your people now invoke the name * of Your holy Mother entreating for us. * O Good One, at her fervent prayers, * send Your mercies to us, Christ, as we sing * glorifying You who rose * from the sepulcher, like a sun for us."

@@ -12,15 +12,15 @@ hoCA.acrostic.text = ""
 hoCA.title = "Canon to the Guardian Angel."
 hoCA.verse = "Holy Angel of God, intercede for us."
 
-hoCA.Ode1H.ode = miscellanea_en_US_dedes.misc.Ode1
-hoCA.Ode1H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode1H.ode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.ode
+hoCA.Ode1H.mode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.mode
 hoCA.Ode1H.greekmelody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.greekname
 hoCA.Ode1H.melody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.melody
 hoCA.Ode1H.incipit = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.incipit
 hoCA.Ode1H.text = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.text
 
-hoCA.Ode11.ode = miscellanea_en_US_dedes.misc.Ode1
-hoCA.Ode11.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode11.ode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.ode
+hoCA.Ode11.mode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.mode
 hoCA.Ode11.greekmelody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.greekname
 hoCA.Ode11.melody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.notmetered
 hoCA.Ode11.incipit = "O divine Angle of God…"
@@ -38,8 +38,8 @@ hoCA.Ode13.melody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.notmetered
 hoCA.Ode13.incipit = "O my guide and defender…"
 hoCA.Ode13.text = "O my guide and defender and guardian, shine the light of repentance on me, for I am stuck in the dark night of the passions and covered by its black cloud."
 
-hoCA.Ode14.ode = miscellanea_en_US_dedes.misc.Ode1
-hoCA.Ode14.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode14.ode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.ode
+hoCA.Ode14.mode = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.mode
 hoCA.Ode14.melody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.name
 hoCA.Ode14.incipit = "…"
 hoCA.Ode14.text = ""
@@ -50,15 +50,15 @@ hoCA.Ode1T.melody = he.h.m8_en_US_dedes.heHE.YgranDiodefsas.notmetered
 hoCA.Ode1T.incipit = "O Lady, you are the…"
 hoCA.Ode1T.text = "O Lady, you are the serenity and the harbor for those in the ocean of sins. So I run to your harbor now, for I am tossed about in the storm of all the passions."
 
-hoCA.Ode3H.ode = miscellanea_en_US_dedes.misc.Ode3
-hoCA.Ode3H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode3H.ode = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.ode
+hoCA.Ode3H.mode = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.mode
 hoCA.Ode3H.greekmelody = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.greekname
 hoCA.Ode3H.melody = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.melody
 hoCA.Ode3H.incipit = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.incipit
 hoCA.Ode3H.text = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.text
 
-hoCA.Ode31.ode = miscellanea_en_US_dedes.misc.Ode3
-hoCA.Ode31.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode31.ode = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.ode
+hoCA.Ode31.mode = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.mode
 hoCA.Ode31.greekmelody = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.greekname
 hoCA.Ode31.melody = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.notmetered
 hoCA.Ode31.incipit = "As I am a mixture…"
@@ -76,8 +76,8 @@ hoCA.Ode33.melody = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.notmetered
 hoCA.Ode33.incipit = "Insofar as I am unrepentant…"
 hoCA.Ode33.text = "Insofar as I am unrepentant and incorrigible, I become sad and depressed. I pray you grant me to repent sincerely and to bring joy to you my guardian."
 
-hoCA.Ode34.ode = miscellanea_en_US_dedes.misc.Ode3
-hoCA.Ode34.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode34.ode = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.ode
+hoCA.Ode34.mode = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.mode
 hoCA.Ode34.melody = he.h.m8_en_US_dedes.heHE.OuraniasApsidos.name
 hoCA.Ode34.incipit = "…"
 hoCA.Ode34.text = ""
@@ -93,15 +93,15 @@ hoCA.Kathisma11.melody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.notmetere
 hoCA.Kathisma11.incipit = "Appointed by God to be…"
 hoCA.Kathisma11.text = "Appointed by God to be the guardian of my soul and body, O divine and all-holy Angel, as an imitator of God, overlook all the transgressions of my sorry soul. Deliver me from the various traps set by crafty foe, and pray our common God that He grant me forgiveness when He judges me."
 
-hoCA.Ode4H.ode = miscellanea_en_US_dedes.misc.Ode4
-hoCA.Ode4H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode4H.ode = he.h.m8_en_US_dedes.heHE.SyMouIschys.ode
+hoCA.Ode4H.mode = he.h.m8_en_US_dedes.heHE.SyMouIschys.mode
 hoCA.Ode4H.greekmelody = he.h.m8_en_US_dedes.heHE.SyMouIschys.greekname
 hoCA.Ode4H.melody = he.h.m8_en_US_dedes.heHE.SyMouIschys.melody
 hoCA.Ode4H.incipit = he.h.m8_en_US_dedes.heHE.SyMouIschys.incipit
 hoCA.Ode4H.text = he.h.m8_en_US_dedes.heHE.SyMouIschys.text
 
-hoCA.Ode41.ode = miscellanea_en_US_dedes.misc.Ode4
-hoCA.Ode41.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode41.ode = he.h.m8_en_US_dedes.heHE.SyMouIschys.ode
+hoCA.Ode41.mode = he.h.m8_en_US_dedes.heHE.SyMouIschys.mode
 hoCA.Ode41.greekmelody = he.h.m8_en_US_dedes.heHE.SyMouIschys.greekname
 hoCA.Ode41.melody = he.h.m8_en_US_dedes.heHE.SyMouIschys.notmetered
 hoCA.Ode41.incipit = "O Savior, I do not…"
@@ -119,8 +119,8 @@ hoCA.Ode43.melody = he.h.m8_en_US_dedes.heHE.SyMouIschys.notmetered
 hoCA.Ode43.incipit = "O my guide, as you…"
 hoCA.Ode43.text = "O my guide, as you imitate the Logos of God, who came to call all sinners to repentance, and who awaits their freely-chosen correction, and who does not force them, so also wait for me patiently."
 
-hoCA.Ode44.ode = miscellanea_en_US_dedes.misc.Ode4
-hoCA.Ode44.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode44.ode = he.h.m8_en_US_dedes.heHE.SyMouIschys.ode
+hoCA.Ode44.mode = he.h.m8_en_US_dedes.heHE.SyMouIschys.mode
 hoCA.Ode44.melody = he.h.m8_en_US_dedes.heHE.SyMouIschys.name
 hoCA.Ode44.incipit = "…"
 hoCA.Ode44.text = ""
@@ -131,15 +131,15 @@ hoCA.Ode4T.melody = he.h.m8_en_US_dedes.heHE.SyMouIschys.notmetered
 hoCA.Ode4T.incipit = "Truly the Lord has reigned…"
 hoCA.Ode4T.text = "Truly the Lord has reigned, His kingdom never falls, and as the Psalm says, He has clothed himself the most handsome majesty, namely the holy flesh that took from you, O Mother of God, and through which He overthrew death and destroyed is kingdom."
 
-hoCA.Ode5H.ode = miscellanea_en_US_dedes.misc.Ode5
-hoCA.Ode5H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode5H.ode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.ode
+hoCA.Ode5H.mode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.mode
 hoCA.Ode5H.greekmelody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.greekname
 hoCA.Ode5H.melody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.melody
 hoCA.Ode5H.incipit = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.incipit
 hoCA.Ode5H.text = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.text
 
-hoCA.Ode51.ode = miscellanea_en_US_dedes.misc.Ode5
-hoCA.Ode51.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode51.ode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.ode
+hoCA.Ode51.mode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.mode
 hoCA.Ode51.greekmelody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.greekname
 hoCA.Ode51.melody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.notmetered
 hoCA.Ode51.incipit = "O holy Angel, I have…"
@@ -157,8 +157,8 @@ hoCA.Ode53.melody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.notmetered
 hoCA.Ode53.incipit = "O my deliverer, foreseeing the…"
 hoCA.Ode53.text = "O my deliverer, foreseeing the torments and punishments that await me, and my intransigence, my insensitivity, and my blindness, you pity me and you sigh, saddened, sorrowful, filled with dejection."
 
-hoCA.Ode54.ode = miscellanea_en_US_dedes.misc.Ode5
-hoCA.Ode54.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode54.ode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.ode
+hoCA.Ode54.mode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.mode
 hoCA.Ode54.melody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.name
 hoCA.Ode54.incipit = "…"
 hoCA.Ode54.text = ""
@@ -169,15 +169,15 @@ hoCA.Ode5T.melody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.notmetered
 hoCA.Ode5T.incipit = "The incomprehensible God was seen…"
 hoCA.Ode5T.text = "The incomprehensible God was seen as an infant born of you, O all-blameless Virgin. He is the Lord who weighed the mountains in scales and the hills in a balance of knowledge, who numbers the host of stars, and who moves the morning dew and the blowing of winds."
 
-hoCA.Ode6H.ode = miscellanea_en_US_dedes.misc.Ode6
-hoCA.Ode6H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode6H.ode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode6H.mode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode6H.greekmelody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.greekname
 hoCA.Ode6H.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.melody
 hoCA.Ode6H.incipit = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.incipit
 hoCA.Ode6H.text = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.text
 
-hoCA.Ode61.ode = miscellanea_en_US_dedes.misc.Ode6
-hoCA.Ode61.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode61.ode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode61.mode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode61.greekmelody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.greekname
 hoCA.Ode61.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.notmetered
 hoCA.Ode61.incipit = "Do not cease guarding and…"
@@ -195,14 +195,14 @@ hoCA.Ode63.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.notmetered
 hoCA.Ode63.incipit = "O my guardian, who always…"
 hoCA.Ode63.text = "O my guardian, who always protects me, implore Him who by a word supports His high chambers in the waters, to grant me the grace to weep floods of tears, so that my heart may be purified thereby and see God."
 
-hoCA.Ode64.ode = miscellanea_en_US_dedes.misc.Ode6
-hoCA.Ode64.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode64.ode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode64.mode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode64.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.name
 hoCA.Ode64.incipit = "…"
 hoCA.Ode64.text = ""
 
-hoCA.Ode65.ode = miscellanea_en_US_dedes.misc.Ode6
-hoCA.Ode65.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode65.ode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode65.mode = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode65.melody = he.h.m8_en_US_dedes.heHE.TinDeisinEkcheo.name
 hoCA.Ode65.incipit = "…"
 hoCA.Ode65.text = ""
@@ -218,15 +218,15 @@ hoCA.Kontakion.melody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.incipit
 hoCA.Kontakion.incipit = "…"
 hoCA.Kontakion.text = ""
 
-hoCA.Ode7H.ode = miscellanea_en_US_dedes.misc.Ode7
-hoCA.Ode7H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode7H.ode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode7H.mode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode7H.greekmelody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.greekname
 hoCA.Ode7H.melody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.melody
 hoCA.Ode7H.incipit = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.incipit
 hoCA.Ode7H.text = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.text
 
-hoCA.Ode71.ode = miscellanea_en_US_dedes.misc.Ode7
-hoCA.Ode71.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode71.ode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode71.mode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode71.greekmelody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.greekname
 hoCA.Ode71.melody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.notmetered
 hoCA.Ode71.incipit = "O my helper, with your…"
@@ -244,14 +244,14 @@ hoCA.Ode73.melody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.notmetered
 hoCA.Ode73.incipit = "Having matter as mother, and…"
 hoCA.Ode73.text = "Having matter as mother, and clay as father, and dust as ancestors, because of my kinship to them I look complete at the ground. O my protector, grant me sometime to look up toward the beauty of heaven without fear."
 
-hoCA.Ode74.ode = miscellanea_en_US_dedes.misc.Ode7
-hoCA.Ode74.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode74.ode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode74.mode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode74.melody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.name
 hoCA.Ode74.incipit = "…"
 hoCA.Ode74.text = ""
 
-hoCA.Ode75.ode = miscellanea_en_US_dedes.misc.Ode7
-hoCA.Ode75.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode75.ode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode75.mode = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode75.melody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.name
 hoCA.Ode75.incipit = "…"
 hoCA.Ode75.text = ""
@@ -262,15 +262,15 @@ hoCA.Ode7T.melody = he.h.m8_en_US_dedes.heHE.OiEkTisIoudaias.notmetered
 hoCA.Ode7T.incipit = "O noble Virgin, the gate…"
 hoCA.Ode7T.text = "O noble Virgin, the gate to heaven and the door to salvation, the metaphorical ladder by which God descended and people ascend, in your tender mercy, count me your servant worthy of the kingdom of heaven."
 
-hoCA.Ode8H.ode = miscellanea_en_US_dedes.misc.Ode8
-hoCA.Ode8H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode8H.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+hoCA.Ode8H.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 hoCA.Ode8H.greekmelody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.greekname
 hoCA.Ode8H.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.melody
 hoCA.Ode8H.incipit = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.incipit
 hoCA.Ode8H.text = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.text
 
-hoCA.Ode81.ode = miscellanea_en_US_dedes.misc.Ode8
-hoCA.Ode81.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode81.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+hoCA.Ode81.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 hoCA.Ode81.greekmelody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.greekname
 hoCA.Ode81.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.notmetered
 hoCA.Ode81.incipit = "O all-holy Angel, from God…"
@@ -288,20 +288,20 @@ hoCA.Ode83.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.notmetered
 hoCA.Ode83.incipit = "Now do the pestilential demons…"
 hoCA.Ode83.text = "Now do the pestilential demons hateful to God invisibly surround me, like bees around a honeycomb, like birds of prey, like wily foxes, and they swarm over me like bloodthirsty carnivorous bats. O my guardian, shelter me, like an eagle shelters its nestlings."
 
-hoCA.Ode84.ode = miscellanea_en_US_dedes.misc.Ode8
-hoCA.Ode84.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode84.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+hoCA.Ode84.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 hoCA.Ode84.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.name
 hoCA.Ode84.incipit = "…"
 hoCA.Ode84.text = ""
 
-hoCA.Ode85.ode = miscellanea_en_US_dedes.misc.Ode8
-hoCA.Ode85.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode85.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+hoCA.Ode85.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 hoCA.Ode85.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.name
 hoCA.Ode85.incipit = "…"
 hoCA.Ode85.text = ""
 
-hoCA.Ode86.ode = miscellanea_en_US_dedes.misc.Ode8
-hoCA.Ode86.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode86.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+hoCA.Ode86.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 hoCA.Ode86.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.name
 hoCA.Ode86.incipit = "…"
 hoCA.Ode86.text = ""
@@ -312,15 +312,15 @@ hoCA.Ode8T.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.notmetered
 hoCA.Ode8T.incipit = "O Lady full of grace…"
 hoCA.Ode8T.text = "O Lady full of grace, who carried in your womb the very source of compassion, in your surpassing goodness have mercy on me as a free gift. For I have nothing to offer you worthy of mercy, and you have no need of my goods, for you are the one who ineffably conceived the Giver of good and the Savior of the world."
 
-hoCA.Ode9H.ode = miscellanea_en_US_dedes.misc.Ode9
-hoCA.Ode9H.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode9H.ode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.ode
+hoCA.Ode9H.mode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.mode
 hoCA.Ode9H.greekmelody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.greekname
 hoCA.Ode9H.melody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.melody
 hoCA.Ode9H.incipit = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.incipit
 hoCA.Ode9H.text = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.text
 
-hoCA.Ode91.ode = miscellanea_en_US_dedes.misc.Ode9
-hoCA.Ode91.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode91.ode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.ode
+hoCA.Ode91.mode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.mode
 hoCA.Ode91.greekmelody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.greekname
 hoCA.Ode91.melody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.notmetered
 hoCA.Ode91.incipit = "When my spirit will forcibly…"
@@ -344,14 +344,14 @@ hoCA.Ode94.melody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.notmetered
 hoCA.Ode94.incipit = "O my protector, whenever my…"
 hoCA.Ode94.text = "O my protector, whenever my mind deviates and wanders and is captivated by sins and shameful ideas, and impure and sordid thoughts, never cease to turn it to virtuous images and good thoughts that generate fervent compunction."
 
-hoCA.Ode95.ode = miscellanea_en_US_dedes.misc.Ode9
-hoCA.Ode95.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode95.ode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.ode
+hoCA.Ode95.mode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.mode
 hoCA.Ode95.melody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.name
 hoCA.Ode95.incipit = "…"
 hoCA.Ode95.text = ""
 
-hoCA.Ode96.ode = miscellanea_en_US_dedes.misc.Ode9
-hoCA.Ode96.mode = miscellanea_en_US_dedes.misc.Mode8
+hoCA.Ode96.ode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.ode
+hoCA.Ode96.mode = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.mode
 hoCA.Ode96.melody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.name
 hoCA.Ode96.incipit = "…"
 hoCA.Ode96.text = ""
@@ -362,32 +362,32 @@ hoCA.Ode9T.melody = he.h.m8_en_US_dedes.heHE.EfrixePasaAkoi.notmetered
 hoCA.Ode9T.incipit = "Exalt the horn of the…"
 hoCA.Ode9T.text = "Exalt the horn of the Orthodox, and bring down the conceit of foreign enemies, O Mother of God, and preserve safe from attack this your flock, wherein your great and much glorified name is faithfully magnified and glorified."
 
-hoCA.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode2
+hoCA.Stichera1.mode = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.mode
 hoCA.Stichera1.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name
 hoCA.Stichera1.incipit = "…"
 hoCA.Stichera1.text = ""
 
-hoCA.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode2
+hoCA.Stichera2.mode = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.mode
 hoCA.Stichera2.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name
 hoCA.Stichera2.incipit = "…"
 hoCA.Stichera2.text = ""
 
-hoCA.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode2
+hoCA.Stichera3.mode = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.mode
 hoCA.Stichera3.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name
 hoCA.Stichera3.incipit = "…"
 hoCA.Stichera3.text = ""
 
-hoCA.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode2
+hoCA.Stichera4.mode = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.mode
 hoCA.Stichera4.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name
 hoCA.Stichera4.incipit = "…"
 hoCA.Stichera4.text = ""
 
-hoCA.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode2
+hoCA.Stichera5.mode = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.mode
 hoCA.Stichera5.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name
 hoCA.Stichera5.incipit = "…"
 hoCA.Stichera5.text = ""
 
-hoCA.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+hoCA.SticTheotokion.mode = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.mode
 hoCA.SticTheotokion.melody = he.a.m2_en_US_dedes.heAU.OikosTouEfratha.name
 hoCA.SticTheotokion.incipit = "…"
 hoCA.SticTheotokion.text = ""

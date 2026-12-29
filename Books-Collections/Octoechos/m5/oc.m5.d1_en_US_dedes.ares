@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode5
+ocSV.Aposticha1.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocSV.Aposticha1.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode5
+ocSV.Aposticha2.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocSV.Aposticha2.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode5
+ocSV.Aposticha3.mode = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.mode
 ocSV.Aposticha3.melody = he.a.m5_en_US_dedes.heAU.ChairoisAskitikon.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -108,13 +108,13 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "…"
 ocVE.AposTheotokion.text = ""
 
-ocVE.Apolytikion.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.Apolytikion.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocVE.Apolytikion.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocVE.Apolytikion.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.melody
 ocVE.Apolytikion.incipit = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.incipit
 ocVE.Apolytikion.text = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.text
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_dedes.misc.Mode5
+ocVE.ApolTheotokionVM.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocVE.ApolTheotokionVM.incipit = "O impassable gateway…"
@@ -175,13 +175,13 @@ ocMO.Ode3T.melody = he.h.m5_en_US_dedes.heHE.OPixasEpOudenos.name
 ocMO.Ode3T.incipit = "…"
 ocMO.Ode3T.text = ""
 
-ocMO.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMO.Kathisma11.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma11.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMO.Kathisma11.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma11.incipit = "…"
 ocMO.Kathisma11.text = ""
 
-ocMO.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMO.Kathisma12.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma12.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma12.incipit = "…"
 ocMO.Kathisma12.text = ""
@@ -249,13 +249,13 @@ ocMO.Ode6T.melody = he.h.m5_en_US_dedes.heHE.MainomeninKlydoni.name
 ocMO.Ode6T.incipit = "…"
 ocMO.Ode6T.text = ""
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMO.Kathisma21.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma21.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMO.Kathisma21.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma21.incipit = "…"
 ocMO.Kathisma21.text = ""
 
-ocMO.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMO.Kathisma22.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma22.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma22.incipit = "…"
 ocMO.Kathisma22.text = ""
@@ -319,7 +319,7 @@ ocMO.Ode9T.text = ""
 
 ocMA.MM.GodIsTheLord.text = properties_en_US_dedes.media.key
 
-ocMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma11.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma11.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma11.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma11.incipit = "Let us honor the Cross…"
@@ -330,7 +330,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "Whereas You, O Lord…"
 ocMA.Kathisma12.text = "Whereas You, O Lord, were labeled dead, yet in fact You put death to death. And You, the very emptier of graves, were yourself interred. Soldiers overhead were guarding the sepulcher, even as You below resurrected the dead of all ages. Lord almighty and incomprehensible, glory to You."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma13.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma13.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma13.incipit = "Holy Mountain on which God…"
@@ -346,7 +346,7 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = "The violators of the Law…"
 ocMA.Kathisma22.text = "The violators of the Law had You crucified amid the convicts. Furthermore, they pierced Your side with a lance, O Lord of mercy. You accepted burial, You destroyed the gates of Hades, and on the third day You resurrected. The Women ran to see You, and they announced the resurrection to the Apostles. Supremely exalted Savior, whom the Angels extol, O blessed Lord, glory to You."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode5
+ocMA.Kathisma23.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma23.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma23.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma23.incipit = "Bride unwedded…"

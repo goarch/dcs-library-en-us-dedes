@@ -24,18 +24,18 @@ meHO.note1 = ""
 meHO.note2 = ""
 meDA.poet = "The additional materials, Lity, Kathismata, and Post Gospel Idiomelon, not found in the Menaion, were composed in Greek by St. Nikodemos of the Holy Mountain. (Systema Typikou, p. 186)."
 
-meVE.Stichera01.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera01.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Stichera01.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 meVE.Stichera01.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Stichera01.incipit = "…"
 meVE.Stichera01.text = ""
 
-meVE.Stichera02.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera02.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Stichera02.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Stichera02.incipit = "…"
 meVE.Stichera02.text = ""
 
-meVE.Stichera03.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera03.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meVE.Stichera03.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meVE.Stichera03.incipit = "…"
 meVE.Stichera03.text = ""
@@ -47,7 +47,7 @@ meVE.SticGlory.melody = ""
 meVE.SticGlory.incipit = "…"
 meVE.SticGlory.text = ""
 
-meVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+meVE.SticTheotokion.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 meVE.SticTheotokion.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 meVE.SticTheotokion.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 meVE.SticTheotokion.incipit = me.m09.d30_en_US_dedes.meVE.SticTheotokion.incipit
@@ -68,18 +68,18 @@ alt1.meVE.LityGlory.melody = ""
 alt1.meVE.LityGlory.incipit = "…"
 alt1.meVE.LityGlory.text = ""
 
-meVE.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode8
+meVE.Aposticha1.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 meVE.Aposticha1.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 meVE.Aposticha1.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 meVE.Aposticha1.incipit = "…"
 meVE.Aposticha1.text = ""
 
-meVE.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode8
+meVE.Aposticha2.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 meVE.Aposticha2.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 meVE.Aposticha2.incipit = "…"
 meVE.Aposticha2.text = ""
 
-meVE.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode8
+meVE.Aposticha3.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 meVE.Aposticha3.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 meVE.Aposticha3.incipit = "…"
 meVE.Aposticha3.text = ""
@@ -89,7 +89,7 @@ meVE.AposGlory.melody = ""
 meVE.AposGlory.incipit = "…"
 meVE.AposGlory.text = ""
 
-meVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+meVE.AposTheotokion.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 meVE.AposTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 meVE.AposTheotokion.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 meVE.AposTheotokion.incipit = oc.m8.d5_en_US_dedes.ocVE.SticTheotokion.incipit
@@ -100,37 +100,37 @@ meVE.Apolytikion1.melody = ""
 meVE.Apolytikion1.incipit = "As a disciple of the Lord…"
 meVE.Apolytikion1.text = "As a disciple of the Lord, you accepted the Gospel, O James the Just. As a Martyr you have unchangeability; as the Brother of the Lord you have confidence; and you can intercede as a hierarch. Intercede with Christ our God, entreating Him to save our souls."
 
-alt1.meMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode1
+alt1.meMA.Kathisma11.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 alt1.meMA.Kathisma11.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 alt1.meMA.Kathisma11.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 alt1.meMA.Kathisma11.incipit = "O Brother of the Lord…"
 alt1.meMA.Kathisma11.text = "O Brother of the Lord, wise and blessed Apostle * of Christ, O righteous James, the eye-witness and Martyr, * you dwell in the heavens now; by your prayers for us who in faith * celebrate the feast of your memorial, free us, * by the power of the Holy Spirit, from every * transgression oppressing us."
 
-alt1.meMA.Kathisma1T.mode = miscellanea_en_US_dedes.misc.Mode1
+alt1.meMA.Kathisma1T.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 alt1.meMA.Kathisma1T.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 alt1.meMA.Kathisma1T.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 alt1.meMA.Kathisma1T.incipit = "O Mary, in yourself…"
 alt1.meMA.Kathisma1T.text = "O Mary, in yourself you amazingly united * the three unheard of pairs, virginity to childbirth, * and God to humanity, also faith to a human heart * that believes in these incomprehensible unions. * In the holy love of your divine Son unite us, * and save us, all-lauded one."
 
-alt1.meMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode4
+alt1.meMA.Kathisma21.mode = he.a.m4_en_US_dedes.heAU.KateplagiIosif.mode
 alt1.meMA.Kathisma21.greekmelody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.greekname
 alt1.meMA.Kathisma21.melody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.name
 alt1.meMA.Kathisma21.incipit = "Your sublime Epistle…"
 alt1.meMA.Kathisma21.text = "Your sublime Epistle, James, is beneficial at all times * and continually does good to the holy Church of Christ, * for it instructs all believers to practice good works * consistent with their faith, and with joy to endure * the trials and temptations that befall them in life, * to hold one’s tongue, and to know that friendship * with the world is enmity with God, * and to anoint with the holy oil * those who are sick and suffering."
 
-alt1.meMA.Kathisma2T.mode = miscellanea_en_US_dedes.misc.Mode4
+alt1.meMA.Kathisma2T.mode = he.a.m4_en_US_dedes.heAU.KateplagiIosif.mode
 alt1.meMA.Kathisma2T.greekmelody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.greekname
 alt1.meMA.Kathisma2T.melody = he.a.m4_en_US_dedes.heAU.KateplagiIosif.name
 alt1.meMA.Kathisma2T.incipit = "O unwedded Maiden…"
 alt1.meMA.Kathisma2T.text = "O unwedded Maiden, how did you conceive in the womb * Him who holds the breath of all animate beings in His hands? * Tell us the explanation of your mystery. * “O man, you seek to know what is entirely true. * But cease now to inquire into the height and depth, * the length and width of my ineffable childbirth, * which is incomprehensible. * It truly baffles all understanding * of both angels and humans.”"
 
-alt1.meMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode3
+alt1.meMA.Kathisma31.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 alt1.meMA.Kathisma31.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 alt1.meMA.Kathisma31.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 alt1.meMA.Kathisma31.incipit = "When you, O James, received…"
 alt1.meMA.Kathisma31.text = "When you, O James, received the visitation of * the Holy Spirit, you became a temple of * His charismatic gifts of grace, and mystically wrote the text * of the awesome liturgy. * It possesses the scope and breadth * of sublime theology * in its wise phraseology. * You gave it to the Church, a tradition, * O God-bearing Bishop and Martyr."
 
-alt1.meMA.Kathisma3T.mode = miscellanea_en_US_dedes.misc.Mode3
+alt1.meMA.Kathisma3T.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 alt1.meMA.Kathisma3T.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 alt1.meMA.Kathisma3T.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 alt1.meMA.Kathisma3T.incipit = "At your Dormition, O Virgin…"
@@ -155,8 +155,8 @@ meMA.C1.poet = poets_en_US_dedes.po.Theofanous
 meMA.C1.title = titles_en_US_dedes.ti.CanonApostle
 meMA.C1.verse = prayers_en_US_dedes.pr.verse_Apostle.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_dedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode1C11.ode = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.ode
+meMA.Ode1C11.mode = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.mode
 meMA.Ode1C11.greekmelody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.greekname
 meMA.Ode1C11.melody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C11.incipit = "O Apostle James, you clearly…"
@@ -180,8 +180,8 @@ meMA.Ode1C1T.melody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C1T.incipit = "O all-hymned Theotokos, with you…"
 meMA.Ode1C1T.text = "O all-hymned Theotokos, with you as a fountain of healings, we receive both healing of soul and recovery of body since you gave birth to the fountain of life."
 
-meMA.Ode3C11.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode3C11.ode = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.ode
+meMA.Ode3C11.mode = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.mode
 meMA.Ode3C11.greekmelody = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.greekname
 meMA.Ode3C11.melody = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C11.incipit = "Seeing you radiating like lightning…"
@@ -205,20 +205,20 @@ meMA.Ode3C1T.melody = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C1T.incipit = "O pure and virgin Mother…"
 meMA.Ode3C1T.text = "O pure and virgin Mother, James preached about your Son, who shone brilliantly from the Father, and to Whom you gave birth in the flesh."
 
-meMA.Ode3H.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode3H.ode = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.ode
+meMA.Ode3H.mode = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.mode
 meMA.Ode3H.greekmelody = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.greekname
 meMA.Ode3H.melody = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.melody
 meMA.Ode3H.incipit = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.incipit
 meMA.Ode3H.text = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Ode3Kathisma1.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 meMA.Ode3Kathisma1.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 meMA.Ode3Kathisma1.incipit = "O wise Apostle James, the…"
 meMA.Ode3Kathisma1.text = "O wise Apostle James, the eyewitness and martyr, * you walk in heaven now, in the power of the Spirit. * O brother of Christ our Lord, interceding with Him for us, * who now loyally observe the feast of your mem’ry, * free us from our sins and our oppressive offenses, * O blessed and righteous one."
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Ode3Kathisma2.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma2.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma2.incipit = "All-wise Apostle, You were Jesus’…"
@@ -229,8 +229,8 @@ meMA.Ode3KathismaT.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.notmetere
 meMA.Ode3KathismaT.incipit = me.m01.d17_en_US_dedes.meMA.Ode3KathismaT.incipit
 meMA.Ode3KathismaT.text = me.m01.d17_en_US_dedes.meMA.Ode3KathismaT.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_dedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode4C11.ode = he.h.m4_en_US_dedes.heHE.DiAgapisinOiktirmon.ode
+meMA.Ode4C11.mode = he.h.m4_en_US_dedes.heHE.DiAgapisinOiktirmon.mode
 meMA.Ode4C11.greekmelody = he.h.m4_en_US_dedes.heHE.DiAgapisinOiktirmon.greekname
 meMA.Ode4C11.melody = he.h.m4_en_US_dedes.heHE.DiAgapisinOiktirmon.notmetered
 meMA.Ode4C11.incipit = "O Lord and Savior, You…"
@@ -254,8 +254,8 @@ meMA.Ode4C1T.melody = he.h.m4_en_US_dedes.heHE.DiAgapisinOiktirmon.notmetered
 meMA.Ode4C1T.incipit = "O Virgin Mother, the Logos…"
 meMA.Ode4C1T.text = "O Virgin Mother, the Logos, who was ineffably begotten of the Father before the ages, and who mystically entered your womb, shows James forth to be an Apostle."
 
-meMA.Ode5C11.ode = miscellanea_en_US_dedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode5C11.ode = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.ode
+meMA.Ode5C11.mode = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.mode
 meMA.Ode5C11.greekmelody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.greekname
 meMA.Ode5C11.melody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C11.incipit = "Lord, You showed James forth…"
@@ -279,8 +279,8 @@ meMA.Ode5C1T.melody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C1T.incipit = "O Virgin, the Logos found…"
 meMA.Ode5C1T.text = "O Virgin, the Logos found in you a truly divine abode where He dwelt, providing for your salvation."
 
-meMA.Ode6C11.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode6C11.ode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6C11.mode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6C11.greekmelody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6C11.melody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C11.incipit = "In His tender mercy, Jesus…"
@@ -304,14 +304,14 @@ meMA.Ode6C1T.melody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C1T.incipit = "Eve brought forth death by…"
 meMA.Ode6C1T.text = "Eve brought forth death by disobedience, whereas the Theotokos conceived and brought forth everlasting life, and repaid the ancient debt for all of us."
 
-meMA.Ode6H.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode6H.ode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6H.mode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6H.greekmelody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6H.melody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.melody
 meMA.Ode6H.incipit = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.incipit
 meMA.Ode6H.text = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.text
 
-meMA.Kontakion1.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Kontakion1.mode = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.mode
 meMA.Kontakion1.greekmelody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.greekname
 meMA.Kontakion1.melody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.name
 meMA.Kontakion1.incipit = "When God the Logos, as…"
@@ -319,8 +319,8 @@ meMA.Kontakion1.text = "When God the Logos, as the only-begotten * of God the Fa
 
 meMA.Oikos1.text = "With hymns of praise we piously extol you, the son of Joseph and the first hierarch of Jerusalem, and we cry to you, O James the seer of God and Brother of the Lord: Give to us a perfect gift from the Father of lights, and drive away the coming and present tribulation brought on by our many sins; for the enemies have raised their heel against us, and Ishmaelites have surrounded us. Smash their arrows quickly, O Hierophant and Apostle, that we may honor your memory."
 
-meMA.Ode7C11.ode = miscellanea_en_US_dedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode7C11.ode = he.h.m4_en_US_dedes.heHE.EnTiKaminoAvramiaioi.ode
+meMA.Ode7C11.mode = he.h.m4_en_US_dedes.heHE.EnTiKaminoAvramiaioi.mode
 meMA.Ode7C11.greekmelody = he.h.m4_en_US_dedes.heHE.EnTiKaminoAvramiaioi.greekname
 meMA.Ode7C11.melody = he.h.m4_en_US_dedes.heHE.EnTiKaminoAvramiaioi.notmetered
 meMA.Ode7C11.incipit = "When the Holy Spirit arrived…"
@@ -344,8 +344,8 @@ meMA.Ode7C1T.melody = he.h.m4_en_US_dedes.heHE.EnTiKaminoAvramiaioi.notmetered
 meMA.Ode7C1T.incipit = "O Bride of God, your…"
 meMA.Ode7C1T.text = "O Bride of God, your Son, who refashioned the world in your womb, made James a minister of the divine liturgy, who cries out: Blessed are among women, O all-blameless one."
 
-meMA.Ode8C11.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode8C11.ode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8C11.mode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8C11.greekmelody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8C11.melody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C11.incipit = "O Savior, when you were…"
@@ -369,15 +369,15 @@ meMA.Ode8C1T.melody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C1T.incipit = "O immaculate Virgin, the prophet…"
 meMA.Ode8C1T.text = "O immaculate Virgin, the prophet saw you as a manifest noetic mountain; for the most honored Stone was cut from you and it truly saved the whole world, which sings now inspired by God: All you works of the Lord, bless the Lord."
 
-meMA.Ode8H.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode8H.ode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8H.mode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8H.greekmelody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8H.melody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.melody
 meMA.Ode8H.incipit = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.incipit
 meMA.Ode8H.text = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode9C11.ode = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.ode
+meMA.Ode9C11.mode = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.mode
 meMA.Ode9C11.greekmelody = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.greekname
 meMA.Ode9C11.melody = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.notmetered
 meMA.Ode9C11.incipit = "Come all, let us magnify…"
@@ -401,36 +401,36 @@ meMA.Ode9C1T.melody = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.notmetered
 meMA.Ode9C1T.incipit = "O James, the revealer of…"
 meMA.Ode9C1T.text = "O James, the revealer of God, you plainly teach in your sacred writings that the One born of a Virgin without agency of man is God the Logos incarnate. We who believe in Him now worthily magnify Him."
 
-meMA.Ode9H.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode9H.ode = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.ode
+meMA.Ode9H.mode = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.mode
 meMA.Ode9H.greekmelody = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.greekname
 meMA.Ode9H.melody = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.melody
 meMA.Ode9H.incipit = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.incipit
 meMA.Ode9H.text = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.text
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_dedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_dedes.heAU.ToisMathitaisSynelthomen.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_dedes.heAU.ToisMathitaisSynelthomen.name
 meMA.Exaposteilarion1.incipit = "Even as foremost hierarch *…"
 meMA.Exaposteilarion1.text = "Even as foremost hierarch * of the New Testament Church, * a great Apostle, and a wise * interpreter of God’s will, * and of the truth a Witness, * you had more than all others * the illustrious dignity * of being the Lord’s own brother. And now to Him, * after you were stoned to death, you have passed on. * O James, entreat Him to forgive * all our sins and transgressions."
 
-meMA.ExapTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.ExapTheotokion.mode = he.a.m2_en_US_dedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.ExapTheotokion.melody = he.a.m2_en_US_dedes.heAU.ToisMathitaisSynelthomen.name
 meMA.ExapTheotokion.incipit = "That great and terrifying day…"
 meMA.ExapTheotokion.text = "That great and terrifying day * of the Lord’s final Judgment * is standing at the threshold now. * Look, O my soul, be careful, * be also watchful; and hasten * to the Virgin and only * Mother of God wholeheartedly, * tearfully crying, “Pure one, deliver me * from eternal punishment, I beseech you; * and also put me with the sheep * of your Son on the right hand.”"
 
-meMA.Lauds1.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Lauds1.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 meMA.Lauds1.greekmelody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.greekname
 meMA.Lauds1.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.name
 meMA.Lauds1.incipit = "Come now, O pious assembly…"
 meMA.Lauds1.text = "Come now, O pious assembly, let us with joy observe * this sacred celebration, with exuberance shouting * and faithfully extolling the Brother of God, * in psalms and spiritual songs today. * He was a holy disciple of Christ the Lord, * and he ever prays that we be saved."
 
-meMA.Lauds2.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Lauds2.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 meMA.Lauds2.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.name
 meMA.Lauds2.incipit = "You were the Lord’s presumed…"
 meMA.Lauds2.text = "You were the Lord’s presumed brother when He appeared in the flesh, * O James the wise and righteous, His disciple and witness * of mysteries of God; * for together with Him you fled to Egypt as fugitives * along with Joseph and Jesus’ Mother pure. * All together pray that we be saved."
 
-meMA.Lauds3.mode = miscellanea_en_US_dedes.misc.Mode1
+meMA.Lauds3.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 meMA.Lauds3.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.name
 meMA.Lauds3.incipit = "The sacred band of Apostles…"
 meMA.Lauds3.text = "The sacred band of Apostles selected you to be * the first to serve as bishop in the city of Zion * for Christ the Benefactor; for when He was born * in the flesh, you were His presumed * brother, and traveled with Him and believed in Him, * and you followed in His steps, O James."

@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m4.d6_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode4.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera1.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocVE.Stichera1.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 ocVE.Stichera1.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 ocVE.Stichera1.incipit = "All creation underwent an alteration…"
 ocVE.Stichera1.text = "All creation underwent an alteration and shook with fear * when it witnessed You crucified. * The earth altogether quaked, * trembling in confusion. * And the Temple’s curtain from fear was also torn in two, * when You were outraged, forbearing Word of God. * And then the rocks themselves did split apart, for they too were horrified. * And the sun, recognizing You * its Creator, withheld its rays."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera2.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocVE.Stichera2.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera3.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocVE.Stichera3.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 ocVE.Stichera3.incipit = "How did that most lawless…"
 ocVE.Stichera3.text = "How did that most lawless people dare pass judgment, condemning You * the divine and immortal Judge * Who yourself inscribed the Law * of old in the desert * for Moses who saw God? How was it that when they beheld * the Life of all men to die upon the Cross * they neither were afraid at all, nor in their minds did they reckon that * truly You are the only Lord * and Master of creation all?"
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera4.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocVE.Stichera4.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 ocVE.Stichera4.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 ocVE.Stichera4.incipit = "I am being shaken by…"
 ocVE.Stichera4.text = "I am being shaken by assaults of demons and to the pit * of perdition am being thrust, * O Lady; so pity me, * and also confirm me * on the rock of virtue. And when you scatter to the winds * the plans the enemies have in store for me, * then grant me to fulfill every divine command of your Son and God, * so that I might obtain complete * absolution on Judgment Day."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera5.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocVE.Stichera5.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera6.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocVE.Stichera6.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 ocVE.Stichera6.incipit = "I am lying on the…"
 ocVE.Stichera6.text = "I am lying on the bed of my indifference, O blameless Maid; * I am wasting my life away. * Therefore I am so afraid * of my final hour, * lest that wicked snake mercilessly like a lion snatch * my humble soul and with glee tear it apart. * O ever-blessed Theotokos, for this reason I pray to you: * In your goodness make me get up * for repentance before the end."
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.SticTheotokion.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocVE.SticTheotokion.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 ocVE.SticTheotokion.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,13 +55,13 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = oc.m4.d2_en_US_dedes.ocVE.Aposticha3.incipit
 ocVE.Aposticha3.text = oc.m4.d2_en_US_dedes.ocVE.Aposticha3.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.AposTheotokion.mode = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.mode
 ocVE.AposTheotokion.greekmelody = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.greekname
 ocVE.AposTheotokion.melody = he.a.m4_en_US_dedes.heAU.OExYpsistouKlitheis.name
 ocVE.AposTheotokion.incipit = "Do not lament me…"
 ocVE.AposTheotokion.text = "Do not lament me, O Mother, when beholding * that I who originally made creation all, * and who suspended the earth above * the waters freely, * your Son and God, am suspended on a cross. * Indeed I shall rise again and shall be glorified, * and by my might I shall overthrow * the realm of Hades, * and I shall cause its power to disappear. * Being compassionate, I shall rescue them * who are captives therein from its wickedness. * As benevolent Savior, * to my Father I shall bring them in."
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.ApolTheotokionVM.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocVE.ApolTheotokionVM.incipit = oc.m4.d6_en_US_dedes.ocMA.Kathisma23.incipit
@@ -72,37 +72,37 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = oc.m4.d4_en_US_dedes.ocMA.Kathisma11.incipit
 ocMA.Kathisma11.text = oc.m4.d4_en_US_dedes.ocMA.Kathisma11.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma12.mode = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.mode
 ocMA.Kathisma12.greekmelody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.greekname
 ocMA.Kathisma12.melody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.melody
 ocMA.Kathisma12.incipit = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.incipit
 ocMA.Kathisma12.text = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma13.mode = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.mode
 ocMA.Kathisma13.greekmelody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.greekname
 ocMA.Kathisma13.melody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.name
 ocMA.Kathisma13.incipit = "…"
 ocMA.Kathisma13.text = ""
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma21.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma21.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma21.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.melody
 ocMA.Kathisma21.incipit = he.a.m4_en_US_dedes.heAU.TachyProkatalave.incipit
 ocMA.Kathisma21.text = he.a.m4_en_US_dedes.heAU.TachyProkatalave.text
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma22.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma22.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma22.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma22.incipit = oc.m4.d4_en_US_dedes.ocMA.Kathisma22.incipit
 ocMA.Kathisma22.text = oc.m4.d4_en_US_dedes.ocMA.Kathisma22.text
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma23.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma23.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma23.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma23.incipit = "O Mother of Christ our…"
 ocMA.Kathisma23.text = "O Mother of Christ our God, all-blameless Virgin most pure, * as Symeon told, a sword pierced through your all-holy soul * when you saw your Son and God * crucified by transgressors of His own will, O Lady. * Cease not to importune Him, * that He grant the forgiveness * of failings to us your servants, * O only most-blessed one."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma31.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma31.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma31.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma31.incipit = "O Logos, You voluntarily…"
@@ -113,7 +113,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = oc.m4.d2_en_US_dedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma32.text = oc.m4.d2_en_US_dedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma33.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma33.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma33.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma33.incipit = "Beholding You lifted up upon…"
@@ -602,7 +602,7 @@ ocMA.Aposticha1.melody = ""
 ocMA.Aposticha1.incipit = oc.m4.d4_en_US_dedes.ocMA.Aposticha1.incipit
 ocMA.Aposticha1.text = oc.m4.d4_en_US_dedes.ocMA.Aposticha1.text
 
-ocMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Aposticha2.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 ocMA.Aposticha2.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 ocMA.Aposticha2.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.melody
 ocMA.Aposticha2.incipit = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.incipit
@@ -613,7 +613,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = oc.m4.d2_en_US_dedes.ocMA.Aposticha3.incipit
 ocMA.Aposticha3.text = oc.m4.d2_en_US_dedes.ocMA.Aposticha3.text
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.AposTheotokion.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocMA.AposTheotokion.greekmelody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.greekname
 ocMA.AposTheotokion.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocMA.AposTheotokion.incipit = "When Your Mother the Virgin…"
@@ -670,19 +670,19 @@ octrMA.Triadic3.mode = miscellanea_en_US_dedes.misc.Mode4
 octrMA.Triadic3.incipit = oc.m4.d2_en_US_dedes.octrMA.Triadic3.incipit
 octrMA.Triadic3.text = oc.m4.d2_en_US_dedes.octrMA.Triadic3.text
 
-octrMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode4
+octrMA.Kathisma11.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 octrMA.Kathisma11.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 octrMA.Kathisma11.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 octrMA.Kathisma11.incipit = oc.m4.d6_en_US_dedes.ocMA.Kathisma22.incipit
 octrMA.Kathisma11.text = oc.m4.d6_en_US_dedes.ocMA.Kathisma22.text
 
-octrMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode4
+octrMA.Kathisma12.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 octrMA.Kathisma12.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 octrMA.Kathisma12.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 octrMA.Kathisma12.incipit = "…"
 octrMA.Kathisma12.text = ""
 
-octrMA.Kathisma1T.mode = miscellanea_en_US_dedes.misc.Mode4
+octrMA.Kathisma1T.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 octrMA.Kathisma1T.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 octrMA.Kathisma1T.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 octrMA.Kathisma1T.incipit = oc.m4.d6_en_US_dedes.ocMA.Kathisma33.incipit

@@ -55,7 +55,7 @@ peVE.AposGlory.melody = pe.d110_en_US_dedes.peVE.Lity5.melody
 peVE.AposGlory.incipit = pe.d110_en_US_dedes.peVE.Lity5.incipit
 peVE.AposGlory.text = pe.d110_en_US_dedes.peVE.Lity5.text
 
-peMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode2
+peMA.Kathisma11.mode = he.a.m2_en_US_dedes.heAU.TaAnoZiton.mode
 peMA.Kathisma11.greekmelody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.greekname
 peMA.Kathisma11.melody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.name
 peMA.Kathisma11.incipit = "O Christ, You came down…"

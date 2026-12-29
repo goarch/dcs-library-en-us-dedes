@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m4.d5_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode4.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera1.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera1.greekmelody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.Stichera1.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera2.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera2.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera3.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera3.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera3.incipit = "Let us sing now in…"
 ocVE.Stichera3.text = "Let us sing now in holy song * and today praise the company * of divinely chosen all-honorable twelve * Apostles Peter and Paul and James, * with Andrew the glorious, * and divine beloved John, * Philip, Matthew, Iakovos, * wise Bartholomew, * Thomas, Thaddaeus, Simon called the Zealot, praising Mark and Luke together * with all the rest of the seventy."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera4.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera4.greekmelody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.Stichera4.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera5.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera5.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera5.incipit = "You the unwaning beacon light…"
 ocVE.Stichera5.text = "You the unwaning beacon light * and the lamp of the universe, * splendidly now shine in the Church’s firmament, * O holy father Saint Nicholas, * illumining all the world, * and dispelling the adverse * gloom of difficult dangers, and lifting up the storm * of depressing despondency, and bringing a deep stillness and profound calm. * And we all gratefully call you blest."
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.Stichera6.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera6.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
+ocVE.SticTheotokion.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 ocVE.SticTheotokion.greekmelody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.SticTheotokion.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 ocVE.SticTheotokion.incipit = "You contained in your virgin…"
@@ -70,43 +70,43 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = "Preeminent Apostles…"
 ocMA.Kathisma11.text = "Preeminent Apostles and teachers of the universe, intercede with the Master of all, to grant peace to the whole world, and great mercy to our souls."
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma12.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma12.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma12.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma12.incipit = "…"
 ocMA.Kathisma12.text = ""
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma13.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma13.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma13.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma13.incipit = "Be swift to accept our…"
 ocMA.Kathisma13.text = "Be swift to accept our fervent prayers, O Lady and Queen, * and take them, O all-pure Maiden, and present them for us * before your own Son and God. * Rescue from every trouble * those who run to your shelter, * O Virgin Theotokos, and frustrate the scheming * of those who against your servants have shamelessly taken arms."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma21.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma21.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma21.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma21.incipit = "…"
 ocMA.Kathisma21.text = ""
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma22.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma22.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma22.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma22.incipit = "…"
 ocMA.Kathisma22.text = ""
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma23.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma23.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma23.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma31.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma31.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma31.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma31.incipit = "…"
 ocMA.Kathisma31.text = ""
 
-ocMA.Kathisma32.mode = miscellanea_en_US_dedes.misc.Mode4
+ocMA.Kathisma32.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma32.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma32.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 ocMA.Kathisma32.incipit = he.ga_en_US_dedes.heGA.OiMartyresSouKyrie.incipit
@@ -658,13 +658,13 @@ octrMA.Triadic3.mode = miscellanea_en_US_dedes.misc.Mode4
 octrMA.Triadic3.incipit = oc.m4.d2_en_US_dedes.octrMA.Triadic3.incipit
 octrMA.Triadic3.text = oc.m4.d2_en_US_dedes.octrMA.Triadic3.text
 
-octrMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode4
+octrMA.Kathisma11.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 octrMA.Kathisma11.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 octrMA.Kathisma11.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 octrMA.Kathisma11.incipit = oc.m4.d5_en_US_dedes.ocMA.Kathisma12.incipit
 octrMA.Kathisma11.text = oc.m4.d5_en_US_dedes.ocMA.Kathisma12.text
 
-octrMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode4
+octrMA.Kathisma12.mode = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.mode
 octrMA.Kathisma12.greekmelody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.greekname
 octrMA.Kathisma12.melody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.name
 octrMA.Kathisma12.incipit = "…"
@@ -675,7 +675,7 @@ octrMA.Kathisma1T.melody = ""
 octrMA.Kathisma1T.incipit = oc.m4.d3_en_US_dedes.ocMA.Kathisma13.incipit
 octrMA.Kathisma1T.text = oc.m4.d3_en_US_dedes.ocMA.Kathisma13.text
 
-octrMA.Ode7Martyricon.mode = miscellanea_en_US_dedes.misc.Mode4
+octrMA.Ode7Martyricon.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 octrMA.Ode7Martyricon.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 octrMA.Ode7Martyricon.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 octrMA.Ode7Martyricon.incipit = oc.m4.d3_en_US_dedes.ocMA.Kathisma32.incipit

@@ -23,18 +23,18 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera01.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera01.greekmelody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.greekname
 meVE.Stichera01.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera01.incipit = "Protomartyr when grace divine *…"
 meVE.Stichera01.text = "Protomartyr when grace divine * had illumined your reasoning, * you looked like an angel to those who gazed at you; * the inner brightness had spread throughout your body, O holy man, * and the brilliance of your soul * was apparent to those who saw. * Through it you attained * contemplation of light divine and glory, when for you the heavens opened, * Stephen the pride of the Martyr Saints."
 
-meVE.Stichera02.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera02.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera02.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera02.incipit = "When they stoned you, O…"
 meVE.Stichera02.text = "When they stoned you, O Martyr Saint, * the barrage of the stones became * steps for you and ladders of heavenly ascent. * When you ascended them you beheld the Lord standing at the right * of the Father in the heights. * With His life-giving holy hand * He presented you * with the crown for which you were named, O Stephen. As the paramount of Athletes, * you stand beside Him victorious."
 
-meVE.Stichera03.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera03.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera03.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera03.incipit = "Shining brightly with miracles, *…"
 meVE.Stichera03.text = "Shining brightly with miracles, * signs, and wonders and teachings true, * you eclipsed the council that failed to keep the Law. And as they all executed you, and stoned you to death, O Saint, * you entreated on behalf * of your murderers, that the sin * not be charged to them. * Thus, O Stephen, you imitated Jesus and gave up your noble spirit * into the hands of the Savior Christ."
@@ -69,7 +69,7 @@ meVE.AposGlory.melody = ""
 meVE.AposGlory.incipit = "Rejoice in the Lord, O…"
 meVE.AposGlory.text = "Rejoice in the Lord, O Stephen, wearing your crown, for you imitated the Master. You became the First Martyr of Christ our King, and you demolished the error of the unlawful Jews. We pray you to intercede with the Lord on our behalf."
 
-meVE.Apolytikion1.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Apolytikion1.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 meVE.Apolytikion1.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 meVE.Apolytikion1.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 meVE.Apolytikion1.incipit = "…"
@@ -82,8 +82,8 @@ meMA.C1.poet = poets_en_US_dedes.po.Theofanous
 meMA.C1.title = titles_en_US_dedes.ti.CanonSaintM
 meMA.C1.verse = prayers_en_US_dedes.pr.verse_SaintM.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_dedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_dedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_dedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_dedes.heHE.ArmatilatinFarao.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_dedes.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C11.incipit = "Standing crowned before the Master…"
@@ -113,8 +113,8 @@ meMA.Ode1C1T.melody = he.h.m8_en_US_dedes.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C1T.incipit = "All-blameless Virgin, you gave birth…"
 meMA.Ode1C1T.text = "All-blameless Virgin, you gave birth to the Father’s divinely sovereign Logos, Who, though bodiless before, took on a body for our sakes. You are the tabernacle of virginity and vessel of chastity, O temple of purity, O Bride of God and Sovereign Lady of the world."
 
-meMA.Ode3C11.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.notmetered
 meMA.Ode3C11.incipit = "You showed yourself to be…"
@@ -144,26 +144,26 @@ meMA.Ode3C1T.melody = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.notmetered
 meMA.Ode3C1T.incipit = "You are the spiritual gate…"
 meMA.Ode3C1T.text = "You are the spiritual gate of the Dayspring from on high, Who appeared upon the earth, O immaculate Virgin; for through you, the Logos came to us, to save all from irrationality."
 
-meMA.Ode3H.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.ode
+meMA.Ode3H.mode = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.incipit
 meMA.Ode3H.text = he.h.m8_en_US_dedes.heHE.OStereosasKatArchas.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_dedes.misc.Mode5
+meMA.Ode3Kathisma1.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 meMA.Ode3Kathisma1.incipit = "With the light of the…"
 meMA.Ode3Kathisma1.text = "With the light of the Spirit, you brilliantly shone forth, * and were lifted together with true wisdom, O Saint; * thus you drove away the darkness of the disbelieving Jews; * as an athlete in the fray you defeated the foe. * You are the crown of the Martyrs. * Now intercede with the Master, * to be merciful to our souls."
 
-meMA.Ode3KathismaT.mode = miscellanea_en_US_dedes.misc.Mode5
+meMA.Ode3KathismaT.mode = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.mode
 meMA.Ode3KathismaT.melody = he.a.m5_en_US_dedes.heAU.TonSynanarchonLogon.name
 meMA.Ode3KathismaT.incipit = oc.m5.d2_en_US_dedes.ocMA.Kathisma13.incipit
 meMA.Ode3KathismaT.text = oc.m5.d2_en_US_dedes.ocMA.Kathisma13.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_dedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_dedes.heHE.SyMouIschys.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_dedes.heHE.SyMouIschys.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_dedes.heHE.SyMouIschys.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_dedes.heHE.SyMouIschys.notmetered
 meMA.Ode4C11.incipit = "Stephen, that celebrated first of…"
@@ -193,8 +193,8 @@ meMA.Ode4C1T.melody = he.h.m8_en_US_dedes.heHE.SyMouIschys.notmetered
 meMA.Ode4C1T.incipit = "O Redeemer and Savior of…"
 meMA.Ode4C1T.text = "O Redeemer and Savior of all, the truly Immortal Life against death, You became the new Adam for the sake of the first Adam, and you were born of a Virgin for our first mother’s sake. Therefore, knowing that she who bore You is the Mother of God, we call her blessed as is right."
 
-meMA.Ode5C11.ode = miscellanea_en_US_dedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C11.incipit = "Manfully you rebuked the truly…"
@@ -218,8 +218,8 @@ meMA.Ode5C1T.melody = he.h.m8_en_US_dedes.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C1T.incipit = "Since you have motherly access…"
 meMA.Ode5C1T.text = "Since you have motherly access to your Son, O all-pure one, do not forget to care for us your kindred; for you alone do we Christians bring forth as gracious reconciliation with the Master."
 
-meMA.Ode6C11.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C11.incipit = "You acquired an angelic likeness…"
@@ -243,8 +243,8 @@ meMA.Ode6C1T.melody = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C1T.incipit = "The God of my salvation…"
 meMA.Ode6C1T.text = "The God of my salvation, the Only-begotten Son, who was invisible before the ages, became physically visible in these last times as the Only-begotten of you, O Mother of God."
 
-meMA.Ode6H.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6H.mode = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_dedes.heHE.IlasthitiMoiSotir.incipit
@@ -257,8 +257,8 @@ meMA.Kontakion1.text = "First to be sown on earth by the heavenly Husbandman, O 
 
 meMA.Oikos1.text = "Looking at the flowers of Paradise, which fill the whole world with their delightful sweetness, I am astonished at the strange sight of them; for even in the freezing cold of winter, they blossom all the more, a thing unheard of for flowers. Such is Christ’s Martyr, who blossomed first of all, and became a door to those who compete lawfully and flower in the cold of torments. He has shown the unerring path to those who desire to compete, he is the good leader of the race, who shone forth brightly in labors, the first crowned champion of the Martyrs."
 
-meMA.Ode7C11.ode = miscellanea_en_US_dedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_dedes.heHE.TheouSynkatavasin.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_dedes.heHE.TheouSynkatavasin.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_dedes.heHE.TheouSynkatavasin.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_dedes.heHE.TheouSynkatavasin.notmetered
 meMA.Ode7C11.incipit = "The spilling of your blood…"
@@ -282,8 +282,8 @@ meMA.Ode7C1T.melody = he.h.m8_en_US_dedes.heHE.TheouSynkatavasin.notmetered
 meMA.Ode7C1T.incipit = "Without intercourse, you gave birth…"
 meMA.Ode7C1T.text = "Without intercourse, you gave birth in time to the Timeless One, O pure Virgin; and you brought forth the Logos when He assumed flesh, for He was previous without flesh; and with one voice we sing and shout to Him: Blessed is the God of our Fathers."
 
-meMA.Ode8C11.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C11.incipit = "Glowing with supernal brilliance, O…"
@@ -313,15 +313,15 @@ meMA.Ode8C1T.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C1T.incipit = "O all-pure Lady, you became…"
 meMA.Ode8C1T.text = "O all-pure Lady, you became the dwelling place of the unwaning Light; for you gave birth to the Light for those in darkness and shadow. He illumines the uttermost parts of the earth with the grace of divine knowledge, and to Him we the faithful unceasingly sing: You children, bless Him; O you priests, sing His praises; O you people, exalt Him to all the ages."
 
-meMA.Ode8H.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_dedes.heHE.EptaplasiosKaminon.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.notmetered
 meMA.Ode9C11.incipit = "That first-fruit of martyric competition…"
@@ -351,36 +351,36 @@ meMA.Ode9C1T.melody = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.notmetered
 meMA.Ode9C1T.incipit = "You are the protection of…"
 meMA.Ode9C1T.text = "You are the protection of all Christians, O all-blameless Virgin Mother of God, and you are compassionate; therefore rescue your afflicted servants from perils and temptations, and care for us, for we suffer the severe consequences of our failings and the pains that afflict us."
 
-meMA.Ode9H.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_dedes.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9H.mode = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.incipit
 meMA.Ode9H.text = he.h.m8_en_US_dedes.heHE.ExestiEpiTouto.text
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_dedes.heAU.TonMathitonOrontonSe.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_dedes.heAU.TonMathitonOrontonSe.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_dedes.heAU.TonMathitonOrontonSe.name
 meMA.Exaposteilarion1.incipit = "St. Stephen was the first…"
 meMA.Exaposteilarion1.text = "St. Stephen was the first one to be a Martyr; * he also was the first to become a Deacon, * for he was filled with grace, as it was written. * Behold, his relics were transferred * to the imperial City, * pouring out grace and miracles."
 
-meMA.ExapTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.ExapTheotokion.mode = he.a.m2_en_US_dedes.heAU.TonMathitonOrontonSe.mode
 meMA.ExapTheotokion.melody = he.a.m2_en_US_dedes.heAU.TonMathitonOrontonSe.name
 meMA.ExapTheotokion.incipit = "You truly carried Christ in…"
 meMA.ExapTheotokion.text = "You truly carried Christ in your womb, O Virgin, * when from your precious blood He became incarnate. * The armies of heaven that stand around Him * do so with awe, for they cannot * endure to gaze at the brightness * of His ineffable essence."
 
-meMA.Lauds1.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Lauds1.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meMA.Lauds1.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 meMA.Lauds1.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meMA.Lauds1.incipit = "On earth like an angel…"
 meMA.Lauds1.text = "On earth like an angel, Protomartyr Stephen went up to You * in the heavens, where he beheld * divine glory, insofar as a man is able; * for initiated was he in mysteries of God, * the unapproachable Holy Trinity. * And henceforth he proclaims Your power, which is incomprehensible, * by which You, Jesus, saved our souls, as our Lord and almighty God."
 
-meMA.Lauds2.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Lauds2.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meMA.Lauds2.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meMA.Lauds2.incipit = "When your holy relics were…"
 meMA.Lauds2.text = "When your holy relics were transferred, O Stephen, all-glorious * Protomartyr, your beauty shone, * adorned as you were in rays of the cures and healing * that through you the Lord worked. * And by your miracles you gave * to all believers the cheer and joy of God. * We faithfully extol the Lord who is benevolent, and we sing, * “Jesus Christ, you have saved our souls, as our Lord and almighty God.”"
 
-meMA.Lauds3.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Lauds3.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meMA.Lauds3.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meMA.Lauds3.incipit = "Protomartyr Stephen, your all-holy tongue…"
 meMA.Lauds3.text = "Protomartyr Stephen, your all-holy tongue was the precious pen * of a swift-writing ready scribe, * recording the truth of God, teaching all the people, * who become enlightened. * You brought us back from errant ways, * and from our ignorance to the truth of God. * We hold the celebration of your sacred memory annually, * and we honor you and extol the events of your martyrdom."
@@ -390,7 +390,7 @@ meMA.LaudsGlory.melody = ""
 meMA.LaudsGlory.incipit = "Stephen, the fine first-fruit of…"
 meMA.LaudsGlory.text = "Stephen, the fine first-fruit of the Martyrs, full of grace and power, did great wonders and signs among the people. And he was stoned by those who broke the Law. But he shined like an angel, and he saw the glory of You who were incarnate for us and who were standing at the right hand of the Power; and by the Spirit of grace he was taken into heaven. He therefore dwells with the choirs of Angels, and he intercedes for the salvation of our souls."
 
-meMA.LaudsTheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.LaudsTheotokion.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 meMA.LaudsTheotokion.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 meMA.LaudsTheotokion.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 meMA.LaudsTheotokion.incipit = oc.m4.d3_en_US_dedes.ocVE.AposTheotokion.incipit

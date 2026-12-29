@@ -15,7 +15,7 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode7
+ocSV.Aposticha1.mode = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.mode
 ocSV.Aposticha1.melody = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
@@ -173,13 +173,13 @@ ocMO.Ode3T.melody = he.h.m7_en_US_dedes.heHE.OKatArchasTousOuranous.name
 ocMO.Ode3T.incipit = "…"
 ocMO.Ode3T.text = ""
 
-ocMO.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMO.Kathisma11.mode = he.a.m7_en_US_dedes.heAU.ODiEmeAnaschomenos.mode
 ocMO.Kathisma11.greekmelody = he.a.m7_en_US_dedes.heAU.ODiEmeAnaschomenos.greekname
 ocMO.Kathisma11.melody = he.a.m7_en_US_dedes.heAU.ODiEmeAnaschomenos.name
 ocMO.Kathisma11.incipit = "…"
 ocMO.Kathisma11.text = ""
 
-ocMO.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMO.Kathisma12.mode = he.a.m7_en_US_dedes.heAU.ODiEmeAnaschomenos.mode
 ocMO.Kathisma12.melody = he.a.m7_en_US_dedes.heAU.ODiEmeAnaschomenos.name
 ocMO.Kathisma12.incipit = "…"
 ocMO.Kathisma12.text = ""
@@ -247,7 +247,7 @@ ocMO.Ode6T.melody = he.h.m7_en_US_dedes.heHE.NaftionToSalo.name
 ocMO.Ode6T.incipit = "…"
 ocMO.Ode6T.text = ""
 
-ocMO.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMO.Kathisma21.mode = he.a.m7_en_US_dedes.heAU.PyrosFoteinoteron.mode
 ocMO.Kathisma21.greekmelody = he.a.m7_en_US_dedes.heAU.PyrosFoteinoteron.greekname
 ocMO.Kathisma21.melody = he.a.m7_en_US_dedes.heAU.PyrosFoteinoteron.name
 ocMO.Kathisma21.incipit = "…"
@@ -733,7 +733,7 @@ ocMA.OdeS6C33.melody = he.h.m7_en_US_dedes.heHE.NaftionToSalo.name
 ocMA.OdeS6C33.incipit = "…"
 ocMA.OdeS6C33.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.Kontakion.mode = he.a.m7_en_US_dedes.heAU.OuketiFloginiRomfaia.mode
 ocMA.Kontakion.melody = he.a.m7_en_US_dedes.heAU.OuketiFloginiRomfaia.name
 ocMA.Kontakion.incipit = "No longer will death’s dominion…"
 ocMA.Kontakion.text = "No longer will death’s dominion have power to detain mortal men. For Christ went down and smashed and destroyed its powers. Now Hades is bound, and the Prophets in unison exult and declare: The Savior has appeared to those with faith. Come out, you faithful, to the Resurrection."

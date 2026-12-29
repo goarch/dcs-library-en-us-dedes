@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m6.d5_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode6.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera1.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera1.greekmelody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.greekname
 ocVE.Stichera1.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 ocVE.Stichera1.incipit = "The Apostles of the Lord…"
 ocVE.Stichera1.text = "The Apostles of the Lord, * receiving heavenly power * of the Paraclete, indeed * put the close arrays of the enemy to flight. * They rebuked emperors, * and put wise men to shame. * Being common and illiterate, * naked and weaponless, * they drew up their ranks evangelically. * They uttered words inspired by grace, * whereby they performed their prodigious deeds. * Therefore as they render * the nations all obedient to Christ, * they intercede now with confidence * on behalf of our souls."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera2.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera2.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 ocVE.Stichera2.incipit = "Christ, Your most illustrious *…"
 ocVE.Stichera2.text = "Christ, Your most illustrious * Disciples loved You intensely. * Thus according to Your word, * gladly they denied themselves * and took up the Cross, * following after You, * their Lord and their Teacher; * and obedient to Your command, * they left the earth behind * and they were alloted heaven instead. * And they converted Gentiles from * error to true knowledge of You as God. * And now, since in all things * they proved to be obedient to You, * they pray to You with all confidence, * interceding for our souls."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera3.mode = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera3.melody = he.a.m6_en_US_dedes.heAU.OlinApothemenoi.name
 ocVE.Stichera3.incipit = "I have led my life…"
 ocVE.Stichera3.text = "I have led my life till now in carefree ease and indifference. * I am near the end of it, and I find myself devoid of spiritual fruit. * All I have is the load of my sinful actions. * O good Lord in Your benevolence, * take my unbearable burdens in an act of mercy to me. * And grant compunction and sincere repentance to me that I might be saved, * by the intercessions of Your divine Apostles, which you hear * when I invoke them, and by the prayers * of Your holy Mother, O God."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera4.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.Stichera4.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 ocVE.Stichera4.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.Stichera4.incipit = "Saint Nicholas, take pity on…"
 ocVE.Stichera4.text = "Saint Nicholas, take pity on me * who fall to you, O blessed one, * I entreat you; * and illuminate the eyes * of my soul, O wise father, * so that I may distinctly * behold the sympathetic Giver of light."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera5.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.Stichera5.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.Stichera6.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.Stichera6.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.SticTheotokion.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocVE.SticTheotokion.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 ocVE.SticTheotokion.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocVE.SticTheotokion.incipit = "The childbirth without travail *…"
@@ -60,7 +60,7 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "Theotokos, you are the true…"
 ocVE.AposTheotokion.text = "Theotokos, you are the true vine that produced the fruit of life. Lady, we fervently entreat you to intercede along with the Apostles and all the saints, that our souls be treated mercifully."
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_dedes.misc.Mode6
+ocVE.ApolTheotokionVM.mode = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.name
 ocVE.ApolTheotokionVM.incipit = oc.m6.d5_en_US_dedes.ocMA.Kathisma23.incipit
@@ -71,7 +71,7 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = "As You came and stood…"
 ocMA.Kathisma11.text = "As You came and stood among Your disciples, O Savior, and gave them peace, come and be with us also and save us."
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.Kathisma12.mode = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.Kathisma12.greekmelody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.Kathisma12.melody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.Kathisma12.incipit = "You were sent out on…"
@@ -92,7 +92,7 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = "Your twelve Apostles, O Lord…"
 ocMA.Kathisma22.text = "Your twelve Apostles, O Lord, were seen on earth like a sun with twelve torches. Through them you withered the harm of error; through them you brighten the souls of Your servants. Through them will You also save us, O compassionate Savior."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.Kathisma23.mode = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.Kathisma23.greekmelody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.Kathisma23.melody = he.a.m6_en_US_dedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.Kathisma23.incipit = "O Lady holy and pure…"
@@ -586,7 +586,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = "Our God has magnified His…"
 ocMA.Aposticha3.text = "Our God has magnified His holy ones and His elect. Be glad and rejoice, all you His servants; for He has prepared the crown and the His kingdom for you. We entreat you, do not forget us."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode6
+ocMA.AposTheotokion.mode = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.mode
 ocMA.AposTheotokion.greekmelody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.greekname
 ocMA.AposTheotokion.melody = he.a.m6_en_US_dedes.heAU.TriimerosAnestis.name
 ocMA.AposTheotokion.incipit = "Pure Virgin only Mother…"
@@ -597,32 +597,32 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = oc.m6.d5_en_US_dedes.ocMA.AposTheotokion.incipit
 ocMA.ApolTheotokion.text = oc.m6.d5_en_US_dedes.ocMA.AposTheotokion.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes1.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes1.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes1.incipit = oc.m6.d1_en_US_dedes.ocLI.Beatitudes1.incipit
 ocLI.Beatitudes1.text = oc.m6.d1_en_US_dedes.ocLI.Beatitudes1.text
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes2.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes2.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes2.incipit = "O Apostles of the Lord…"
 ocLI.Beatitudes2.text = "O Apostles of the Lord, you were illumined, * and like luminous clouds you showered the world * with the water of inspired knowledge of God."
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes3.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes3.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes3.incipit = "You, O glorious Apostles, have…"
 ocLI.Beatitudes3.text = "You, O glorious Apostles, have illumined * with the true faith in God all the human race, * for you traversed the whole world like mystical rays."
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.Beatitudes4.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes4.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes4.incipit = "You experienced the fire of…"
 ocLI.Beatitudes4.text = "You experienced the fire of the tortures * for your faith, holy Martyrs, and you received * divine refreshment like dew from the Lord of all."
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.BeatitudesTr.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesTr.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesTr.incipit = "O believers, as in unison…"
 ocLI.BeatitudesTr.text = "O believers, as in unison we worship * the divine Holy Trinity, let us say: * “At the entreaties of the Apostles, save us all.”"
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_dedes.misc.Mode6
+ocLI.BeatitudesT.mode = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesT.melody = he.h.m6_en_US_dedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesT.incipit = "You gave birth the One…"
 ocLI.BeatitudesT.text = "You gave birth the One who with the Father * is beginningless, ineffably through a word. * O Theotokos, entreat Him to save our souls."

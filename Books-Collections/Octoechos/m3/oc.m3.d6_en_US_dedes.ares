@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m3.d6_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode3.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera1.mode = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera1.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.greekname
 ocVE.Stichera1.melody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera2.mode = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera2.melody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera3.mode = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera3.melody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera3.incipit = "You willingly were hung upon…"
 ocVE.Stichera3.text = "You willingly were hung upon the Cross, O gracious Lord, * and unto Your own Father * were offered as a sacrifice; * and You ended sacrifices unto idols, * and destroyed the dominion * of the malignant one, * O King of all the ages."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera4.mode = he.a.m3_en_US_dedes.heAU.StavrofanosMoysis.mode
 ocVE.Stichera4.greekmelody = he.a.m3_en_US_dedes.heAU.StavrofanosMoysis.greekname
 ocVE.Stichera4.melody = he.a.m3_en_US_dedes.heAU.StavrofanosMoysis.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera5.mode = he.a.m3_en_US_dedes.heAU.StavrofanosMoysis.mode
 ocVE.Stichera5.melody = he.a.m3_en_US_dedes.heAU.StavrofanosMoysis.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera6.mode = he.a.m3_en_US_dedes.heAU.StavrofanosMoysis.mode
 ocVE.Stichera6.melody = he.a.m3_en_US_dedes.heAU.StavrofanosMoysis.name
 ocVE.Stichera6.incipit = "He who of old beguiled…"
 ocVE.Stichera6.text = "He who of old beguiled Adam in Eden * to disobey his Creator, * the same now having seduced me, * turning me off of the straight way, * has thrown me into the ditch of many sins on an impassable byway, * and the hellion dares to vaunt * as he beholds me completely fallen down. * So with the sword of your intercessions, O Virgin, * smite him down and free me from his snares, * since you are most compassionate."
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.SticTheotokion.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.SticTheotokion.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.incipit
 ocVE.Aposticha3.text = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.AposTheotokion.mode = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.mode
 ocVE.AposTheotokion.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.greekname
 ocVE.AposTheotokion.melody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.name
 ocVE.AposTheotokion.incipit = "The purest Virgin cried aloud…"
@@ -76,7 +76,7 @@ ocMA.Kathisma12.melody = oc.m3.d4_en_US_dedes.ocMA.Kathisma12.melody
 ocMA.Kathisma12.incipit = oc.m3.d4_en_US_dedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m3.d4_en_US_dedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma13.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma13.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma13.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma13.incipit = "…"
@@ -87,13 +87,13 @@ ocMA.Kathisma21.melody = oc.m3.d4_en_US_dedes.ocMA.Kathisma22.melody
 ocMA.Kathisma21.incipit = oc.m3.d4_en_US_dedes.ocMA.Kathisma22.incipit
 ocMA.Kathisma21.text = oc.m3.d4_en_US_dedes.ocMA.Kathisma22.text
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma22.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma22.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma22.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma22.incipit = "…"
 ocMA.Kathisma22.text = ""
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma23.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma23.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma23.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma23.incipit = "…"
@@ -109,7 +109,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "Your wholehearted endurance…"
 ocMA.Kathisma32.text = "Your wholehearted endurance vanquished the machinations of the enemy and author of evil, O all-lauded medal-winners. That is why you have been counted worthy of eternal blessedness. We entreat you to intercede with the Lord, that He save the flock of Christ-loving people, for You, O Martyrs, are witnesses of the truth."
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma33.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma33.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma33.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma33.incipit = "…"
@@ -576,7 +576,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = oc.m3.d2_en_US_dedes.ocMA.Aposticha3.incipit
 ocMA.Aposticha3.text = oc.m3.d2_en_US_dedes.ocMA.Aposticha3.text
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.AposTheotokion.mode = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.mode
 ocMA.AposTheotokion.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.greekname
 ocMA.AposTheotokion.melody = he.a.m3_en_US_dedes.heAU.MegaliTouStavrouSou.name
 ocMA.AposTheotokion.incipit = "As the all-blameless Lady wept…"
@@ -644,7 +644,7 @@ octrMA.Kathisma12.melody = oc.m3.d6_en_US_dedes.ocMA.Kathisma12.melody
 octrMA.Kathisma12.incipit = oc.m3.d6_en_US_dedes.ocMA.Kathisma12.incipit
 octrMA.Kathisma12.text = oc.m3.d6_en_US_dedes.ocMA.Kathisma12.text
 
-octrMA.Kathisma1T.mode = miscellanea_en_US_dedes.misc.Mode3
+octrMA.Kathisma1T.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 octrMA.Kathisma1T.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 octrMA.Kathisma1T.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 octrMA.Kathisma1T.incipit = "O tender-loving Lord, willingly You…"

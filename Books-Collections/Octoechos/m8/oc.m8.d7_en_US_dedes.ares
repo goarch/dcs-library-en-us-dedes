@@ -17,18 +17,18 @@ ocVE.Stichera3.melody = ""
 ocVE.Stichera3.incipit = oc.m8.d5_en_US_dedes.ocVE.Aposticha3.incipit
 ocVE.Stichera3.text = oc.m8.d5_en_US_dedes.ocVE.Aposticha3.text
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera4.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera4.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera4.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera4.incipit = "I have become like the…"
 ocVE.Stichera4.text = "I have become like the barren tree, * wearing as valueless leaves * a demeanor of holiness; * and I am afraid, O Lord, * lest You chop me and send me away * to inextinguishable eternal fire. * But grant me, rather, a season to repent, * so that I may bring forth * unto You the good fruits of virtuous deeds, * and so that I might attain * unto Your heavenly realm."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera5.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera5.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera6.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocVE.Stichera6.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
@@ -70,7 +70,7 @@ ocMA.Kathisma11.melody = oc.m8.d3_en_US_dedes.ocMA.Kathisma32.melody
 ocMA.Kathisma11.incipit = oc.m8.d3_en_US_dedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma11.text = oc.m8.d3_en_US_dedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma12.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma12.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma12.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma12.incipit = oc.m8.d4_en_US_dedes.ocMA.Kathisma32.incipit
@@ -92,7 +92,7 @@ ocMA.Kathisma21.melody = ""
 ocMA.Kathisma21.incipit = oc.m8.d2_en_US_dedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma21.text = oc.m8.d2_en_US_dedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma22.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma22.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma22.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma22.incipit = "In Your surpassing benevolence…"
@@ -632,7 +632,7 @@ ocMA.Lauds3.melody = ""
 ocMA.Lauds3.incipit = oc.m8.d5_en_US_dedes.ocMA.Aposticha3.incipit
 ocMA.Lauds3.text = oc.m8.d5_en_US_dedes.ocMA.Aposticha3.text
 
-ocMA.Lauds4.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Lauds4.mode = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.mode
 ocMA.Lauds4.greekmelody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.greekname
 ocMA.Lauds4.melody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.melody
 ocMA.Lauds4.incipit = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.incipit
@@ -648,31 +648,31 @@ ocMA.LaudsTheotokion.melody = ""
 ocMA.LaudsTheotokion.incipit = oc.m8.d3_en_US_dedes.ocMA.AposTheotokion.incipit
 ocMA.LaudsTheotokion.text = oc.m8.d3_en_US_dedes.ocMA.AposTheotokion.text
 
-ocMA.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha1.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha1.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha1.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocMA.Aposticha1.incipit = "…"
 ocMA.Aposticha1.text = ""
 
-ocMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha2.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha2.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha2.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocMA.Aposticha2.incipit = "…"
 ocMA.Aposticha2.text = ""
 
-ocMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha3.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha3.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha3.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocMA.Aposticha3.incipit = "…"
 ocMA.Aposticha3.text = ""
 
-ocMA.Aposticha4.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha4.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha4.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha4.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocMA.Aposticha4.incipit = "…"
 ocMA.Aposticha4.text = ""
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.AposTheotokion.mode = he.a.m8_en_US_dedes.heAU.OTouParadoxou.mode
 ocMA.AposTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.greekname
 ocMA.AposTheotokion.melody = he.a.m8_en_US_dedes.heAU.OTouParadoxou.name
 ocMA.AposTheotokion.incipit = "…"

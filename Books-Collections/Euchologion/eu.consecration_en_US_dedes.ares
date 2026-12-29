@@ -87,17 +87,17 @@ euVE.Apolytikion.text = me.m09.d13_en_US_dedes.meVE.Apolytikion1.text
 
 euCON.Key3000.title = "MATINS"
 
-euMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode8
+euMA.Kathisma11.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 euMA.Kathisma11.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 euMA.Kathisma11.incipit = me.m09.d13_en_US_dedes.meMA.Ode3Kathisma1.incipit
 euMA.Kathisma11.text = me.m09.d13_en_US_dedes.meMA.Ode3Kathisma1.text
 
-euMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode8
+euMA.Kathisma21.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 euMA.Kathisma21.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 euMA.Kathisma21.incipit = "You have fashioned the heavens…"
 euMA.Kathisma21.text = "You have fashioned the heavens to be Your throne, * O Creator of wisdom ineffable. * O God, You have called the earth the footstool of Your feet. * And now You have chosen this church building, which You were * well pleased to have built in Your name to Your glory, * for Your habitation and dwelling, O Savior, * to hear the petitions of those who piously enter it; * where in faith we cry to You: * Lord and Master, Christ our God, * we entreat You, send down forgiveness of sins * to us Your servants who worship Your glory with faith."
 
-euMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode4
+euMA.Kathisma31.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 euMA.Kathisma31.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 euMA.Kathisma31.incipit = "Holiness is proper to Your house…"
 euMA.Kathisma31.text = "Holiness is proper to Your house, O Lord, * for in it Your name is glorified with God-inspired words, * Therefore we the faithful join the Prophet and cry out: * Renew Your Holy Spirit within us all and consecrate us, * by Your Mother’s intercessions, only benevolent God."
@@ -114,13 +114,13 @@ euMA.Ode3C1H.melody = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.melody
 euMA.Ode3C1H.incipit = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.incipit
 euMA.Ode3C1H.text = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.text
 
-euMA.Ode3Kathisma1.mode = miscellanea_en_US_dedes.misc.Mode4
+euMA.Ode3Kathisma1.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 euMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 euMA.Ode3Kathisma1.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 euMA.Ode3Kathisma1.incipit = me.m09.d13_en_US_dedes.meMA.Kathisma11.incipit
 euMA.Ode3Kathisma1.text = me.m09.d13_en_US_dedes.meMA.Kathisma11.text
 
-euMA.Ode3KathismaT.mode = miscellanea_en_US_dedes.misc.Mode4
+euMA.Ode3KathismaT.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 euMA.Ode3KathismaT.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 euMA.Ode3KathismaT.incipit = me.m09.d13_en_US_dedes.meMA.Ode3KathismaT.incipit
 euMA.Ode3KathismaT.text = me.m09.d13_en_US_dedes.meMA.Ode3KathismaT.text
@@ -168,24 +168,24 @@ euMA.Ode9C1H.melody = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.melody
 euMA.Ode9C1H.incipit = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.incipit
 euMA.Ode9C1H.text = he.h.m4_en_US_dedes.heHE.LithosAcheirotmitos.text
 
-euMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode2
+euMA.Exaposteilarion1.mode = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.mode
 euMA.Exaposteilarion1.melody = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.name
 euMA.Exaposteilarion1.incipit = "By Your all-holy Spirit…"
 euMA.Exaposteilarion1.text = "By Your all-holy Spirit, Lord, renew our hearts as we perform * the rites of the consecration, * faithfully dedicating * this most distinguished edifice of Yours for sacred use alone. * Herein accept as sacrifice * the prayers of us who worship You, * benevolent God and Savior."
 
 euMA.R001.rubric = ""
 
-euMA.Lauds1.mode = miscellanea_en_US_dedes.misc.Mode4
+euMA.Lauds1.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 euMA.Lauds1.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 euMA.Lauds1.incipit = me.m09.d13_en_US_dedes.meMA.Lauds1.incipit
 euMA.Lauds1.text = me.m09.d13_en_US_dedes.meMA.Lauds1.text
 
-euMA.Lauds2.mode = miscellanea_en_US_dedes.misc.Mode4
+euMA.Lauds2.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 euMA.Lauds2.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 euMA.Lauds2.incipit = me.m09.d13_en_US_dedes.meMA.Lauds2.incipit
 euMA.Lauds2.text = me.m09.d13_en_US_dedes.meMA.Lauds2.text
 
-euMA.Lauds3.mode = miscellanea_en_US_dedes.misc.Mode4
+euMA.Lauds3.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 euMA.Lauds3.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 euMA.Lauds3.incipit = me.m09.d13_en_US_dedes.meMA.Lauds3.incipit
 euMA.Lauds3.text = me.m09.d13_en_US_dedes.meMA.Lauds3.text

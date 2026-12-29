@@ -139,19 +139,19 @@ hoCO.Key1207.rubric = "Then the brethren begin to do the same, coming two by two
 
 hoCO.Key1300.rubric = "Everyone receives forgiveness from the Superior or the Priest, kissing his right hand. During this, the Choir sings:"
 hoCO.Key1301.rubric = "On Monday, Wednesday and Friday evenings:"
-hoCO.Key1301.mode = miscellanea_en_US_dedes.misc.Mode2
+hoCO.Key1301.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 hoCO.Key1301.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 hoCO.Key1301.incipit = oc.m2.d5_en_US_dedes.ocVE.AposTheotokion.incipit
 hoCO.Key1301.text = oc.m2.d5_en_US_dedes.ocVE.AposTheotokion.text
 
 hoCO.Key1302.rubric = "Or this other hymn, which is used in some Monasteries:"
-hoCO.Key1302.mode = miscellanea_en_US_dedes.misc.Mode1
+hoCO.Key1302.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 hoCO.Key1302.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 hoCO.Key1302.incipit = oc.m1.d3_en_US_dedes.ocMA.AposTheotokion.incipit
 hoCO.Key1302.text = oc.m1.d3_en_US_dedes.ocMA.AposTheotokion.text
 
 hoCO.Key1303.rubric = "On Tuesday and Thursday evenings:"
-hoCO.Key1303.mode = miscellanea_en_US_dedes.misc.Mode1
+hoCO.Key1303.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 hoCO.Key1303.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 hoCO.Key1303.incipit = "The Virgin was watching…"
 hoCO.Key1303.text = "The Virgin was watching You, O Christ, * as You were unjustly slaughtered, and lamenting she cried aloud, * “O sweetest Son of mine, * how are You suspended * on a cross and dying now? * For You of old suspended the earth on water. O most-merciful * Benefactor, I your handmaiden * and your Mother * pray You not abandon me.”"

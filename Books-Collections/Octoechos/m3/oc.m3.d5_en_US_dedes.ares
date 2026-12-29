@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m3.d5_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode3.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera1.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera1.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.Stichera1.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera2.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera2.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera3.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera3.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera3.incipit = "Apostles of the Master, truly…"
 ocVE.Stichera3.text = "Apostles of the Master, truly your divine report * has gone out to the whole world * and to the ends of all the earth, * and illuminated those who lay in darkness, * and to God presented * as incense * those who came to know Him."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera4.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera4.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.Stichera4.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera5.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera5.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera5.incipit = "The serpent’s poison bite has…"
 ocVE.Stichera5.text = "The serpent’s poison bite has wounded me the prodigal, * and I am lying prostrate * and brought to desperation. * By your vigilant petitioning, O Hierarch, * do speedily restore me, * that I may glorify * your grace which is quick to hear."
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.Stichera6.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera6.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.SticTheotokion.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.SticTheotokion.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "Established in the faith, O…"
 ocVE.Aposticha3.text = "Established in the faith, O Lord, with hope’s assurance, and in soul united in the love for Your Cross, Your martyr Saints destroyed the adversary’s tyranny, and they received the crowns. And now together with bodiless hosts they intercede on behalf of our souls."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode3
+ocVE.AposTheotokion.mode = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.mode
 ocVE.AposTheotokion.greekmelody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.AposTheotokion.melody = he.a.m3_en_US_dedes.heAU.MegaliTonMartyronSou.name
 ocVE.AposTheotokion.incipit = "O Maiden, you are the…"
@@ -66,43 +66,43 @@ ocVE.ApolTheotokionVM.melody = ""
 ocVE.ApolTheotokionVM.incipit = "The Prophets proclaimed it beforehand…"
 ocVE.ApolTheotokionVM.text = "The Prophets proclaimed it beforehand, and the Apostles taught it; the Martyrs confessed it, and we have believed it: that you gave birth to God indeed, O Theotokos. And therefore we magnify your childbirth, which is ineffable."
 
-ocMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma11.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma11.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma11.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma11.incipit = "…"
 ocMA.Kathisma11.text = ""
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma12.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma12.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma12.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMA.Kathisma12.incipit = "…"
 ocMA.Kathisma12.text = ""
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma13.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 ocMA.Kathisma13.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma13.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 ocMA.Kathisma13.incipit = "…"
 ocMA.Kathisma13.text = ""
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma21.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma21.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma21.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMA.Kathisma21.incipit = "Come all people let us…"
 ocMA.Kathisma21.text = "Come all people let us with divine hymns * sing in praise of the holy Apostles. * For they sank the deceit of idolatry, * and led humanity back to the light of God, * and taught the world to believe in the Trinity. * Let us honor and extol them today most piously * and thereby glorify Christ our Lord and God."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma22.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma22.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma22.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMA.Kathisma22.incipit = "…"
 ocMA.Kathisma22.text = ""
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma23.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma23.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma23.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma31.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma31.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma31.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMA.Kathisma31.incipit = "…"
@@ -113,7 +113,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "By faith you shone forth…"
 ocMA.Kathisma32.text = "By faith you shone forth, like most radiant lights, O Saints. You are physicians of the sick, O all-lauded medal-winners. Since your courage did not falter when faced with torture by tyrants, you brought down the blasphemies of the idols, for you bore the Cross of the truth as trophy invincible."
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode3
+ocMA.Kathisma33.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma33.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma33.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 ocMA.Kathisma33.incipit = "…"
@@ -642,19 +642,19 @@ octrMA.Triadic3.mode = miscellanea_en_US_dedes.misc.Mode3
 octrMA.Triadic3.incipit = oc.m3.d2_en_US_dedes.octrMA.Triadic3.incipit
 octrMA.Triadic3.text = oc.m3.d2_en_US_dedes.octrMA.Triadic3.text
 
-octrMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode3
+octrMA.Kathisma11.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 octrMA.Kathisma11.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 octrMA.Kathisma11.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 octrMA.Kathisma11.incipit = "You were shown to be…"
 octrMA.Kathisma11.text = "You were shown to be the divine preachers * of the truth of God, and to be teachers * of the Church, O Apostles and eyewitnesses. * For you trampled the ruse of idolatry, * and you publicly proclaimed the Holy Trinity. * Intercede on our behalf with our Triune God, * entreating that great mercy be given to us."
 
-octrMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode3
+octrMA.Kathisma12.mode = he.a.m3_en_US_dedes.heAU.TheiasPisteos.mode
 octrMA.Kathisma12.greekmelody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.greekname
 octrMA.Kathisma12.melody = he.a.m3_en_US_dedes.heAU.TheiasPisteos.name
 octrMA.Kathisma12.incipit = oc.m3.d5_en_US_dedes.ocMA.Kathisma21.incipit
 octrMA.Kathisma12.text = oc.m3.d5_en_US_dedes.ocMA.Kathisma21.text
 
-octrMA.Kathisma1T.mode = miscellanea_en_US_dedes.misc.Mode3
+octrMA.Kathisma1T.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 octrMA.Kathisma1T.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 octrMA.Kathisma1T.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 octrMA.Kathisma1T.incipit = "O Virgin, the untilled vineyard…"

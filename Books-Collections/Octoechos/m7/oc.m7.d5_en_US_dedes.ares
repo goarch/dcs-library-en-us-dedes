@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m7.d5_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode7.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera1.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera1.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocVE.Stichera1.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera2.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera2.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera3.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera3.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera3.incipit = "Since you have gained…"
 ocVE.Stichera3.text = "Since you have gained the citizenship in heaven, * teach me to set my mind on the things of heaven, * and to utter the divine wills of God."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera4.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera4.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocVE.Stichera4.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera5.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera5.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera6.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera6.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera6.incipit = "O Nicholas the wise Hierarch…"
 ocVE.Stichera6.text = "O Nicholas the wise Hierarch, deliver * your supplicants from plagues and from tribulations, * earthquakes and necessity."
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.SticTheotokion.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.SticTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocVE.SticTheotokion.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.SticTheotokion.incipit = "…"
@@ -587,7 +587,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = "…"
 ocMA.Aposticha3.text = ""
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.AposTheotokion.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocMA.AposTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocMA.AposTheotokion.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocMA.AposTheotokion.incipit = "…"

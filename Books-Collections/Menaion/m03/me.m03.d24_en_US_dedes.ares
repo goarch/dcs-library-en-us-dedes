@@ -23,18 +23,18 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera01.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera01.greekmelody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.greekname
 meVE.Stichera01.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera01.incipit = "Now the Archangel Gabriel *…"
 meVE.Stichera01.text = "Now the Archangel Gabriel * is entrusted the mystery * which even to Angels was hidden and unknown. * And he shall presently come to you, * the dove that alone is fair * and completely undefiled, * restoration of humankind, * and shall say to you: * “Rejoice, O all-holy one! Make ready through a word to grant admission * into your womb unto God the Word.”"
 
-meVE.Stichera02.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera02.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera02.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera02.incipit = "A most radiant palace has…"
 meVE.Stichera02.text = "A most radiant palace has * been prepared just for You, O Lord, * in the undefiled womb of the Maid of God. * Come down and enter it, pitying * Your creature. For he endured * envious hostilities; * he is held in the bondage of * the avenging foe; * he has utterly lost his former beauty, but he anxiously is waiting * for his salvation through Your descent."
 
-meVE.Stichera03.mode = miscellanea_en_US_dedes.misc.Mode4
+meVE.Stichera03.mode = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera03.melody = he.a.m4_en_US_dedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera03.incipit = "O all-blameless one, presently *…"
 meVE.Stichera03.text = "O all-blameless one, presently * shall the Archangel Gabriel * come to you perceptibly and shall say to you, * “Rejoice, deliverance from the curse, * the raising of fallen man! * O rejoice! For only you * among women are rightly called * chosen one of God. * Living cloud of the Sun, rejoice, and welcome in your womb the Uncontainable, * Whose perfect will is to dwell therein.”"
@@ -55,15 +55,15 @@ meMA.C1.poet = poets_en_US_dedes.po.Georgiou //οἱ δὲ Θεοφάνους
 meMA.C1.title = titles_en_US_dedes.ti.CanonForefeast
 meMA.C1.verse = prayers_en_US_dedes.pr.verse_God.text
 
-meMA.Ode1C1H.ode = miscellanea_en_US_dedes.misc.Ode1
-meMA.Ode1C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode1C1H.ode = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.ode
+meMA.Ode1C1H.mode = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.mode
 meMA.Ode1C1H.greekmelody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.greekname
 meMA.Ode1C1H.melody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.melody
 meMA.Ode1C1H.incipit = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.incipit
 meMA.Ode1C1H.text = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_dedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode1C11.ode = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.ode
+meMA.Ode1C11.mode = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.mode
 meMA.Ode1C11.greekmelody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.greekname
 meMA.Ode1C11.melody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C11.incipit = "O world, be glad and…"
@@ -87,15 +87,15 @@ meMA.Ode1C14.melody = he.h.m4_en_US_dedes.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C14.incipit = "O pure one, the Lord…"
 meMA.Ode1C14.text = "O pure one, the Lord, who ever dwells in heaven, will make His dwelling in your body; for He comes to clothe himself with the nature of those born on earth, and thus to make it heavenly."
 
-meMA.Ode3C1H.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode3C1H.ode = he.h.m4_en_US_dedes.heHE.OukEnSofia.ode
+meMA.Ode3C1H.mode = he.h.m4_en_US_dedes.heHE.OukEnSofia.mode
 meMA.Ode3C1H.greekmelody = he.h.m4_en_US_dedes.heHE.OukEnSofia.greekname
 meMA.Ode3C1H.melody = he.h.m4_en_US_dedes.heHE.OukEnSofia.melody
 meMA.Ode3C1H.incipit = he.h.m4_en_US_dedes.heHE.OukEnSofia.incipit
 meMA.Ode3C1H.text = he.h.m4_en_US_dedes.heHE.OukEnSofia.text
 
-meMA.Ode3C11.ode = miscellanea_en_US_dedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode3C11.ode = he.h.m4_en_US_dedes.heHE.OukEnSofia.ode
+meMA.Ode3C11.mode = he.h.m4_en_US_dedes.heHE.OukEnSofia.mode
 meMA.Ode3C11.greekmelody = he.h.m4_en_US_dedes.heHE.OukEnSofia.greekname
 meMA.Ode3C11.melody = he.h.m4_en_US_dedes.heHE.OukEnSofia.notmetered
 meMA.Ode3C11.incipit = "Exult and dance for joy…"
@@ -119,21 +119,21 @@ meMA.Ode3C14.melody = he.h.m4_en_US_dedes.heHE.OukEnSofia.notmetered
 meMA.Ode3C14.incipit = "O Virgin, receive the fire…"
 meMA.Ode3C14.text = "O Virgin, receive the fire of the Godhead, like the golden lamp. It will shine through you and give light to the world; and it will disperse the darkness of our evils."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_dedes.misc.Mode3
+meMA.Ode3Kathisma1.mode = he.a.m3_en_US_dedes.heAU.TinOraiotita.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m3_en_US_dedes.heAU.TinOraiotita.greekname
 meMA.Ode3Kathisma1.melody = he.a.m3_en_US_dedes.heAU.TinOraiotita.name
 meMA.Ode3Kathisma1.incipit = "Today creation all exults with…"
 meMA.Ode3Kathisma1.text = "Today creation all exults with greatest joy, * for the Archangel came and said to you, “Rejoice! * Blessed are you, O purest Maid, immaculate Mother of Christ.” * And today the insolence * of the serpent is mortified. * The fetters of the curse once laid * on our forefather now are loosed. * And so with all the world we cry out to you: * Rejoice, O Maiden full of grace."
 
-meMA.Ode4C1H.ode = miscellanea_en_US_dedes.misc.Ode4
-meMA.Ode4C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode4C1H.ode = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.ode
+meMA.Ode4C1H.mode = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.mode
 meMA.Ode4C1H.greekmelody = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.greekname
 meMA.Ode4C1H.melody = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.melody
 meMA.Ode4C1H.incipit = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.incipit
 meMA.Ode4C1H.text = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_dedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode4C11.ode = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.ode
+meMA.Ode4C11.mode = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.mode
 meMA.Ode4C11.greekmelody = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.greekname
 meMA.Ode4C11.melody = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C11.incipit = "Now the mystery that was…"
@@ -157,15 +157,15 @@ meMA.Ode4C14.melody = he.h.m4_en_US_dedes.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C14.incipit = "O all-blameless Virgin and only…"
 meMA.Ode4C14.text = "O all-blameless Virgin and only adornment of mortals, the Prophet Habakkuk of old spoke of you as being a mountain overshadowed with virtues, and from which our God was to appear."
 
-meMA.Ode5C1H.ode = miscellanea_en_US_dedes.misc.Ode5
-meMA.Ode5C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode5C1H.ode = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.ode
+meMA.Ode5C1H.mode = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.mode
 meMA.Ode5C1H.greekmelody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.greekname
 meMA.Ode5C1H.melody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.melody
 meMA.Ode5C1H.incipit = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.incipit
 meMA.Ode5C1H.text = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.text
 
-meMA.Ode5C11.ode = miscellanea_en_US_dedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode5C11.ode = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.ode
+meMA.Ode5C11.mode = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.mode
 meMA.Ode5C11.greekmelody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.greekname
 meMA.Ode5C11.melody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C11.incipit = "The Lamb of our God…"
@@ -189,15 +189,15 @@ meMA.Ode5C14.melody = he.h.m4_en_US_dedes.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C14.incipit = "Be glad, O Isaiah, one…"
 meMA.Ode5C14.text = "Be glad, O Isaiah, one of the great Prophets; for the Virgin, of whom you foretold, in her womb conceives the Angel of Great Counsel."
 
-meMA.Ode6C1H.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode6C1H.ode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6C1H.mode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6C1H.greekmelody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6C1H.melody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.melody
 meMA.Ode6C1H.incipit = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.incipit
 meMA.Ode6C1H.text = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.text
 
-meMA.Ode6C11.ode = miscellanea_en_US_dedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode6C11.ode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6C11.mode = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6C11.greekmelody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6C11.melody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C11.incipit = "Archangel Gabriel says to you…"
@@ -221,21 +221,21 @@ meMA.Ode6C14.melody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C14.incipit = "O Mother of God, the…"
 meMA.Ode6C14.text = "O Mother of God, the King of Peace shall come upon you, to bring peace to those are beleaguered and defeated by the evil counsel of the serpent."
 
-meMA.Kontakion1.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Kontakion1.mode = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.mode
 meMA.Kontakion1.greekmelody = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.greekname
 meMA.Kontakion1.melody = he.a.m4_en_US_dedes.heAU.EpefanisSimeron.name
 meMA.Kontakion1.incipit = me.m01.d17_en_US_dedes.meMA.Kathisma3T.incipit
 meMA.Kontakion1.text = me.m01.d17_en_US_dedes.meMA.Kathisma3T.text
 
-meMA.Ode7C1H.ode = miscellanea_en_US_dedes.misc.Ode7
-meMA.Ode7C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode7C1H.ode = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.ode
+meMA.Ode7C1H.mode = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.mode
 meMA.Ode7C1H.greekmelody = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.greekname
 meMA.Ode7C1H.melody = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.melody
 meMA.Ode7C1H.incipit = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.incipit
 meMA.Ode7C1H.text = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.text
 
-meMA.Ode7C11.ode = miscellanea_en_US_dedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode7C11.ode = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.ode
+meMA.Ode7C11.mode = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.mode
 meMA.Ode7C11.greekmelody = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.greekname
 meMA.Ode7C11.melody = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.notmetered
 meMA.Ode7C11.incipit = "You are the rational Ark…"
@@ -259,15 +259,15 @@ meMA.Ode7C14.melody = he.h.m4_en_US_dedes.heHE.ODiasosasEnPyri.notmetered
 meMA.Ode7C14.incipit = "O Virgin, you see how…"
 meMA.Ode7C14.text = "O Virgin, you see how the whole world is enslaved to the enemy. And you see that, in His tender mercy, good and gracious God has willed to have mercy on it through you. So do not disbelieve the words of the Angel."
 
-meMA.Ode8C1H.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode8C1H.ode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8C1H.mode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8C1H.greekmelody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8C1H.melody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.melody
 meMA.Ode8C1H.incipit = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.incipit
 meMA.Ode8C1H.text = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.text
 
-meMA.Ode8C11.ode = miscellanea_en_US_dedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode8C11.ode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8C11.mode = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8C11.greekmelody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8C11.melody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C11.incipit = "Unwedded Maiden, prepare yourself to…"
@@ -291,15 +291,15 @@ meMA.Ode8C14.melody = he.h.m4_en_US_dedes.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C14.incipit = "O immaculate Virgin, without departing…"
 meMA.Ode8C14.text = "O immaculate Virgin, without departing from the right hand of the Father, the super-essential Son will soon be dwelling in you, so that He might set you, His fair companion, as a Queen at His right hand, and might extend His right hand to all the fallen, and might save us."
 
-meMA.Ode9C1H.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C1H.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode9C1H.ode = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.ode
+meMA.Ode9C1H.mode = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.mode
 meMA.Ode9C1H.greekmelody = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.greekname
 meMA.Ode9C1H.melody = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.melody
 meMA.Ode9C1H.incipit = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.incipit
 meMA.Ode9C1H.text = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_dedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_dedes.misc.Mode4
+meMA.Ode9C11.ode = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.ode
+meMA.Ode9C11.mode = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.mode
 meMA.Ode9C11.greekmelody = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.greekname
 meMA.Ode9C11.melody = he.h.m4_en_US_dedes.heHE.EvaMenToTisParakois.notmetered
 meMA.Ode9C11.incipit = "Eve reaped the destructive…"
@@ -325,7 +325,7 @@ meMA.Ode9C14.text = "O pure Virgin, you are like unsown ground. By a word receiv
 
 meMA.MM.Mar25Sv123asLauds345.text = properties_en_US_dedes.media.key
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_dedes.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_dedes.heAU.GynaikesAkoutisthite.name
 meMA.Exaposteilarion1.incipit = "O Virgin pure, we bring…"

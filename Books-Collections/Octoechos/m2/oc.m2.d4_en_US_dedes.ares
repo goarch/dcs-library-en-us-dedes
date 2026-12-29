@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m2.d4_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode2.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera1.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera1.incipit = "Savior, when You hung upon…"
 ocVE.Stichera1.text = "Savior, when You hung upon the Cross, * seeing You the sun became darkened from overwhelming fear, * and the curtain of the Temple then was torn in two, * and the earth shook in every place, * and likewise in horror * rocks and boulders split apart, unable to behold * hanging on a cross their Creator * willfully to suffer unjustly, * nor the lawless men humiliating You."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera2.incipit = "Since You have been lifted…"
 ocVE.Stichera2.text = "Since You have been lifted on the Cross, * the malignant serpent has utterly been cast down to earth, * overthrown completely, as a slain monstrosity, * O benevolent Savior Christ, * while Adam the former * convict from the curse is loosed, and he is being saved. * Therefore we implore You, O Master: * Save us, and on all have compassion, * and account us worthy of Your blessed Rule."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera3.incipit = "You received a verdict, only…"
 ocVE.Stichera3.text = "You received a verdict, only King * who yourself at Your second coming will judge the universe, * and You wore a crown of thorns upon Your holy head, * O benevolent Savior Christ, * completely uprooting * the thorn of deception by Your mighty sovereignty. * And then You implanted the knowledge * of Your great compassion within all * who honor Your crucifixion faithfully."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera4.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera4.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera4.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera5.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera5.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera6.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera6.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera6.incipit = "As if to a haven…"
 ocVE.Stichera6.text = "As if to a haven have I run * underneath your holy protection, O Virgin Mother pure. * Have compassion, I entreat you, and reject me not; * rather save me your servant from * this present affliction, * being as you are by nature moved to sympathy. * Always intercede and deliver * us your servants from every trial, * as you are the Mother of the Most High God."
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.SticTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.SticTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.SticTheotokion.incipit = "Pure one, when you saw…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "The companies of Martyrs withstood…"
 ocVE.Aposticha3.text = "The companies of Martyrs withstood the tyrants and said: We are soldiers enlisted by the King of hosts. Though you consume us with tortures and fire, yet we do not deny the power of the Trinity."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.AposTheotokion.incipit = "At the crucifixion of your…"
@@ -106,7 +106,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "O victorious Athletes…"
 ocMA.Kathisma32.text = "O victorious Athletes of the Lord, blessed is the ground that was watered with your blood, and holy are the dwellings that received your spirits. You prevailed over the enemy in the stadium, and you openly proclaimed Christ. We pray you will earnestly entreat Him for us, that He save our souls, since He is good."
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma33.mode = he.a.m2_en_US_dedes.heAU.TaAnoZiton.mode
 ocMA.Kathisma33.greekmelody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.greekname
 ocMA.Kathisma33.melody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.name
 ocMA.Kathisma33.incipit = "The all-blameless Maid * cried…"
@@ -583,7 +583,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = "Your many Saints implore You…"
 ocMA.Aposticha3.text = "Your many Saints implore You, O Christ. Have mercy on us, O benevolent Lord."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.AposTheotokion.incipit = "…"

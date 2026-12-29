@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m1.d2_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode1.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.Stichera1.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 ocVE.Stichera1.greekmelody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.greekname
 ocVE.Stichera1.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 ocVE.Stichera1.incipit = "O Lord, in Your goodness…"
 ocVE.Stichera1.text = "O Lord, in Your goodness by Your Word * and Your Spirit You brought forth all things, and then You created me the living being whom * You endowed with reason * so that I should glorify * Your holy name, O Master all-powerful. And yet instead, alas! * I dishonor You continually * with my foul deeds. * O spare me, I supplicate."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.Stichera2.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 ocVE.Stichera2.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 ocVE.Stichera2.incipit = "Come to know, O miserable…"
 ocVE.Stichera2.text = "Come to know, O miserable soul, * your divine nobility and incorruptible fatherland, and hasten constantly, * through good deeds and virtues, * to possess it once again. * Become attached to nothing corruptible. Your lot is there on high, * but your body, being earth, decays. * Let the worse not * prevail over the better part."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.Stichera3.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 ocVE.Stichera3.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.Stichera4.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 ocVE.Stichera4.greekmelody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.greekname
 ocVE.Stichera4.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 ocVE.Stichera4.incipit = "O bodiless Messengers of God…"
 ocVE.Stichera4.text = "O bodiless Messengers of God, * you stand near His throne on high, * from there receiving the flashes of divine and brilliant light, * eternally glowing * with with the uncreated light, * and thus you have become secondary lights. * Please intercede with Christ * and beseech Him that He grant our souls * His surpassing * peace and His great mercy."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.Stichera5.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 ocVE.Stichera5.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 ocVE.Stichera5.incipit = "O Angels, immortal as you…"
 ocVE.Stichera5.text = "O Angels, immortal as you are, * having now indeed received * the life of glory eternal that is indestructible * from God who is first life, * you are seers who behold * the Wisdom that abides to eternity; * and being filled with light * you are properly described to be * blazing torches, * united with hosts on high."
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.Stichera6.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 ocVE.Stichera6.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 ocVE.Stichera6.incipit = "O Angels, Archangels and the…"
 ocVE.Stichera6.text = "O Angels, Archangels and the Thrones, * Powers and Authorities, and you, O six-winged Seraphim, and many-eyed divine * instruments of wisdom * Cherubim, and most divine Dominions, and sublime Principalities: Please intercede with Christ * and beseech Him that He grant our souls * His surpassing * peace and His great mercy."
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.SticTheotokion.mode = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.mode
 ocVE.SticTheotokion.greekmelody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.greekname
 ocVE.SticTheotokion.melody = he.a.m1_en_US_dedes.heAU.PaneffimoiMartyres.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "By the intercessions of all…"
 ocVE.Aposticha3.text = "By the intercessions of all Your Saints and the Theotokos, grant us Your peace and have mercy on us, O only compassionate Lord."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode1
+ocVE.AposTheotokion.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 ocVE.AposTheotokion.greekmelody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.greekname
 ocVE.AposTheotokion.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.melody
 ocVE.AposTheotokion.incipit = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.incipit
@@ -81,25 +81,25 @@ ocMA.Kathisma13.melody = ""
 ocMA.Kathisma13.incipit = "Immaculate Theotokos, who are blest…"
 ocMA.Kathisma13.text = "Immaculate Theotokos, who are blest in the heavens, and glorified on earth, rejoice, O unwedded Bride."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma21.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma21.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma21.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma21.incipit = "Make haste, open to me…"
 ocMA.Kathisma21.text = "Make haste, open to me Your paternal embraces. * I prodigally spent all my means of subsistence. * O Savior, I look hopefully * to Your tender mercy’s inexhaustible wealth. * Do not overlook a heart that now is impoverished. * For to You, O Lord, do I cry out with compunction: * I have sinned against You, save me."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma22.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma22.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma22.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma22.incipit = "Your judgment seat is dreadful…"
 ocMA.Kathisma22.text = "Your judgment seat is dreadful and just is the judgment. * Appalling are my deeds. But, O merciful Savior, * come quickly and rescue me. * From perdition deliver me. * From the portion of the goats redeem me, O Master. * O most righteous Judge, account me worthy, I beg You, * to stand at Your right hand."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma23.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma23.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma23.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma23.incipit = "Take pity on my soul…"
 ocMA.Kathisma23.text = "Take pity on my soul, which is wretched, and steer it, * O Pure one, for I slipped beneath my many offenses * and into the deep abyss of perdition, O blameless one. * I implore you, save me from a dreadful conviction * in that frightful hour of my death, as the demons * are hotly accusing me."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma31.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma31.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma31.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma31.incipit = "Unwisely having strayed far from…"
@@ -110,7 +110,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "O Lord, You are the…"
 ocMA.Kathisma32.text = "O Lord, You are the pride of the contest, the very dignity of the laurel crowns, which the glorious prize-winning Martyrs have put on as a garment. For by their endurance under torture they put the lawless men to flight. And by divine power from heaven they received the victory. Through their supplications set me free from the invisible enemies, O Savior, and save me."
 
-ocMA.Kathisma33.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.Kathisma33.mode = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma33.greekmelody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma33.melody = he.a.m1_en_US_dedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma33.incipit = "O Damsel, you surpass immaterial…"
@@ -613,7 +613,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = "Come, all you peoples, with…"
 ocMA.Aposticha3.text = "Come, all you peoples, with spiritual songs and hymns, let us honor the prize-winning Martyrs of Christ. For they are the luminaries of the world and the preachers of the Faith, the ever-welling fountain from which the healings pour out to the believers. Through their supplications, O Christ our God, bestow peace upon Your world and great mercy upon our souls."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode1
+ocMA.AposTheotokion.mode = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.mode
 ocMA.AposTheotokion.greekmelody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.greekname
 ocMA.AposTheotokion.melody = he.a.m1_en_US_dedes.heAU.TonOuranionTagmaton.name
 ocMA.AposTheotokion.incipit = "O Maiden holier than all…"

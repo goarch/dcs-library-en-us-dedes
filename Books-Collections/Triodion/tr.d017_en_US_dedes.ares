@@ -29,13 +29,13 @@ trVE.AposTheotokion.melody = ""
 trVE.AposTheotokion.incipit = "Let us reverently extol the…"
 trVE.AposTheotokion.text = "Let us reverently extol the glorious and immaculate true Theotokos, the Mother of God; and let us salute her, as did the Angel, “Rejoice, holy Mother of the incarnate Son of God! Rejoice, dwelling place of the Holy Spirit! You are the one who always intercedes on our behalf, for the salvation of our souls.”"
 
-trMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode8
+trMA.Kathisma21.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 trMA.Kathisma21.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 trMA.Kathisma21.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 trMA.Kathisma21.incipit = "With the Father and Spirit…"
 trMA.Kathisma21.text = "With the Father and Spirit, O divine Word, * You created all things, both unseen and seen, * with wisdom ineffable, and transcendent benevolence. * In Your mercy, grant us to finish successfully * the cheerful Lenten season with joy and profoundest peace. * Undo bitter sin and its related deception, * and grant us compunction and healing tears, and forgiveness of all our sins, O compassionate Lord, * so that with a confident soul and a willing spirit we may keep the fast, * and may thus join the Angels in praising Your omnipotence."
 
-trMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode8
+trMA.Kathisma22.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 trMA.Kathisma22.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 trMA.Kathisma22.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.melody
 trMA.Kathisma22.incipit = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.incipit
@@ -45,15 +45,15 @@ trMA.C1.poet = poets_en_US_dedes.po.KyriouIosif
 
 trMA.C2.poet = poets_en_US_dedes.po.KyriouIosif
 
-trMA.Ode2C1H.ode = miscellanea_en_US_dedes.misc.Ode2
-trMA.Ode2C1H.mode = miscellanea_en_US_dedes.misc.Mode3
+trMA.Ode2C1H.ode = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.ode
+trMA.Ode2C1H.mode = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.mode
 trMA.Ode2C1H.greekmelody = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.greekname
 trMA.Ode2C1H.melody = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.melody
 trMA.Ode2C1H.incipit = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.incipit
 trMA.Ode2C1H.text = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.text
 
-trMA.Ode2C11.ode = miscellanea_en_US_dedes.misc.Ode2
-trMA.Ode2C11.mode = miscellanea_en_US_dedes.misc.Mode3
+trMA.Ode2C11.ode = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.ode
+trMA.Ode2C11.mode = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.mode
 trMA.Ode2C11.greekmelody = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.greekname
 trMA.Ode2C11.melody = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.notmetered
 trMA.Ode2C11.incipit = "This week of preparation for…"
@@ -77,8 +77,8 @@ trMA.Ode2C1T.melody = he.h.m3_en_US_dedes.heHE.OsOmvrosEpAgrostin.notmetered
 trMA.Ode2C1T.incipit = "All-lauded Virgin, be for us…"
 trMA.Ode2C1T.text = "All-lauded Virgin, be for us the way of repentance, and guide us to the gates of salvation."
 
-trMA.Ode2C21.ode = miscellanea_en_US_dedes.misc.Ode2
-trMA.Ode2C21.mode = miscellanea_en_US_dedes.misc.Mode2
+trMA.Ode2C21.ode = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.ode
+trMA.Ode2C21.mode = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.mode
 trMA.Ode2C21.greekmelody = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.greekname
 trMA.Ode2C21.melody = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.notmetered
 trMA.Ode2C21.incipit = "The season of repentance is…"
@@ -102,21 +102,21 @@ trMA.Ode2C2Tr.melody = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.notmetered
 trMA.Ode2C2Tr.incipit = "Let us glorify God, the…"
 trMA.Ode2C2Tr.text = "Let us glorify God, the Trinity in Monad, inseparable, unconfused, undivided in substance and distinct in persons."
 
-trMA.Ode2C2T.ode = miscellanea_en_US_dedes.misc.Ode2
-trMA.Ode2C2T.mode = miscellanea_en_US_dedes.misc.Mode2
+trMA.Ode2C2T.ode = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.ode
+trMA.Ode2C2T.mode = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.mode
 trMA.Ode2C2T.melody = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.name
 trMA.Ode2C2T.incipit = "O pure Virgin Mother, He…"
 trMA.Ode2C2T.text = "O pure Virgin Mother, He who was incarnate from you is the Logos and human. We pray you implore Him to save us your servants from danger."
 
-trMA.Ode2C2H.ode = miscellanea_en_US_dedes.misc.Ode2
-trMA.Ode2C2H.mode = miscellanea_en_US_dedes.misc.Mode2
+trMA.Ode2C2H.ode = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.ode
+trMA.Ode2C2H.mode = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.mode
 trMA.Ode2C2H.greekmelody = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.greekname
 trMA.Ode2C2H.melody = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.melody
 trMA.Ode2C2H.incipit = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.incipit
 trMA.Ode2C2H.text = he.h.m2_en_US_dedes.heHE.ProsecheteLaosMou.text
 
-trMA.Ode8C11.ode = miscellanea_en_US_dedes.misc.Ode8
-trMA.Ode8C11.mode = miscellanea_en_US_dedes.misc.Mode3
+trMA.Ode8C11.ode = he.h.m3_en_US_dedes.heHE.TonExAnarchou.ode
+trMA.Ode8C11.mode = he.h.m3_en_US_dedes.heHE.TonExAnarchou.mode
 trMA.Ode8C11.greekmelody = he.h.m3_en_US_dedes.heHE.TonExAnarchou.greekname
 trMA.Ode8C11.melody = he.h.m3_en_US_dedes.heHE.TonExAnarchou.notmetered
 trMA.Ode8C11.incipit = "Now is the time to…"
@@ -140,8 +140,8 @@ trMA.Ode8C1T.melody = he.h.m3_en_US_dedes.heHE.TonExAnarchou.notmetered
 trMA.Ode8C1T.incipit = "O Virgin, you made our…"
 trMA.Ode8C1T.text = "O Virgin, you made our earthly nature heavenly. Rain of your tender mercies on my soul, that has become earthen and spoiled, and make it bring forth the fruits of virtues, and it will sing to Christ and exalt Him beyond measure, unto all the ages."
 
-trMA.Ode8C21.ode = miscellanea_en_US_dedes.misc.Ode8
-trMA.Ode8C21.mode = miscellanea_en_US_dedes.misc.Mode2
+trMA.Ode8C21.ode = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.ode
+trMA.Ode8C21.mode = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.mode
 trMA.Ode8C21.greekmelody = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.greekname
 trMA.Ode8C21.melody = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.notmetered
 trMA.Ode8C21.incipit = "O believers, now let us…"
@@ -171,15 +171,15 @@ trMA.Ode8C2T.melody = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.notmetered
 trMA.Ode8C2T.incipit = "Rejoice, pure Virgin Mary Theotokos…"
 trMA.Ode8C2T.text = "Rejoice, pure Virgin Mary Theotokos, the mercy-seat of the world, the strength of Orthodox Christians! We pray you earnestly entreat that we be rescued from the unquenchable fire, as we glorify you, unto all the ages."
 
-trMA.Ode8C2H.ode = miscellanea_en_US_dedes.misc.Ode8
-trMA.Ode8C2H.mode = miscellanea_en_US_dedes.misc.Mode2
+trMA.Ode8C2H.ode = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.ode
+trMA.Ode8C2H.mode = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.mode
 trMA.Ode8C2H.greekmelody = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.greekname
 trMA.Ode8C2H.melody = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.melody
 trMA.Ode8C2H.incipit = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.incipit
 trMA.Ode8C2H.text = he.h.m2_en_US_dedes.heHE.TonEnTiVatoMosi.text
 
-trMA.Ode9C11.ode = miscellanea_en_US_dedes.misc.Ode9
-trMA.Ode9C11.mode = miscellanea_en_US_dedes.misc.Mode3
+trMA.Ode9C11.ode = he.h.m3_en_US_dedes.heHE.SeTinAkataflekton.ode
+trMA.Ode9C11.mode = he.h.m3_en_US_dedes.heHE.SeTinAkataflekton.mode
 trMA.Ode9C11.greekmelody = he.h.m3_en_US_dedes.heHE.SeTinAkataflekton.greekname
 trMA.Ode9C11.melody = he.h.m3_en_US_dedes.heHE.SeTinAkataflekton.notmetered
 trMA.Ode9C11.incipit = "Only very merciful Savior, You…"
@@ -209,8 +209,8 @@ trMA.Ode9C1T.melody = he.h.m3_en_US_dedes.heHE.SeTinAkataflekton.notmetered
 trMA.Ode9C1T.incipit = "Believing correctly, we extol you…"
 trMA.Ode9C1T.text = "Believing correctly, we extol you, O Virgin, as our strong protection and sure hope. We pray you implore your Son to save us."
 
-trMA.Ode9C21.ode = miscellanea_en_US_dedes.misc.Ode9
-trMA.Ode9C21.mode = miscellanea_en_US_dedes.misc.Mode2
+trMA.Ode9C21.ode = he.h.m2_en_US_dedes.heHE.TinParthenianSou.ode
+trMA.Ode9C21.mode = he.h.m2_en_US_dedes.heHE.TinParthenianSou.mode
 trMA.Ode9C21.greekmelody = he.h.m2_en_US_dedes.heHE.TinParthenianSou.greekname
 trMA.Ode9C21.melody = he.h.m2_en_US_dedes.heHE.TinParthenianSou.notmetered
 trMA.Ode9C21.incipit = "Now let us begin to…"
@@ -240,8 +240,8 @@ trMA.Ode9C2T.melody = he.h.m2_en_US_dedes.heHE.TinParthenianSou.notmetered
 trMA.Ode9C2T.incipit = "O pure and holy ever-virgin…"
 trMA.Ode9C2T.text = "O pure and holy ever-virgin Lady, we boast in you, we rely on you. We pray you rescue us from all from perdition."
 
-trMA.Ode9C2H.ode = miscellanea_en_US_dedes.misc.Ode9
-trMA.Ode9C2H.mode = miscellanea_en_US_dedes.misc.Mode2
+trMA.Ode9C2H.ode = he.h.m2_en_US_dedes.heHE.TinParthenianSou.ode
+trMA.Ode9C2H.mode = he.h.m2_en_US_dedes.heHE.TinParthenianSou.mode
 trMA.Ode9C2H.greekmelody = he.h.m2_en_US_dedes.heHE.TinParthenianSou.greekname
 trMA.Ode9C2H.melody = he.h.m2_en_US_dedes.heHE.TinParthenianSou.melody
 trMA.Ode9C2H.incipit = he.h.m2_en_US_dedes.heHE.TinParthenianSou.incipit

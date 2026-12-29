@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m7.d2_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode7.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera1.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera1.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocVE.Stichera1.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera1.incipit = "Lift up your eyes…"
 ocVE.Stichera1.text = "Lift up your eyes, my soul, and intently * gaze upon God’s economy * and His loving kindness; how bowing the heavens * He came down to earth, thereby to elevate you * from the wretched state of your enslavement to the passions, * and to set you firmly on the rock of belief in Him. * Indeed, an awesome wonder! * Glory to Your self-emptying, benevolent Lord!"
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera2.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera2.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera3.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera3.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera3.incipit = "O omnipotent Lord…"
 ocVE.Stichera3.text = "O omnipotent Lord, inasmuch as * we have set every hope on You, * fervently we supplicate You to redeem us * from all kinds of perils and passions and turmoil, * so that we may live out the remainder of our life in peace, * and, when having lived a life of purity, we might find * You, our Master, merciful * and lenient on the day of reckoning."
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera4.mode = he.a.m7_en_US_dedes.heAU.XylonZois.mode
 ocVE.Stichera4.greekmelody = he.a.m7_en_US_dedes.heAU.XylonZois.greekname
 ocVE.Stichera4.melody = he.a.m7_en_US_dedes.heAU.XylonZois.name
 ocVE.Stichera4.incipit = "You have created the Angels…"
 ocVE.Stichera4.text = "You have created the Angels * flames of fire, O Christ, * thus indicating to us their great fervor; * again, to mark their swiftness, You made them spirits. * O omnipotent Lord, Glory to You!"
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera5.mode = he.a.m7_en_US_dedes.heAU.XylonZois.mode
 ocVE.Stichera5.melody = he.a.m7_en_US_dedes.heAU.XylonZois.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera6.mode = he.a.m7_en_US_dedes.heAU.XylonZois.mode
 ocVE.Stichera6.melody = he.a.m7_en_US_dedes.heAU.XylonZois.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.SticTheotokion.mode = he.a.m7_en_US_dedes.heAU.XylonZois.mode
 ocVE.SticTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.XylonZois.greekname
 ocVE.SticTheotokion.melody = he.a.m7_en_US_dedes.heAU.XylonZois.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "Glory be to You, Christ…"
 ocVE.Aposticha3.text = "Glory be to You, Christ our God, the Apostles’ pride and joy, exultation of the Martyr Saints, whose proclamation was the consubstantial Trinity."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.AposTheotokion.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.AposTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocVE.AposTheotokion.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.AposTheotokion.incipit = "You have surpassed the orders…"
@@ -590,19 +590,19 @@ ocMA.Aposticha1.melody = ""
 ocMA.Aposticha1.incipit = "O Savior, sinner that I…"
 ocMA.Aposticha1.text = "O Savior, sinner that I am, do not cut me down, like the unfruitful fig tree. But this year grant me forgiveness, and water my soul with the tears of my repentance, so that I may bring to You as fruit, charity and acts of mercy."
 
-ocMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.Aposticha2.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha2.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha2.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha2.incipit = "The Sun of Righteousness as…"
 ocMA.Aposticha2.text = "The Sun of Righteousness as You are, O Savior, * rightly guide our hearts to the light as we cry out: * Glory to You, O Lord."
 
-ocMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.Aposticha3.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha3.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha3.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha3.incipit = "We celebrate the memory of…"
 ocMA.Aposticha3.text = "We celebrate the memory of Your holy * medal-winning Martyrs, and thereby we extol You. * Glory to You, O Lord."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.AposTheotokion.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.AposTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.AposTheotokion.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.AposTheotokion.incipit = "We say to you, Rejoice…"
@@ -662,7 +662,7 @@ octrVE.Stichera3.melody = ""
 octrVE.Stichera3.incipit = oc.m7.d2_en_US_dedes.ocMA.Aposticha1.incipit
 octrVE.Stichera3.text = oc.m7.d2_en_US_dedes.ocMA.Aposticha1.text
 
-octrVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode7
+octrVE.Stichera4.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 octrVE.Stichera4.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 octrVE.Stichera4.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 octrVE.Stichera4.incipit = oc.m7.d2_en_US_dedes.ocMA.Aposticha2.incipit

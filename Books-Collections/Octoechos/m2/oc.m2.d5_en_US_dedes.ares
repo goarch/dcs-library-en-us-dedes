@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m2.d5_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode2.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera1.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera1.incipit = "O divine Apostles, you were…"
 ocVE.Stichera1.text = "O divine Apostles, you were seen * as the trumpets of the divine Word Who had appeared on earth. * You declared His saving dispensation unto all. * By your preaching did you destroy * the bastions of error, * congregating peoples unto pious faith in God. * Therefore, you the blessed Disciples * worthily were given the honors * and received the laurel crowns triumphantly."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera2.incipit = "Legions of the Angels in…"
 ocVE.Stichera2.text = "Legions of the Angels in the heights * applauded the holy Disciples, and truly they rejoiced * seeing them proclaim the incarnation of the Lord * with great freedom and confidence, * declaring to all men: * This is our God, the One who is before all time, * who assumed our flesh of His own will, * and who shares the throne with the Father, * being with the Spirit honored equally."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera4.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera4.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera4.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera5.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera5.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera6.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera6.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera6.incipit = "Since you have been granted…"
 ocVE.Stichera6.text = "Since you have been granted grace from God, * freely you dispense cures and healing to all who place themselves * under your protection, O divine St. Nicholas. * You drive out diabolical inveterate passions, * curing all whom you receive into your custody. * Therefore we now also implore you: * Pray the Lord that all who extol you * ever be delivered from impending harm."
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.SticTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.SticTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "Great is the glory that…"
 ocVE.Aposticha3.text = "Great is the glory that you, O Saints, obtained through faith. For not only in your suffering did you defeat the foe, but you expel evil spirits even after death. As physicians of souls and bodies you grant healings to the sick. Intercede with the Lord, to have mercy on our souls."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.AposTheotokion.incipit = "All those who for refuge…"
@@ -81,13 +81,13 @@ ocMA.Kathisma13.melody = ""
 ocMA.Kathisma13.incipit = "We have become partakers of…"
 ocMA.Kathisma13.text = "We have become partakers of divine nature through you, O ever-virgin Maid, since for us you gave birth unto God become incarnate. Therefore we all dutifully magnify you piously."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma21.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMA.Kathisma21.greekmelody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.greekname
 ocMA.Kathisma21.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.name
 ocMA.Kathisma21.incipit = "…"
 ocMA.Kathisma21.text = ""
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma22.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMA.Kathisma22.greekmelody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.greekname
 ocMA.Kathisma22.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.name
 ocMA.Kathisma22.incipit = "…"
@@ -98,7 +98,7 @@ ocMA.Kathisma23.melody = ""
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma31.mode = he.a.m2_en_US_dedes.heAU.ToisTonAimatonSou.mode
 ocMA.Kathisma31.greekmelody = he.a.m2_en_US_dedes.heAU.ToisTonAimatonSou.greekname
 ocMA.Kathisma31.melody = he.a.m2_en_US_dedes.heAU.ToisTonAimatonSou.name
 ocMA.Kathisma31.incipit = "You, O Saint Nicholas…"
@@ -539,7 +539,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = "Every city and land venerates…"
 ocMA.Aposticha3.text = "Every city and land venerates your relics, O victorious Martyrs. For having lawfully contested, you received a heavenly crown. And therefore you are the pride of priests, the victory of rulers, and the Church’s grand dignity."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.AposTheotokion.incipit = oc.m2.d1_en_US_dedes.ocSV.Aposticha1.incipit

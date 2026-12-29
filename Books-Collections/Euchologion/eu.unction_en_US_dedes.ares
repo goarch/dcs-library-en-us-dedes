@@ -69,13 +69,13 @@ euUNC.Ode3T.melody = he.h.m4_en_US_dedes.heHE.EffrainetaiEpiSoi.name
 euUNC.Ode3T.incipit = "Look favorably from on high…"
 euUNC.Ode3T.text = "Look favorably from on high, all-holy Mother of the Maker of all, and by your prayers to your Son, end the bitter suffering of the sick."
 
-euUNC.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode8
+euUNC.Kathisma11.mode = he.a.m8_en_US_dedes.heAU.AvlonPoimenikon.mode
 euUNC.Kathisma11.greekmelody = he.a.m8_en_US_dedes.heAU.AvlonPoimenikon.greekname
 euUNC.Kathisma11.melody = he.a.m8_en_US_dedes.heAU.AvlonPoimenikon.name
 euUNC.Kathisma11.incipit = "As You are a divine…"
 euUNC.Kathisma11.text = "As You are a divine river of mercy, O Merciful Lord, and an ocean of great compassion, show us the divine streams of Your mercy, and cure us all. Pour out the springs of miracles abundantly, and cleanse us all. We always run to You with fervent faith and pray to receive Your grace."
 
-euUNC.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode4
+euUNC.Kathisma12.mode = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.mode
 euUNC.Kathisma12.greekmelody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.greekname
 euUNC.Kathisma12.melody = he.a.m4_en_US_dedes.heAU.OYpsotheisEnToStavro.name
 euUNC.Kathisma12.incipit = "As the Physician and Redeemer…"
@@ -156,7 +156,7 @@ euUNC.Ode6T.melody = he.h.m4_en_US_dedes.heHE.ThysoSoiMetaFonis.name
 euUNC.Ode6T.incipit = "You became a fruitful olive…"
 euUNC.Ode6T.text = "You became a fruitful olive tree in the house of God, O Mother of your Creator, and through you the whole world is filled with mercy. Save the sick now with the touch of your prayers to your Son and God."
 
-euUNC.Kontakion.mode = miscellanea_en_US_dedes.misc.Mode2
+euUNC.Kontakion.mode = he.a.m2_en_US_dedes.heAU.TaAnoZiton.mode
 euUNC.Kontakion.greekmelody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.greekname
 euUNC.Kontakion.melody = he.a.m2_en_US_dedes.heAU.TaAnoZiton.name
 euUNC.Kontakion.incipit = "Since You are the source…"
@@ -239,34 +239,34 @@ euUNC.Ode9T.text = "As you now accept the supplications and hymns of praise from
 
 //euUNC.Ode9End.text = prayers_en_US_dedes.pr.ItIsTrulyRight_complete.text
 
-euUNC.Exaposteilarion.mode = miscellanea_en_US_dedes.misc.Mode3
+euUNC.Exaposteilarion.mode = he.a.m3_en_US_dedes.heAU.EpeskepsatoImas.mode
 euUNC.Exaposteilarion.greekmelody = he.a.m3_en_US_dedes.heAU.EpeskepsatoImas.greekname
 euUNC.Exaposteilarion.melody = he.a.m3_en_US_dedes.heAU.EpeskepsatoImas.name
 euUNC.Exaposteilarion.incipit = "Good One, turn Your gaze…"
 euUNC.Exaposteilarion.text = "Good One, turn Your gaze on us; be merciful as You regard our fervent supplication. For we have gathered here today in Your sanctuary to anoint with oil of holy Unction Your servants who are sick, O Lord."
 
-euUNC.Lauds1.mode = miscellanea_en_US_dedes.misc.Mode4
+euUNC.Lauds1.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 euUNC.Lauds1.greekmelody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.greekname
 euUNC.Lauds1.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 euUNC.Lauds1.incipit = "Benevolent, gracious God…"
 euUNC.Lauds1.text = "Benevolent, gracious God, through Your Apostles You gave Your grace in the rite of Your holy Oil, to heal wounds and injuries, and to cure diseases that afflict Your servants. As they now faithfully approach Your holy Unction, O tender-loving Lord, be merciful and sanctify them, cleanse and rid them of all disease. Make them worthy of Your delights, which remain incorruptible."
 
-euUNC.Lauds2.mode = miscellanea_en_US_dedes.misc.Mode4
+euUNC.Lauds2.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 euUNC.Lauds2.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 euUNC.Lauds2.incipit = "O Incomprehensible, look down from…"
 euUNC.Lauds2.text = "O Incomprehensible, look down from heaven, O gracious God; seal our senses with Your divine invisible hand, O Lord, in Your great compassion, with Your holy Unction. And grant forgiveness of their sins to those who seek it and come to You with faith. And grant to them the healing and the health of body and soul alike, that with love they may glorify You, and Your power may be magnified."
 
-euUNC.Lauds3.mode = miscellanea_en_US_dedes.misc.Mode4
+euUNC.Lauds3.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 euUNC.Lauds3.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 euUNC.Lauds3.incipit = "From on high now sanctify…"
 euUNC.Lauds3.text = "From on high now sanctify and rid Your servants of all disease, through the sacred anointing with Your mercy and by the touch of Your priests, O Savior. Wash away and purge them of all impurities of soul; and from all scandals, O Lord, deliver them. Relieve their toil and trouble and make their afflictions all disappear; keep them safe, O compassionate and benevolent God of all."
 
-euUNC.LaudsTheotokion.mode = miscellanea_en_US_dedes.misc.Mode4
+euUNC.LaudsTheotokion.mode = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.mode
 euUNC.LaudsTheotokion.melody = he.a.m4_en_US_dedes.heAU.EdokasSimeiosin.name
 euUNC.LaudsTheotokion.incipit = "Lady, I implore you now…"
 euUNC.LaudsTheotokion.text = "Lady, I implore you now, the cleanest Palace of God the King, holy Virgin extolled by all. Purify my intellect, soiled by my shameful thoughts and sinful actions. Make it a dwelling that is bright and a delight for the Holy Trinity, that I your worthless supplic­ant may magnify you for saving me, and extol your immeasurable might and mercy, all-lauded one."
 
-euUNC.Troparion.mode = miscellanea_en_US_dedes.misc.Mode4
+euUNC.Troparion.mode = he.a.m4_en_US_dedes.heAU.TachyProkatalave.mode
 euUNC.Troparion.greekmelody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.greekname
 euUNC.Troparion.melody = he.a.m4_en_US_dedes.heAU.TachyProkatalave.name
 euUNC.Troparion.incipit = "O Christ, You alone…"

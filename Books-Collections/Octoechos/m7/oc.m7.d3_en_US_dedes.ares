@@ -2,34 +2,34 @@ A_Resource_Whose_Name = oc.m7.d3_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode7.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera1.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera1.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocVE.Stichera1.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera1.incipit = "Merciful Lord and God…"
 ocVE.Stichera1.text = "Merciful Lord and God of compassion, * for the purposes known to You, * grant me to possess in my heart the fear of You; * grant me that with all of my soul I may love You; * grant me to abominate the actions of the evil one; * and I pray you, grant me to execute Your saving will. * For You are our God, indeed, * who commanded: Ask and then you shall receive."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera2.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera2.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera2.incipit = "I am the laughingstock…"
 ocVE.Stichera2.text = "I am the laughingstock of the demons, * the disgrace of my fellow men, * lament of the Righteous, the grief of the Angels, * pollution of the air, the earth and the waters, * for I have defiled my body, and now I have stained my soul. * Through demented acts, I have come to be a foe of God. * Woe is me! O Lord, I have sinned * against You. O pardon me, for I have sinned."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera3.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera3.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera4.mode = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.mode
 ocVE.Stichera4.greekmelody = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.greekname
 ocVE.Stichera4.melody = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera5.mode = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.mode
 ocVE.Stichera5.melody = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.Stichera6.mode = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.mode
 ocVE.Stichera6.melody = he.a.m7_en_US_dedes.heAU.KatafronisantesPanton.name
 ocVE.Stichera6.incipit = "O culmination of Prophets *…"
 ocVE.Stichera6.text = "O culmination of Prophets * and the seal of the symbolic law, * you who are greater in holiness than all men born on earth, * O Forerunner and divine herald of the coming of Christ: * as the teacher of repentance and the model of chastity, * out of every necessity deliver us your servants, * redeeming us from perplexing predicaments."
@@ -54,7 +54,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "Holy martyr saints…"
 ocVE.Aposticha3.text = "Holy martyr saints, who competed well and were crowned as victors, intercede with the Lord for us, that He have mercy on our souls."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocVE.AposTheotokion.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocVE.AposTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocVE.AposTheotokion.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocVE.AposTheotokion.incipit = "Bring peace into our lives…"
@@ -637,25 +637,25 @@ ocMA.Aposticha1.melody = ""
 ocMA.Aposticha1.incipit = oc.m7.d2_en_US_dedes.ocMA.Aposticha1.incipit
 ocMA.Aposticha1.text = oc.m7.d2_en_US_dedes.ocMA.Aposticha1.text
 
-ocMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.Aposticha2.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha2.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha2.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha2.incipit = oc.m7.d2_en_US_dedes.ocMA.Aposticha2.incipit
 ocMA.Aposticha2.text = oc.m7.d2_en_US_dedes.ocMA.Aposticha2.text
 
-ocMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.Aposticha3.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha3.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha3.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha3.incipit = "While standing in the center…"
 ocMA.Aposticha3.text = "While standing in the center of the arena * of the lawless pagans, the Martyrs rejoiced and cried out, “Glory to You, O Lord.”"
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.AposTheotokion.mode = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.mode
 ocMA.AposTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocMA.AposTheotokion.melody = he.a.m7_en_US_dedes.heAU.SimeronGrigoreiOIoudas.name
 ocMA.AposTheotokion.incipit = "…"
 ocMA.AposTheotokion.text = ""
 
-ocMA.ApolTheotokion.mode = miscellanea_en_US_dedes.misc.Mode7
+ocMA.ApolTheotokion.mode = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.mode
 ocMA.ApolTheotokion.greekmelody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.greekname
 ocMA.ApolTheotokion.melody = he.a.m7_en_US_dedes.heAU.OukEtiKolyometha.name
 ocMA.ApolTheotokion.incipit = oc.m7.d3_en_US_dedes.ocVE.AposTheotokion.incipit

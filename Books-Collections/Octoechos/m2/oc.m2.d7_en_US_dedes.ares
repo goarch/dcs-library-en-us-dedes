@@ -2,34 +2,34 @@ A_Resource_Whose_Name = oc.m2.d7_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode2.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera1.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera1.incipit = "When You come again, O…"
 ocVE.Stichera1.text = "When You come again, O Christ our God, * with Your holy Angels in glory to judge the universe, * when all men who ever lived shall stand before You exposed, * there to render a full account * for their every action; * then, O Word, include me in the number of Your sheep, * granting me from now absolution * of my every sin and transgression * which I have committed in this present life."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera2.incipit = "Only most benevolent God…"
 ocVE.Stichera2.text = "Only most benevolent God, * break apart the chains of my passions, dry up the festering * of my soul and grant me tears of true compunction, O Lord; * and illumine my darkened heart, * I fervently pray You, * and deliver me from all adverse predicaments, * turmoils and unhappy disasters, * and from all the cunning temptations * of the dreadful foe and ruler of this world."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera4.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera4.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocVE.Stichera4.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera5.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera5.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode2
+ocVE.Stichera6.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocVE.Stichera6.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocVE.Stichera6.incipit = "Stand by me, all-holy Bride…"
 ocVE.Stichera6.text = "Stand by me, all-holy Bride of God, * when my wretched soul is about to be parted forcibly * from the members of my body. Also frustrate the plans * of the bodiless enemies, * and shatter the fangs of * those who seek to swallow up my life unsparingly, * so that having nothing to block me, * I may unimpededly rise past * the rulers of darkness standing in the air."
@@ -96,7 +96,7 @@ ocMA.Kathisma21.melody = ""
 ocMA.Kathisma21.incipit = oc.m2.d2_en_US_dedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma21.text = oc.m2.d2_en_US_dedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Kathisma22.mode = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.mode
 ocMA.Kathisma22.greekmelody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.greekname
 ocMA.Kathisma22.melody = he.a.m2_en_US_dedes.heAU.EfsplagchniasYparchousa.name
 ocMA.Kathisma22.incipit = "…"
@@ -627,36 +627,36 @@ ocMA.Lauds4.melody = ""
 ocMA.Lauds4.incipit = "Alas! Such agony afflicts a…"
 ocMA.Lauds4.text = "Alas! Such agony afflicts a soul when it is separated from its body. Alas! How it weeps then, but there is no one to have mercy on it. It turns its eyes towards the Angels and prays to no avail. It reaches for other people, but there is no one who can help. Therefore, my beloved brethren, let us realize how short is our life, and let us pray to Christ to grant repose to the departed, and great mercy to our souls."
 
-ocMA.LaudsTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.LaudsTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.LaudsTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.LaudsTheotokion.incipit = "I, the wretch, have wasted…"
 ocMA.LaudsTheotokion.text = "I, the wretch, have wasted all the time * of my life in sins and in vices, O pure one; now I am left * destitute completely of all good and virtuous deeds. * And I see now that death, alas, * is quickly approaching, * and I shudder at the judgment of your Son, our God. * Rescue me from this, holy Virgin, * and before that anguish, O Lady, * save me and return me to the path of life."
 
-ocMA.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Aposticha1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.Aposticha1.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.Aposticha1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.Aposticha1.incipit = "Master, by Your own life-bearing…"
 ocMA.Aposticha1.text = "Master, by Your own life-bearing death * You destroyed the force and corruption that once belonged to death. * You became the source of everlasting life to all * mortal men, and unto the dead * You gave resurrection. * Therefore, Savior, we entreat You to give rest to all * who with faith have passed away to You; * count them worthy of Your immortal * glory, O benevolent and gracious Lord."
 
-ocMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Aposticha2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.Aposticha2.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.Aposticha2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.Aposticha2.incipit = "You accepted voluntary death *…"
 ocMA.Aposticha2.text = "You accepted voluntary death * after You endured crucifixion, * O Lord, in order to make * human beings sharers in Your divine kingdom and rule. * Therefore, Savior, we pray to You, * that in Your compassion, * You will make the ones who passed away to You with faith * sharers in Your kingdom, O Master; * count them worthy of Your eternal, * everlasting glory and beatitude."
 
-ocMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Aposticha3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.Aposticha3.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.Aposticha3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.Aposticha3.incipit = "Wishing to redeem what You…"
 ocMA.Aposticha3.text = "Wishing to redeem what You had made, * Lord exceeding good, You rejoiced as You executed Your plan * of salvation, which was a profound mystery. * And You offered Your precious Blood * as payment and ransom * for the world. Therefore we entreat You grant to all * who with faith have passed away to You, * that they may enjoy Your sweet beauty, * since You are benevolent, O gracious Lord."
 
-ocMA.Aposticha4.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.Aposticha4.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.Aposticha4.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.Aposticha4.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.Aposticha4.incipit = "Trembling will the dead of…"
 ocMA.Aposticha4.text = "Trembling will the dead of every age * stand before Your frightful and awesome throne and tribunal, O Christ, * waiting for Your righteous verdict, O our Savior and God, * and in anticipation of Your just divine judgment. * Then, O Master and our Savior, spare Your servants, we pray, * all those who in faith have departed * to You, O Lord, and count them worthy * of Your everlasting bliss and blessedness."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+ocMA.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 ocMA.AposTheotokion.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 ocMA.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 ocMA.AposTheotokion.incipit = "Let us praise the Mother…"
@@ -799,28 +799,28 @@ octrMA.LaudsTheotokion.melody = ""
 octrMA.LaudsTheotokion.incipit = oc.m2.d3_en_US_dedes.ocMA.AposTheotokion.incipit
 octrMA.LaudsTheotokion.text = oc.m2.d3_en_US_dedes.ocMA.AposTheotokion.text
 
-octrMA.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode2
+octrMA.Aposticha1.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 octrMA.Aposticha1.greekmelody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.greekname
 octrMA.Aposticha1.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 octrMA.Aposticha1.incipit = oc.m2.d7_en_US_dedes.ocMA.Aposticha1.incipit
 octrMA.Aposticha1.text = oc.m2.d7_en_US_dedes.ocMA.Aposticha1.text
 
-octrMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode2
+octrMA.Aposticha2.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 octrMA.Aposticha2.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 octrMA.Aposticha2.incipit = oc.m2.d7_en_US_dedes.ocMA.Aposticha2.incipit
 octrMA.Aposticha2.text = oc.m2.d7_en_US_dedes.ocMA.Aposticha2.text
 
-octrMA.Aposticha3.mode = miscellanea_en_US_dedes.misc.Mode2
+octrMA.Aposticha3.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 octrMA.Aposticha3.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 octrMA.Aposticha3.incipit = oc.m2.d7_en_US_dedes.ocMA.Aposticha3.incipit
 octrMA.Aposticha3.text = oc.m2.d7_en_US_dedes.ocMA.Aposticha3.text
 
-octrMA.AposGlory.mode = miscellanea_en_US_dedes.misc.Mode2
+octrMA.AposGlory.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 octrMA.AposGlory.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 octrMA.AposGlory.incipit = oc.m2.d7_en_US_dedes.ocMA.Aposticha4.incipit
 octrMA.AposGlory.text = oc.m2.d7_en_US_dedes.ocMA.Aposticha4.text
 
-octrMA.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode2
+octrMA.AposTheotokion.mode = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.mode
 octrMA.AposTheotokion.melody = he.a.m2_en_US_dedes.heAU.OteEkTouXylou.name
 octrMA.AposTheotokion.incipit = "…"
 octrMA.AposTheotokion.text = ""

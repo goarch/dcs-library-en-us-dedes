@@ -2,51 +2,51 @@ A_Resource_Whose_Name = oc.m8.d5_en_US_dedes
 
 ocBK.ModeNaked = miscellanea_en_US_dedes.misc.Mode8.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera1.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Stichera1.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 ocVE.Stichera1.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Stichera1.incipit = "Lord our God, You illuminated…"
 ocVE.Stichera1.text = "Lord our God, You illuminated the Apostles * with the brightness of the Paraclete, * and set them as luminaries brightly * illuminating the entire world * with the intelligible light, * O Master, of the knowledge of You; * and for this reason do we worship * Your immeas’rable benevolence."
 
-ocVE.Stichera2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera2.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Stichera2.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Stichera2.incipit = "Lord our God, by the…"
 ocVE.Stichera2.text = "Lord our God, by the Apostles’ intercessions, * setting a wall round about Your flock, * You preserve it unagitated * by disturbances from enemies; * for with Your own precious blood, * O Savior, having ransomed it, * being compassionate, You freed it * from its bondage to the hostile foe."
 
-ocVE.Stichera3.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera3.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Stichera3.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera4.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Stichera4.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 ocVE.Stichera4.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Stichera4.incipit = "Lord our God, You always…"
 ocVE.Stichera4.text = "Lord our God, You always accept the entreaties * on our behalf from the Hierarch. * At his intercession, O Master most benevolent, deliver us * from every peril and all * hardship and calamity, * for we faithfully worship * Your ineffable omnipotence."
 
-ocVE.Stichera5.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera5.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Stichera5.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Stichera6.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Stichera6.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.SticTheotokion.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.SticTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 ocVE.SticTheotokion.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.SticTheotokion.incipit = "Bride of God, I implore…"
 ocVE.SticTheotokion.text = "Bride of God, I implore you, please be attentive * to the sighing of my broken heart. * Virgin Mary, all-blameless Lady, * I pray you not overlook me now; * O pure one, rather accept * the lifting of my hands in prayer, * that I may magnify and worship * your Son who magnified our human race."
 
-ocVE.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Aposticha1.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Aposticha1.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 ocVE.Aposticha1.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Aposticha1.incipit = "Lord our God, while on…"
 ocVE.Aposticha1.text = "Lord our God, while on earth, the holy Apostles * sincerely longing to be with You, * counted all other things as rubbish * so that You alone they might obtain; * and for the love of You they gave * their bodies up to martyrdom. * And therefore now enjoying glory, * they intercede with You on behalf of our souls."
 
-ocVE.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.Aposticha2.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocVE.Aposticha2.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 ocVE.Aposticha2.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocVE.Aposticha2.incipit = "Lord our God, You have…"
@@ -57,7 +57,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "If there be virtue and…"
 ocVE.Aposticha3.text = "If there be virtue and if there be praise, it is fitting for the Martyrs; for they bowed their necks to the broadsword for You who bowed the heavens and descended. They spilled their blood for You who emptied yourself and took the form of a servant; and they let themselves be humbled, even unto death, in imitation of Your poverty. So, according to the multitude of Your tender mercies, through their prayers, O God, have mercy on us."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_dedes.misc.Mode8
+ocVE.AposTheotokion.mode = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.mode
 ocVE.AposTheotokion.greekmelody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.greekname
 ocVE.AposTheotokion.melody = he.a.m8_en_US_dedes.heAU.TiYmasKalesomen.name
 ocVE.AposTheotokion.incipit = "They who had become worthy…"
@@ -68,49 +68,49 @@ ocVE.ApolTheotokionVM.melody = ""
 ocVE.ApolTheotokionVM.incipit = oc.m8.d5_en_US_dedes.ocMA.Kathisma33.incipit
 ocVE.ApolTheotokionVM.text = oc.m8.d5_en_US_dedes.ocMA.Kathisma33.text
 
-ocMA.Kathisma11.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma11.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma11.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma11.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma11.incipit = "Let us sing hymns extolling…"
 ocMA.Kathisma11.text = "Let us sing hymns extolling our God’s divine * and all-honored disciples, who for the world * are luminaries guiding us, and our salvation’s first fruits. * They have shined out the light on to us who were in the dark, and they gave all the knowledge of Christ the glorious Sun. * Also they brought down the deception of the idols, * by preaching the Trinity which is one in divinity. * Let us therefore cry out to them, * “As Christ our God’s Apostles, entreat * that He grant forgiveness of offenses * to those who with longing observe your holy memory.”"
 
-ocMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma12.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma12.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma12.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma12.incipit = "To the ends of the…"
 ocMA.Kathisma12.text = "To the ends of the world into all the earth * did the sound of your wise proclamation go. * Indeed it has publicly proclaimed the knowledge of God to all. * It turned the Gentiles’ ignorance into full knowledge of the truth, * O holy and all-lauded Apostles of Christ the Lord. * Also it dispelled all the darkness of the idols, * and shined on to those who sat in the darkness the light of truth. * And we therefore now pray to you: * Intercede with Christ our God * that He grant forgiveness of offenses * to those who with longing observe your holy memory."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma13.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma13.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma13.incipit = "Holy Virgin, behold how my…"
 ocMA.Kathisma13.text = "Holy Virgin, behold how my humble soul * in the storm of temptations of life is tossed, * with no one to pilot it, * overtaken by turbulence; * you see it overweight with the baggage of all my sins, * and even now in danger of crashing to the depths of hell. * Hasten, Theotokos, with your strong intercession, * and save me by steering me * to your port of tranquility, * that with faith I may cry to you: * Pray to Christ, your Son and our God, * that He grant me forgiveness of offenses. * For I, your servant, have you as my only hope."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma21.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma21.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma21.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma21.incipit = "Holy eye-witnesses of Christ, you…"
 ocMA.Kathisma21.text = "Holy eye-witnesses of Christ, you have appeared as * bright luminaries guiding all the earth to true light, * and dispelling the darkness of pagan religion * with radiance from your teaching the truth of God. * Now I, who am without scruples living my life * in the darkness of pleasures, pray that by the light of your divine * entreaties you enlighten me, * O God-bearing Apostles of Christ."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma22.mode = he.a.m8_en_US_dedes.heAU.ToProstachthen.mode
 ocMA.Kathisma22.greekmelody = he.a.m8_en_US_dedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma22.melody = he.a.m8_en_US_dedes.heAU.ToProstachthen.name
 ocMA.Kathisma22.incipit = "When the Apostles faithfully received…"
 ocMA.Kathisma22.text = "When the Apostles faithfully received the Master’s * commandments in their souls, as if a treasure * that makes rich, they became for all men benefactors, * by making demonic poverty disappear * and making all people rich with the wealth of God. * Let us all now cry out to them, “We who are poor now entreat * that you enrich us spiritually, * by your labors most excellent.”"
 
-ocMA.Kathisma23.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma23.mode = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma23.greekmelody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma23.melody = he.a.m8_en_US_dedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma23.incipit = "From every threat and wickedness…"
 ocMA.Kathisma23.text = "From every threat and wickedness of bad people * deliver us, we pray you, all-holy Virgin. * For we all have you as our shelter and ardent protectress. * And in you taking courage, we ever approach and bow before the Son you bore. * Will you implore Him to deliver us * from danger and adversity."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma31.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma31.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma31.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma31.incipit = "With the net of your…"
 ocMA.Kathisma31.text = "With the net of your sacred and godly words, * O Apostles, you caught the rational fish. * You offered them to our God as the first-fruits, O blessed one. * You longed to emulate Christ and thus you were shown to be * imitators of His Passion and put on the marks thereof. * Therefore bound by duty we assemble to honor * the feast of your memory, O Apostles extolled by all, * and together we cry to you: * Intercede with Christ our God * that He grant forgiveness of offenses * to those who with longing observe your holy memory."
 
-ocMA.Kathisma32.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Kathisma32.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma32.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma32.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma32.incipit = "By your strong faith as…"
@@ -572,13 +572,13 @@ ocMA.OdeW9C2T.melody = he.h.m8_en_US_dedes.heHE.KyriosTheotokon.name
 ocMA.OdeW9C2T.incipit = "O Virgin, as the vessel…"
 ocMA.OdeW9C2T.text = "O Virgin, as the vessel * of the Light, illumine * my sorry soul, for the passions have darkened it; * and I will ever sing praises to you with faith and love."
 
-ocMA.Aposticha1.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha1.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocMA.Aposticha1.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 ocMA.Aposticha1.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocMA.Aposticha1.incipit = oc.m8.d5_en_US_dedes.ocVE.Aposticha1.incipit
 ocMA.Aposticha1.text = oc.m8.d5_en_US_dedes.ocVE.Aposticha1.text
 
-ocMA.Aposticha2.mode = miscellanea_en_US_dedes.misc.Mode8
+ocMA.Aposticha2.mode = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.mode
 ocMA.Aposticha2.greekmelody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.greekname
 ocMA.Aposticha2.melody = he.a.m8_en_US_dedes.heAU.KyrieEiKaiKritirio.name
 ocMA.Aposticha2.incipit = oc.m8.d5_en_US_dedes.ocVE.Aposticha2.incipit
@@ -650,7 +650,7 @@ octrMA.Kathisma11.melody = ""
 octrMA.Kathisma11.incipit = pe.d120_en_US_dedes.peVE.Apolytikion1.incipit
 octrMA.Kathisma11.text = pe.d120_en_US_dedes.peVE.Apolytikion1.text
 
-octrMA.Kathisma12.mode = miscellanea_en_US_dedes.misc.Mode8
+octrMA.Kathisma12.mode = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.mode
 octrMA.Kathisma12.greekmelody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.greekname
 octrMA.Kathisma12.melody = he.a.m8_en_US_dedes.heAU.TinSofianKaiLogon.name
 octrMA.Kathisma12.incipit = oc.m8.d5_en_US_dedes.ocMA.Kathisma11.incipit
